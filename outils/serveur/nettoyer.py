@@ -14,7 +14,7 @@ site, mode, bundle_ok = sys.argv[1], sys.argv[2], sys.argv[3] == "1"
 EXCLUS = ["*.git*", "*.DS_Store", "js/ordre.json", "js/00-[!t]*.js", "js/0[1-9]-*.js",
           "js/[1-9][0-9]-*.js", "js/[1-9][0-9][0-9]-*.js"]
 # Jamais touchés sur le serveur (fichiers de Hostinger, fichiers d'état de la mise en ligne, dossiers spéciaux).
-PROTEGES = [".ftp-deploy-sync-state*", ".htaccess", "*/.htaccess", ".well-known/*", "cgi-bin/*",
+PROTEGES = [".ftp-deploy-sync-state*", "*/.ftp-deploy-sync-state*", ".htaccess", "*/.htaccess", ".well-known/*", "cgi-bin/*",
             ".user.ini", "php.ini", ".private/*", ".tmb/*", ".quarantine/*", ".logs/*", "logs/*"]
 if not bundle_ok:
     PROTEGES.append("app-bundle/*")   # paquet Android pas refabriqué : on n'y touche pas
