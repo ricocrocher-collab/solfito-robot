@@ -1,0 +1,18 @@
+/* ==UserStyle==
+@name           Dégradé partout
+@namespace      solfito
+@version        1.0.0
+@description    Lueurs colorées (comme « Claude at Night ») sur tous les sites, à utiliser avec Dark Reader. Sauf claude.ai (déjà son style) et solfito.com.
+@updateURL      https://raw.githubusercontent.com/ricocrocher-collab/solfito-robot/main/claude-theme/stylus/degrade-partout.user.css
+@preprocessor   uso
+@advanced text hue "Teinte (0-360) : 140 vert, 270 violet, 200 bleu" 140
+==/UserStyle== */
+@-moz-document regexp("^https?://(?!([^/]*\\.)?(claude\\.ai|solfito\\.com)([:/]|$)).*") {
+  /* Les lueurs passent PAR-DESSUS la page en mode « screen » : elles éclairent légèrement, sans cacher le texte ni bloquer les clics */
+  html::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 2147483000; mix-blend-mode: screen;
+    background:
+      radial-gradient(ellipse 80% 60% at 20% 10%, hsl(/*[[hue]]*/, 60%, 14%) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 50% at 85% 80%, hsl(/*[[hue]]*/, 50%, 10%) 0%, transparent 55%);
+  }
+}
