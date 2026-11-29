@@ -1,0 +1,17 @@
+name: Hausse des mensuels Google Play (à la main, PAS pendant le gel)
+# Google Play gelé (29 nov. 2026) : ne lancer que sur demande claire du propriétaire, avec la hausse Apple.
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: "voir (ne change rien) ou appliquer", required: true, default: "voir"}
+permissions:
+  contents: read
+jobs:
+  hausse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests google-auth
+      - run: python outils/play/hausse-mensuel.py "${{ inputs.mode }}"
+        env:
+          GOOGLE_PLAY_JSON: ${{ secrets.GOOGLE_PLAY_JSON }}
