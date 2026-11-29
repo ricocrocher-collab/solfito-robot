@@ -1,0 +1,119 @@
+p1|eksilmiş
+p2|Çok hafif
+p3|Hafif
+p4|Orta hafiflikte
+p5|Orta gürlükte
+p6|Gür
+p7|Çok gür
+p8|Crescendo
+p9|Gittikçe daha gür
+p10|Decrescendo
+p11|Gittikçe daha hafif
+p12|Largo
+p13|Çok yavaş ve geniş
+p14|Adagio
+p15|Andante
+p16|Yürüyüş hızında
+p17|Moderato
+p18|Allegro
+p19|Hızlı ve neşeli
+p20|Presto
+p21|Çok hızlı
+p22|Accelerando
+p23|Hızlanarak
+p24|Ritardando
+p25|Yavaşlayarak
+p26|Başlangıç temposuna dön
+p27|Legato
+p28|Notaları birbirine bağlayarak, kesintisiz çal
+p29|Staccato
+p30|Notaları kısa ve kesik kesik çal
+p31|Fermata
+p32|Notayı istediğin kadar uzat
+p33|En baştan tekrarla
+p34|Fine
+p35|Parçanın sonu
+p36|Tekrar çizgisi
+p37|Bölümü tekrarla
+p38|Aksan
+p39|Notayı diğerlerinden daha güçlü çal
+p40|Coda
+p41|Parçanın final bölümü
+p42|Uzatma bağı
+p43|Aynı iki notanın süresini birbirine ekle
+p44|İkinci nota…
+p45|Daha ince ⬆
+p46|Daha kalın ⬇
+p47|daha ince
+p48|daha kalın
+p49|Bu hangi aralık?
+p50|İki nota önce art arda, sonra birlikte çalınır.
+p51|Bu akor…
+p52|Hangi melodiyi duyuyorsun?
+p53|vurgulanan nota kağıdı
+p54|Bu hangi akor?
+p56|Bu donanımın minör tonu nedir?
+p57|Bu donanımın majör tonu nedir?
+p58|« {} » ne anlama gelir?
+p59|¼ vuruş
+p60|Nota değeri
+p61|Bu notanın adı ne?
+p62|Dikkat: fa anahtarı
+p63|Notanın önündeki değiştirici işarete iyi bak.
+p64|Bu notayı piyanoda bul
+p65|Doğru perdede: ● noktası orta Do'yu gösterir.
+p66|{} anahtarı.
+p67|(orta Do)
+p68|(orta Do'nun altında)
+p69|(orta Do'nun üstünde)
+p70|Bu notaları bir bakışta oku
+p71|Soldan sağa.
+p72|{} kaç tane {} eder?
+p73|Bu nota kaç vuruş sürer?
+p74|Dörtlük notanın 1 vuruş olduğu bir ölçüde.
+p75|Bu ölçüye hangi ölçü sayısı uygun?
+p76|Vuruşları say: bir dörtlük = 1 vuruş.
+p77|Largo · çok yavaş
+p78|Presto · çok hızlı
+p79|Metronom hangi tempoda çalıyor?
+p80|{} (dörtlük nota yaklaşık {})
+p81|Hangi gamı duyuyorsun?
+p82|Rengine kulak ver: parlak, koyu, oryantal…
+p83|gam
+p84|Akordan sonra hangi notayı duyuyorsun?
+p116|<0>Kalın Sol</0>, 1. çizgide (en alttaki).
+p117|<0>Orta Do</0>, dizeğin üzerine eklenen küçük çizginin üzerinde.
+p118|3 adımda yöntem
+p119|Notaya en yakın referans noktasını bul.
+p120|Basamakları say: Her çizgi ve her aralık bir notadır.
+p121|İsmini yüksek sesle söyle, sonra örneği dinleyerek kontrol et.
+p122|<0>İpucu:</0> Zamanla referans noktalarının yanındaki notalar da birer referans noktası olur. Gittikçe daha az sayar ve daha hızlı okursun.
+p123|<0>Tuzak:</0> « Çizgiden çizgiye » saymak bir notayı atlamana sebep olur. Her zaman çizgi, aralık, çizgi, aralık diye ilerleriz...
+p124|<0>Unutma:</0> Sol anahtarında Sol 2. çizgidedir; fa anahtarında Fa 4. çizgidedir. En yakın referans noktasından başla ve basamakları say.
+p125|Önce Sol'ü bul, sonra etrafındaki dereceleri say.
+p126|Fa anahtarı: Fa (4. çizgi), kalın Sol (1. çizgi), orta Do, sonra etraflarındakileri sayıyoruz.
+p127|Sol anahtarında, anahtarın kıvrıldığı 2. çizginin üzerinde hangi nota durur?
+p128|Sol anahtarı 2. çizgideki Sol'ü « gösterir »: Bu senin ilk referans noktandır.
+p129|Çizginin üzerinde mi, yoksa iki çizginin arasında mı?
+p130|Bir notanın dizek üzerinde sadece iki yeri olabilir:
+p131|<0>bir çizginin üzerinde</0>: Çizgi, tıpkı bir çöp şiş gibi yuvarlağın ortasından geçer;
+p132|<0>bir aralıkta</0>: Yuvarlak, iki çizgi arasındaki boşlukta durur.
+p133|Önce bu detaya bakmak okuma hatalarının yarısını önler. Gözün notaya değer değmez hangi « ailede » arama yapacağını bilirsin.
+p134|Sol anahtarının iki ailesi
+p135|Aşağıdan yukarıya <0>çizgiler</0>: <1>Mi, Sol, Si, Re, Fa</1>.
+p136|Aşağıdan yukarıya <0>aralıklar</0>: <1>Fa, La, Do, Mi</1>.
+p137|7 isim arasından aramak yerine sadece 4 veya 5 seçenek arasından seçim yaparsın. Bu çok daha kolay!
+p138|Hiç değişmeyen bir kural
+p139|Mi ve Fa gibi komşu iki nota her zaman <0>biri çizgide, diğeri aralıktadır</0>. Birbirini takip eden iki çizgi üzerindeki iki nota arasında ise bir üçlü aralık vardır: Aralarında bir nota bulunur.
+p140|<0>İpucu:</0> Sol anahtarındaki aralıklar « FA-LA-DO-Mİ » kelimesini oluşturur. Hatırlaması çok kolay!
+p141|<0>Sıra sende:</0> Örnekte her nota için sadece « çizgi » veya « aralık » de. Ancak ondan sonra isimlerini söyle.
+p142|<0>Unutma:</0> Sol anahtarında çizgiler Mi, Sol, Si, Re, Fa; aralıklar ise Fa, La, Do, Mi'dir (her zaman aşağıdan yukarıya).
+p143|Sadece konuma bak: Çizgi, boşluk, çizgi, boşluk...
+p144|Hepsi çizgilerin üzerinde: Mi, Sol, Si, Re, Fa.
+p145|Hepsi aralıklarda: Fa, La, Do, Mi.
+p146|Sol anahtarında hangi notalar aralıklardadır?
+p147|Fa, La, Do, Mi
+p148|Mi, Sol, Si, Re
+p149|Do, Re, Mi, Fa
+p150|Dört aralık aşağıdan yukarıya Fa, La, Do, Mi'yi verir.
+p151|Birbirini takip eden notalar

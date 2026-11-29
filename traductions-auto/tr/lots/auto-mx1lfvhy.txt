@@ -1,0 +1,1971 @@
+e303|Profilinde + {} madalya daha{}{}
+e309|Biraz erken vuruyorsun.
+e310|Biraz geç vuruyorsun.
+e311|<0><1></1>tam zamanında</0><2><3></3>biraz kaymış</2><4><5></5>çok kaymış veya kaçırılmış</4>
+e312|{} tam zamanında
+e313|{} biraz kaymış{}
+e314|{} kaçırıldı{}
+e315|{} fazla vuruş{}
+e316|Başardın!
+e317|Neredeyse mükemmel: Bir dahaki sefere kırmızı notaya dikkat et.
+e318|Turuncu notaların zamanlaması biraz kaymıştı: Onlara tam zamanında vurmaya çalış.
+e319|Mükemmel, her şey tam zamanında!
+e320|Fazladan vuruş yaptın: Es'lere ve uzun notalara dikkat et. Örneği dinle ve tekrar dene.
+e321|Kırmızı notalar kaçırıldı veya zamanlaması çok kaydı. Devam etmeden önce örneği dinle ve tekrar dene.
+e322|Neredeyse!
+e323|Tekrar denemek puanını değiştirmez ama tebrikler.
+e324|Henüz değil…
+e325|Henüz değil: 1 hakkın kaldı! Bu sefer ritmi aynı anda duyacaksın.
+e326|2. denemede başardın!
+e327|Yaygın
+e328|Nadir
+e329|Destansı
+e330|Efsanevi
+e331|Mélo
+e332|Kedi
+e333|Köpek
+e334|Tavşan
+e335|Ayıcık
+e336|Kurbağa
+e337|Tilki
+e338|Panda
+e339|Koala
+e340|Penguen
+e341|Baykuş
+e342|Kaplan
+e343|Aslan
+e344|Ahtapot
+e345|Tekboynuz
+e346|Ejderha
+e347|Fare
+e348|Aksolotl
+e425|Kazanıldı
+e426|İlerleme
+e427|Bütün madalyalar senin oldu. Bravo, maestro!
+e428|Böyle devam et: Her madalya seni maestro unvanına bir adım daha yaklaştırır.
+e429|İlk madalyanı kazanmak için ilk alıştırmanı tamamla.
+e430|Madalya vitrinim
+e431|Müziğin 7 notası
+e432|Nota nedir?
+e433|Bir <0>nota</0>, <1>bir sestir</1>: Örneğin piyanonun bir tuşuna bastığında veya «laaa» diye şarkı söylediğinde duyduğun ses. Bir şarkı, art arda çalınan notalardan oluşur.
+e434|Sadece <0>7 nota ismi</0> vardır ve her zaman aynı sıradadır: <1>Do, Re, Mi, Fa, Sol, La, Si</1>.
+e435|<0>Re</0>
+e436|<0>Sol</0>
+e437|<0>La</0>
+e438|Ezberleyene kadar alfabe gibi yüksek sesle tekrarla.
+e439|Peki Si'den sonra?
+e440|Si'den sonra <0>yine Do'dan başlarız</0>: Do, Re, Mi… Haftanın günleri gibi: Pazardan sonra tekrar pazartesiye döneriz.
+e441|Her nota için bir renk
+e442|Solfito'da <0>her notanın her zaman aynı rengi vardır</0>. Başlangıçta bu renkler sana yardımcı olur. Zamanla notaları renkler olmadan da tanıyacaksın.
+e443|Bir alıştırmada takılırsan <0>💡 Yardım</0> düğmesi notaların isimlerini gösterir.
+e444|<0>Unutma:</0> 7 nota vardır ve her zaman aynı sıradadır: Do, Re, Mi, Fa, Sol, La, Si… sonra yine Do'dan başlarız.
+e445|Dinlemek için bir notaya dokun: Do, Re, Mi, Fa, Sol, La, Si, Do. Merdiven gibi yukarı tırmanırlar.
+e446|Dizek
+e447|Bir dizek: En altta 1'den en üstte 5'e kadar numaralandırılmış 5 çizgi. Bir nota çizginin üzerinde, diğeri ise iki çizgi arasındaki aralıktadır.
+e448|Dizek nedir?
+e480|<0>Unutma:</0> Sol anahtarı 2. çizginin etrafında kıvrılır: Bu çizgi üzerindeki nota Sol adını alır. Diğerlerini sırayla sayarak bulabilirsin.
+e481|Beş çizgi: Mi, Sol, Si, Re, Fa.
+e482|Ek çizgiler
+e483|Dizek küçük geldiğinde
+e484|Dizeğin sadece 5 çizgisi vardır. Ama bir çok nota dizeğin gösterebileceğinden daha tiz veya daha pesttir. Bir nota dizeğin «dışına çıktığında» ne yapılır?
+e485|Küçük çizgiler ekleriz
+e486|Sadece o nota için dizeğin üstüne veya altına <0>küçük bir çizgi</0> çizeriz. Buna <1>ek çizgi</1> yani «fazladan bir çizgi» denir. Tıpkı bir merdivene yeni bir basamak eklemek gibidir.
+e487|Tıpkı normal çizgiler gibi çalışır: Nota bu küçük çizginin <0>üzerinde</0> veya dizek ile çizgi arasındaki <1>aralıkta</1> durabilir.
+e488|Dizeğin altında (sol anahtarı)
+e489|1. çizgi Mi notasıdır. Sırayla aşağı inersek: Dizeğin hemen altında <0>Re</0>, 1. küçük çizginin üzerinde ise <1>Do</1> yer alır.
+e490|Bu Do, piyanodaki meşhur <0>orta Do</0>dur (Fransa'da Do3 de denir). Bunu iyi aklında tut: Çok önemli bir referans noktasıdır.
+e491|Daha da aşağıda: Bu küçük çizginin hemen altında <0>Si</0>, 2. küçük çizginin üzerinde ise <1>La</1> bulunur.
+e492|Dizeğin üstünde
+e493|5. çizgi Fa notasıdır. Yukarı çıkarken: Hemen üstünde <0>Sol</0>, 1. küçük çizginin üzerinde <1>La</1>, hemen üstünde <2>Si</2> ve 2. küçük çizginin üzerinde <3>Do</3> yer alır.
+e494|İpucu
+e495|Çok uzaktaki bir nota görünce panikleme: Bildiğin en yakın notadan başla (altta Mi, üstte Fa) ve nota sırasına göre yerleri teker teker say.
+e496|<0>Unutma:</0> Ek çizgiler dizeği uzatır. Sol anahtarında, alttaki 1. küçük çizgi orta Do'dur.
+e497|Fa anahtarı
+e498|Neden ikinci bir anahtar var?
+e499|Sol anahtarı tiz sesler için mükemmeldir. Ama <0>pest (kalın)</0> sesler için (piyanoda sol el, bas gitar, çello, kalın bir erkek sesi) alt tarafa sürüyle küçük çizgi eklemek gerekir. Okunmaz hale gelir!
+e500|Bu yüzden anahtarı değiştiririz: <0>Fa anahtarı</0>. Kalın notaları kolayca yazabilmek için aynı çizgilere başka isimler verir.
+e501|Onu nasıl tanırsın?
+e502|Fa anahtarı büyük bir virgüle (veya kulağa) benzer ve yanında <0>iki nokta</0> vardır. <1>4. çizgiden</1> başlar (her zaman aşağıdan sayarak) ve iki noktası bu çizgiyi arasına alır: Bir nokta üstünde, bir nokta altında.
+e503|Fa çizgisi
+e504|İki nokta arasındaki bu <0>4. çizgiye</0> konan her nota <1>Fa</1> adını alır. Buna «fa anahtarı» denmesinin sebebi budur. Sonra, sol anahtarında olduğu gibi, diğer notaları bulmak için sırayla sayarız.
+e505|Dikkat, tuzak!
+e506|Aynı yer, anahtara göre <0>aynı ismi taşımaz</0>. Örneğin 1. çizgi Sol anahtarında <1>Mi</1> iken Fa anahtarında <2>Sol</2> adını alır. Bu yüzden bir notayı okumadan önce <3>her zaman anahtara bak</3>.
+e507|Bilinmesi gereken notalar
+e508|5 çizgi üzerinde, aşağıdan yukarıya: <0>Sol, Si, Re, Fa, La</0>.
+e509|4 aralıkta, aşağıdan yukarıya: <0>La, Do, Mi, Sol</0>.
+e510|<0>Unutma:</0> Fa anahtarı kalın notalar içindir. İki noktası 4. çizgiyi arasına alır: Bu çizgi üzerindeki nota Fa adını alır.
+e511|Fa anahtarında beş çizgi: Sol, Si, Re, Fa, La.
+e512|İki anahtar arasındaki orta Do
+e513|İki anahtar, iki el
+e514|Piyanoda genellikle üst üste <0>aynı anda iki dizek</0> okunur. Üstte, sağ el için Sol anahtarı (tiz sesler). Altta, sol el için Fa anahtarı (pest sesler).
+e515|Köprü kuran nota
+e516|Bu iki dizek arasında bir nota köprü görevi görür: Klavyenin hemen hemen ortasında bulunan <0>orta Do</0>.
+e517|<0>fa anahtarında</0> ise dizeğin <1>üstünde</1> küçük bir çizgi üzerine yazılır.
+e518|Yazmanın iki farklı yolu var ama bu <0>tamamen aynı sestir</0>, piyanodaki aynı tuştur.
+e519|Aklında tutmak için bir görsel
+e520|Bu Do'dan başlayarak, sol anahtarı tiz seslere doğru <0>yükselir</0>, fa anahtarı ise bas seslere doğru <1>iner</1>.
+e521|<0>Unutma:</0> Orta Do, sol anahtarının altında küçük bir çizgiye, fa anahtarının üstünde ise yine küçük bir çizgiye yazılır. Aynı nota, aynı tuş.
+e522|Fa, Sol, La, Si… ve en tepede orta Do.
+e523|Klavyede yönünü bulmak
+e524|Beyaz tuşlar ve siyah tuşlar
+e525|Piyanoda uzun <0>beyaz tuşlar</0> ve daha kısa, biraz daha geride duran <1>siyah tuşlar</1> vardır. Beyaz tuşlar 7 notayı taşır: Do, Re, Mi, Fa, Sol, La, Si. Siyah tuşlara daha sonra bakacağız.
+e526|İşin sırrı: siyah tuş grupları
+e527|Siyah tuşlara iyi bak: hepsi birbirine yapışık değildir. Küçük gruplar oluştururlar: <0>2'li bir grup</0>, sonra <1>3'lü bir grup</1>, sonra yine 2, sonra 3… klavye boyunca böyle gider.
+e528|Bunlar senin <0>ipuçların</0>. Onlar olmasaydı bütün beyaz tuşlar birbirinin aynısı gibi görünürdü.
+e529|Do'yu bulmak
+e530|<0>Do</0> her zaman <1>2 siyah tuşlu grubun hemen solundaki</1> beyaz tuştur. Piyanoda birden fazla Do vardır: her 2'li grubun önünde bir tane!
+e531|Ve diğer notalar
+e532|Do'dan başlayıp her seferinde bir beyaz tuş ilerleyerek sağa doğru git: <0>Do, Re, Mi, Fa, Sol, La, Si</0>, sonra bir <1>oktav</1> daha tiz yeni bir Do.
+e533|Pratik bir ipucu daha: <0>Fa</0> notası, <1>3</1> siyah tuşlu grubun hemen solundaki beyaz tuştur.
+e534|Sağda tiz, solda bas
+e535|Klavyenin <0>sağına</0> gittikçe ses daha <1>ince (tiz)</1> çıkar. <2>Sola</2> gittikçe daha <3>kalın (bas)</3> hale gelir.
+e536|Aralarında bir oktav olan iki Do: isimleri aynı, sesi daha ince.
+e537|Temel vuruş ve tempo
+e538|Ritim nedir?
+e539|Müzik çalmak sadece <0>hangi sesi</0> çalacağını seçmek değildir. Aynı zamanda ne <1>zaman</1> çalacağını ve <2>ne kadar süre</2> tutacağını da bilmektir. İşte <3>ritim</3> budur! Ve her şey temel vuruşla başlar.
+e540|Temel vuruş
+e541|Bir şarkı dinlerken farkında olmadan <0>ayağınla tempo tuttuğun</0> veya kafanı salladığın olmuştur. İşte bu düzenli atış, yani « güm… güm… güm… », <1>temel vuruştur</1>.
+e542|Tıpkı bir <0>saatin tik-tağı</0> veya kalbinin atışı gibidir: her zaman düzenlidir, ne hızlanır ne de yavaşlar.
+e543|Her bir atışa <0>vuruş</0> denir. Notaların süresini ölçmek için kullanılan birim budur.
+e544|Tempo
+e545|Tempo <0>dakikadaki vuruş sayısı</0> ile ölçülür. Dakikada 60 vuruş, saatin saniye ibresi gibi saniyede bir vuruş demektir. 120 ise bunun iki katı hızlıdır.
+e546|Metronom
+e547|<0>Metronom</0>, ritmi şaşırmaman için tam vuruşlarda « tık… tık… tık… » sesi çıkaran bir cihazdır.
+e548|Solfito alıştırmalarında önce « 1, 2, 3, 4… başla! » der gibi <0>4 sayma tıkı</0> verir. Ardından alıştırma başlar.
+e582|Başka bir ipucu: dörtlük nota için « <0>ta</0> », iki sekizlik nota için « <1>ti-ti</1> » de. « Ti-ti » tam olarak « ta » ile aynı süreyi tutar.
+e583|Nokta
+e584|Her şeyi değiştiren minicik bir nokta
+e585|Bazen bir notanın hemen sağında (üstünde değil, yanında) küçük bir <0>nokta</0> görürsün. Bu nokta « bu nota <1>daha uzun</1> sürer » anlamına gelir.
+e586|Kural
+e587|Nokta, notanın kendi süresinin <0>yarısını ekler</0>. İşte en yaygın örnek, adım adım:
+e588|Ayrılmaz ikili
+e589|Noktalı dörtlük nota (1 buçuk vuruş) çok sık bir <0>sekizlik nota</0> (½ vuruş) ile takip edilir. Birlikte tam <1>2 vuruşu</1> doldururlar.
+e590|Bu ritim tatlı bir aksama yaratır: <0>uzuuun-kısa, uzuuun-kısa</0>. Bunu birçok şarkıda ve marşta duyacaksın.
+e591|Ölçü
+e592|Müziği küçük kutulara bölmek
+e593|Bütün bir müzik uzundur. Yolumuzu kaybetmemek için onu <0>ölçü</0> denen aynı süredeki küçük parçalara böleriz. Tıpkı kelimelere ayrılmış bir cümle gibi.
+e594|Notalarda ölçüler <0>ölçü çizgileriyle</0> ayrılır: dizeği dikine kesen sade çizgilerdir.
+e595|Her kutuda kaç vuruş var?
+e596|Notaların başında, anahtardan hemen sonra üst üste iki sayı bulunur: buna <0>ölçü sayısı</0> denir.
+e597|<0>4/4</0>: Ölçü başına 4 vuruş. En yaygın olanıdır (pop, rock, çocuk şarkıları). « 1, 2, 3, 4 » diye sayılır.
+e598|<0>3/4</0>: 3 vuruş. Bu <1>vals</1> ritmidir: « 1, 2, 3 ».
+e599|<0>2/4</0>: 2 vuruş. Bu <1>marş</1> ritmidir: « sol, sağ ».
+e600|Kutuyu doldurmak
+e601|İlk vuruş patrondur
+e602|Her ölçünün <0>1. vuruşu</0> en güçlü, en vurgulu vuruştur. Bir valsi dinle: « <1>GÜM</1>-çak-çak, <2>GÜM</2>-çak-çak ». Alıştırmalarda metronom bu ilk vuruşta daha ince bir tık sesi çıkarır.
+e603|<0>Unutma:</0> Ölçü, vuruşlardan oluşan bir kutudur. Üstteki sayı içinde kaç vuruş olduğunu söyler.
+e604|Her ölçünün ilk vuruşundaki daha ince tık sesini dinle.
+e605|İkili ve üçlü ritimler
+e606|Bir vuruşu parçalara bölmek
+e607|Bir vuruşun iki sekizlik notaya bölünebildiğini biliyorsun: « 1 ve 2 ve ». Ama bir vuruşu <0>üçe</0> de bölebiliriz. Bu da müziğin havasını tamamen değiştirir!
+e608|İkili ritim: 2'ye bölünen
+e609|<0>İkili</0> ölçüde (« bi » iki demektir), örneğin 4/4'lükte, her vuruş <1>2</1> sekizlik notaya bölünür: « <2>1</2>-ve, <3>2</3>-ve ». Tıpkı bir marş gibi net ve kesindir: « sol, sağ ».
+e610|Üçlü ritim: 3'e bölünen
+e611|<0>Üçlü</0> ölçüde (« ter » üç demektir), her vuruş <1>3</1> sekizlik notaya bölünür: « <2>1</2>-2-3, <3>4</3>-5-6 ». Ninni, dalgalardaki bir sandal veya koşan bir at gibi sallantılı ve yumuşak duyulur.
+e612|6/8'lik ölçü
+e613|En yaygın üçlü ölçü <0>6/8</0> olarak yazılır: Ölçü başına <1>3'erli 2 grup</1> halinde dizilmiş 6 sekizlik nota. Bu yüzden 1 ve 4 üzerinde ölçü başına <2>2 ana vuruş</2> hissedersin.
+e614|Bunu hissetmek için 1 ve 4'e daha güçlü basarak « <0>1</0>-2-3, <1>4</1>-5-6 » diye say ve soldan sağa sallan.
+e615|İpucu noktalarıyla okuma
+e616|Tereddütsüz çizgiler ve aralıklar
+e617|Komşu notaları okuma
+e618|Üçlü atlamaları okuma
+e619|Dörtlü ve beşlileri okuma
+e620|Sol anahtarında ek çizgiler
+e621|Fa anahtarında ek çizgiler
+e622|Köprü olarak orta Do
+e623|İzini kaybetmeden anahtar değiştirme
+e624|Her çizgiyi saymadan okuma
+e625|Dizekte gam okuma
+e626|Tekrarları tanıma
+e627|Değiştirici işaretleri notayla okuma
+e628|Melodiyi gruplar halinde okuma
+e629|Hızlı okuma: ileriye bakış
+e630|Fa anahtarında okuma: ipuçları
+e631|İleri düzey karışık okuma
+e632|Görsel aralıkları öngörme
+e633|Deşifre nota okuma
+e634|Son okuma meydan okuması
+e635|Çalmadan önce sayma
+e636|Yarım vuruşları sayma
+e637|Noktalı dörtlük ve sekizlik
+e638|Ritimden çıkmadan esleri okuma
+e639|4/4'lük ölçü oluşturma
+e640|3/4'lük ölçü oluşturma
+e641|2/4'lük ölçü oluşturma
+e642|6/8'lik ölçüyü anlama
+e643|Ritmi eşit bölme
+e644|Karışık ritimleri okuma
+e645|Güçlü vuruşları hissetme
+e646|Eksik ölçü ve 1. vuruştan önce başlama
+e647|Senkop: vurguyu kaydırma
+e648|Ters Vuruşlar
+e710|<0>{}</0> Piano Challenge oyunu
+e711|<0>{}</0> seviye tamamlandı
+e712|🎹 Bu hafta Solfito'da: {}
+e713|🏆 Bu hafta Piano Challenge Seviye 1'de <0>1. sıradasın</0>! Yerini koru
+e714|Oyna
+e715|🏆 Piano Challenge Seviye 1'de <0>{}</0> rekorunu kır: <1>{}</1> puan
+e716|🎯 Günlük antrenmanın seni bekliyor
+e717|Başla
+e718|💡 Mélo'nun ipucu: {}
+e719|: oynandı
+e720|o ay
+e721|bu ay
+e722|Seri takvimin: {}
+e723|Önceki ay
+e724|Sonraki ay
+e725|<0> <1><2>‹</2> <3>{}</3> <4>›</4></1> <5>{}{}</5> <6>🔥 <7>{}</7> gün{} oynandı{} {}</6></0>
+e726|Nota okumayı biliyor musun? <0>Günde 5 dakikada öğren</0>
+e727|Videodaki gibi: eğlenerek oynayacağın ücretsiz nota, ritim ve kulak antrenmanı görevleri. 7 yaşından itibaren çocuklar, gençler ve yetişkin yeni başlayanlar için.
+e728|<0>Yıllık {} olarak faturalandırılır</0> · 1 yıl taahhütlü
+e729|Haftada 1,15 €
+e730|Yıllık plan ile haftada 1,15 €
+e731|Yıllık plan ile ayda 5 € (59,99 € / yıl)
+e732|1 profil · 23,97 € yerine
+e733|3 aylık Solfito Premium
+e734|4 profile kadar · 7,50 € / ay
+e735|1 yıllık Solfito Premium Aile (4 profil)
+e736|{}" hediye et
+e737|🎁 Yılbaşı için Solfito hediye et
+e738|Tek seferlik ödeme, <0>abonelik yok</0>. Yılbaşı ağacının altına koymak için güzel ve yazdırılabilir bir kartla birlikte bir kod alırsın.
+e739|Kodun süresi sınırsızdır. Kullanılmadığı sürece 14 gün içinde iade edilebilir: bize yazman yeterli.
+e740|iade edildi
+e741|kullanıldı
+e742|henüz kullanılmadı
+e743|Kartı yazdır
+e744|<0>Hediye ettiğin kartlar</0>
+e745|Hediye kodum var
+e746|Solfito hediye etmek için hesabını oluştur: hediye kodlarını profilinde bulabilirsin.
+e747|Solfito hediye etmek için giriş yap.
+e748|Ödeme hazırlanıyor…
+e801|Aboneliğimi yönet
+e802|<0> <1>🧰</1> <2><3>Müzisyenin Araçları <4>Yeni</4>{}</3> <5>Akort cihazı, metronom, piyano akorları ve pratik defteri.</5></2></0>
+e803|Tümü
+e804|Açılan şarkılar
+e805|Ücretsiz
+e806|Tekerlemeler
+e807|Kutlamalar
+e808|Klasik
+e809|Ekstrem
+e810|Başlangıç
+e811|Orta Seviye
+e812|İleri Seviye
+e813|Au clair de la lune
+e814|Fransız geleneksel
+e815|Ah ! vous dirai-je maman
+e816|Frère Jacques
+e817|Marie avait un agneau
+e818|Amerikan geleneksel
+e819|Petits pains chauds
+e820|İngiliz geleneksel
+e821|J'ai du bon tabac
+e822|Le pont de Londres
+e823|Dans la ferme de Mathurin
+e824|Geleneksel
+e825|İyi ki Doğdun
+e826|Mildred ve Patty Hill
+e827|Vive le vent
+e828|Sessiz Gece
+e829|Deck the Halls (Fa la la)
+e830|Galler geleneksel
+e831|Joy to the World
+e832|Düğün Marşı
+e833|Neşeye Övgü
+e834|Für Elise
+e835|Türk Marşı
+e836|Küçük Bir Gece Müziği
+e837|Re Majör Kanon
+e838|Ninni
+e839|Yeni Dünya Senfonisi'nden Largo
+e840|Menuet (Anna Magdalena Bach'ın Not Defteri)
+e841|İlkbahar
+e842|Dağ Kralının Mağarasında
+e843|La Cucaracha
+e844|Meksika geleneksel
+e845|Japon geleneksel
+e846|Auld Lang Syne
+e847|İskoç geleneksel
+e848|Greensleeves
+e849|İtalyan geleneksel
+e914|Günün ilk notasına hazır mısın? 🎵
+e915|Bugünkü görevin altın kazandırıyor 🪙. Denemek ister misin?
+e916|Gerçek bir müzisyen her gün 5 dakika çalışır 💪
+e917|Biliyor muydun? Do Re Mi Fa Sol La Si isimleri eski bir Latince ilahiden geliyor 🎶
+e918|İpucu: Notayı çalmadan önce söyle, kulağın daha hızlı gelişir 🎤
+e919|Antrenman tamamlandı
+e920|Günün antrenmanı
+e921|Daha fazla XP kazanmak için tekrar yapabilirsin
+e922|Tekrar yap
+e923|Bonus görev tamamlandı
+e924|Bonus görev
+e925|Günün pratiğinden sonra
+e926|Meydan Okuma
+e927|Odaklı tekrar
+e928|<0>Mélo:</0> {}
+e929|Görevler
+e930|Bugünkü meydan okumaların: XP, altın ve sandık kazanmak için bunları tamamla.
+e931|Ana sayfa:
+e932|Ana Sayfa
+e933|Öğren
+e934|<0>🎯</0>Görevler
+e935|Günün görevleri
+e936|🎯 <0>Görevler</0>
+e937|Bölümlere dön
+e938|Bölüm {}, ünite {}
+e939|<0>Sıradaki</0>
+e940|Bölümleri gör
+e941|Hepsini göster
+e942|İlerlemeni kaydetmek için e-postanı doğrula!
+e943|İlerlemeni kaydetmek için bir profil oluştur!
+e944|Doğruladım
+e945|Profil oluştur
+e946|Bağlantılar
+e947|Mağaza
+e948|Premium
+e949|Profil
+e950|👑 Usta
+e1013|Yarışmaya katılmak için {} ders{} daha tamamla
+e1014|Yarışmaya katılmak için ücretsiz bir profil oluştur
+e1015|Liderlik tablosu yükleniyor…
+e1016|{}<0>{}</0> / {} · {} kaldı
+e1017|{}<0>Çok kolay</0>
+e1018|{}<0>Çok zor</0>
+e1019|{}<0>Bildir</0>
+e1020|Doğru cevap:
+e1021|Cevap:
+e1022|Teşekkürler, bildirildi!
+e1023|Teşekkürler, not edildi!
+e1024|Atla
+e1025|Kontrol et
+e1026|Müzik Koleksiyonu
+e1027|Tüm şarkıların kilidini aç
+e1028|Koleksiyon tamamlandı!
+e1029|Solfito'daki {} şarkının tamamının kilidini açtın.
+e1030|<0><1>{}</1> çalındı</0>{}
+e1031|🎲 Rastgele bir şarkı çal
+e1032|Koleksiyon tamamlandı
+e1033|Solfito'daki şarkıların <0>hepsinin</0> kilidini açtın. Müzik koleksiyonun tamamlandı!
+e1034|🏅 <0>Müzik Koleksiyonu</0> rozeti kazanıldı
+e1035|Ekranda gerçek bir piyano
+e1036|enstrümana gerek yok
+e1037|Günde 5 dakika
+e1038|ilerlemek için yeterli
+e1039|Oyunlar, şarkılar
+e1040|ve kazanılacak ödüller
+e1041|Solfito'ya hoş geldin
+e1042|Öğrenmeye devam et
+e1043|Mélo, Solfito'nun maskotu
+e1044|Müziği <0>oynayarak</0> öğren
+e1046|Hatırlatıcı saati
+e1047|<0>Başlangıç:</0>
+e1048|Bildirim
+e1049|Serini devam ettir!
+e1050|İlk alıştırman için tebrikler! Günlük çalışmanı henüz yapmadıysan Mélo'nun akşamları sana hatırlatmasını ister misin?
+e1051|Günde sadece bir bildirim, saat {}.00'de. Bunu Profilinden kapatabilir veya saatini değiştirebilirsin.
+e1052|Şimdi değil
+e1118|Ders okundu ✓
+e1120|{} <0>6</0> gün art arda
+e1122|<0>Serbest çalma</0>
+e1123|📶 Sandık açmak için internet bağlantısı gerekiyor.
+e1124|📶 Sandık açmak için internet bağlantısı gerekiyor. Birazdan tekrar dene.
+e1125|🎁 Bu hediye zaten açıldı.
+e1126|🎁 Günde en fazla 10 ünite hediyesi açabilirsin: yarın tekrar gel!
+e1127|⭐ Görev sandığı sadece Premium içindir.
+e1128|Cüzdanın hazırlanıyor, birazdan tekrar dene.
+e1129|Bu hediye şu anda açılamıyor.
+e1130|Seri dondurma
+e1131|Giremediğin bir gün serini korur
+e1132|{} · profilinden kuşanabilirsin
+e1133|Hediye açıldı
+e1134|🎁 Bugünkü ücretsiz sandığın zaten açıldı. Yarın tekrar gel!
+e1135|{} altının eksik.
+e1136|🏆 Zaten tüm şarkılara sahipsin!
+e1137|Bu sandık şu anda açılamıyor.
+e1138|İlerlemem
+e1139|Rozetler
+e1140|Ebeveyn alanı
+e1141|Ayarlar
+e1142|Profil (düzen):
+e1143|Müzisyen
+e1144|Avatarı değiştir
+e1145|<0>Toplam {} XP · {} XP daha kazanıp seviye {} ol</0>
+e1146|{} <0>{}</0> altın
+e1147|art arda
+e1148|Kazanılan XP
+e1149|madalya
+e1150|doğru cevap
+e1151|okunan ders
+e1152|İstatistikler
+e1153|Madalyalar
+e1154|Hepsini göster ›
+e1155|Henüz madalyan yok: madalya kazanmak için alıştırmaları tamamla.
+e1156|şubat
+e1157|ağustos
+e1158|aralık
+e1220|<0><1>Hayalet avı <2>Cadılar Bayramı</2></1><3>Kolaydan ekstreme 4 seviye: hayaletler yere değmeden notanın adını yaz!</3></0> <4>{}{}</4>
+e1221|<0>Daha önce hiç piyano çalmadın mı?</0>
+e1222|1 dakikada klavyede yolunu bulmayı ve notaları keşfetmeyi öğren.
+e1223|Piyanoyu keşfet
+e1224|Zaten biliyorum
+e1225|Serbest çalma
+e1226|Her tuş kendi notasını dizekte gösterir. Bildiğin bir melodiyi bulmaya çalış veya nota nota yönlendirilmek için Şarkılar moduna geç.
+e1227|🎵 {} şarkıyı gör
+e1228|Klavyeyi sola kaydır
+e1229|Klavyenin ortasına dön
+e1230|Klavyeyi sağa kaydır
+e1231|Daha fazla tuş gör (daha küçük)
+e1232|Daha az tuş gör (daha büyük)
+e1233|Tüm piyano: hareket etmek için mavi çerçeveyi sürükle
+e1234|Tüm piyano
+e1235|Devamı yarın
+e1236|Okunacak ders
+e1237|Tamamlanacak alıştırma
+e1238|Yol karakterleri:
+e1239|Testi tekrar et
+e1240|Testi çöz
+e1241|<0>Seviye testi</0><1>Bölüm 1'deki zaten bildiğin üniteleri atla.</1>
+e1242|Profil (seviye testi):
+e1243|Seviye testi (profil):
+e1244|Kürsüdesin!
+e1245|Harika bir bal kabağı avı!
+e1246|Oynadığın için teşekkürler!
+e1247|🎁 Özel bir eşya seni bekliyor: <0>Bal kabağı tacı</0>!
+e1248|Cadılar Bayramı Ligi Sona Erdi · {}<0>{}</0> / {}
+e1249|Etkinlik boyunca {} XP kazanıldı.
+e1250|🔒 Lig XP'si, tamamladığın alıştırmalar, dersler ve şarkılara göre sunucu tarafından hesaplanır (günde en fazla 500 XP). Toplam XP'nden biraz daha düşük olabilir.
+e1251|Yarışmaya katıl!
+e1252|Etkinlik sona erdi
+e1253|Tamamlandı · Derecen: {} / {}
+e1254|{} / {} · kalan süre: {}
+e1255|🏆 İlk 3 kişi <0>Bal kabağı tacı</0> kazanır; 10<1>.</1> sıraya kadar olanlar da altın alır (en az 30 XP).
+e1256|Etkinlik sona erdi. İşte son sıralama.
+e1257|2 Kasım'a kadar kazanabildiğin kadar XP kazan!
+e1258|Onaylanan XP
+e1259|✔ Tamamlandı
+e1260|son sonuç
+e1261|kalan süre
+e1262|● Yarışta
+e1321|<0>Daha ileriye gitmek için hazırsın 🎉</0>
+e1322|Premium ile {} şarkı daha seni bekliyor, bunlardan bazıları:
+e1323|{} · {}{} · en iyi seri: {} nota{}{}
+e1324|Piyanoda "{}" çal
+e1325|Işıklı klavye seni kendi hızında, nota nota yönlendirir. Premium tüm repertuvarı ve Solfito'nun tamamını açar.
+e1326|<0>🎹</0>{} şarkı, başlangıç seviyesinden ⚡ Ekstrem seviyeye
+e1327|<0>🏆</0>Her parçada puanlar, kombolar ve rekorlar
+e1328|<0>🐢</0>Stressiz öğrenmek için yavaş modda dinleme
+e1329|<0>🎼</0>Tüm öğrenme yolları, müzik kulağı, teori ve sınırsız pil
+e1330|Sonrasında yıllık plan ile haftalık sadece 1,15 €'dan başlayan fiyatlarla.
+e1331|Daha sonra
+e1332|· {} içinde ×{}
+e1333|<0>Kombo ×{}</0><1>Art arda {} tane{}</1>
+e1334|Şarkı tamamlandı
+e1335|Kategori: {}
+e1336|<0>{}</0><1><2>Kategori</2><3>{}</3></1><4></4>
+e1340|Bugünkü serini tamamladın, tebrikler! Serini büyütmek için yarın yine gel.
+e1341|Son şans: serini korumak için gece yarısından önce bir alıştırma yap!
+e1342|Serini korumak için bugün en az bir alıştırma yap.
+e1343|Serini başlatmak için bir alıştırma yap!
+e1344|Seri
+e1345|<0>{}</0><1>{}</1><2>gün{} art arda</2>
+e1346|<0><1>🏆</1></0><2>Senin rekorun</2><3>{} gün{}</3>
+e1347|<0>Seri dondurucular<1>Dondurucu, unuttuğun bir günde serini korur.</1></0>
+e1348|<0><1>∞</1></0><2>Sınırsız pil ve daha fazlası</2><3>KEŞFET</3>
+e1349|{} / {} XP
+e1350|Seviye
+e1351|Seviye {} olmak için <0>{} XP</0> kaldı. Her doğru cevap XP kazandırır.
+e1352|<0><1>🎯</1></0><2>Günün hedefi<3>{} / {} XP</3><4><5></5></4></2><6>{}</6>
+e1353|<0>Unvanlar</0>
+e1354|<0><1>📈</1></0><2>İlerlememi gör</2><3>›</3>
+e1355|<0><1>PREMIUM AKTİF</1><2>Bizi desteklediğin için teşekkürler!</2><3>Sınırsız pil, müzik kulağı, teori, tüm şarkılar ve her hafta hediye {} altın.</3></0>
+e1356|<0><1><2>PREMIUM</2><3>Bir üst seviyeye geç!</3><4>Sınırsız pil, müzik kulağı, teori, tüm şarkılar ve her hafta hediye {} altın.</4></1>
+e1357|<0>PREMIUM'U KEŞFET</0>
+e1358|<0>{}</0><1><2>Pilin hiç bitmesin</2><3>Premium ile istediğin kadar pratik yap.</3></1><4>KEŞFET</4>
+e1359|Hiç beklemeden, istediğin kadar pratik yap.
+e1360|Aralıklar, akorlar ve dikteler: müzik kulağın hızla gelişir.
+e1361|Başlangıç seviyesinden ekstreme onlarca parça.
+e1362|Her hafta {} altın
+e1363|Avatarını süslemen için her pazartesi hediye.
+e1364|7 bölümün tamamı, teori, zamana karşı yarışlar ve daha fazlası.
+e1365|Premium sana ne kazandırır?
+e1366|Önceki
+e1542|"Tebrikler" ve "hata" sesleri
+e1543|<0>"Tebrikler" ve "hata" sesleri</0><br><1>Her cevaptan sonra çalan kısa ses.</1>
+e1544|<br><0>Müziği ve efektleri kapatır (sesin kendi ayarı vardır).</0>
+e1545|App Store'u Aç
+e1547|App Store
+e1548|iPhone uygulaması
+e1549|Bilinmeyen hata
+e1550|🔒 Ödeme App Store üzerinden, Apple Kimliğinin ödeme yöntemiyle yapılır. Otomatik yenilenir; dönem bitiminden en az 24 saat önce Ayarlar › adın › Abonelikler bölümünden dilediğin zaman iptal edebilirsin.
+e1551|Apple Kimliğinle ödenen, otomatik yenilenen aboneliktir. Dönem bitiminden en az 24 saat önce Ayarlar › adın › Abonelikler kısmından iptal edilmediği sürece yenilenir.
+e1552|Satın alımlarımı geri yükle
+e1553|Kullanım Koşulları
+e1554|Önce giriş yap, sonra «Satın alınanları geri yükle» seçeneğine dokun.
+e1555|Satın aldıkların aranıyor…
+e1556|Bu Apple Kimliği ile kayıtlı bir abonelik bulunamadı.
+e1557|⭐ Premium geri yüklendi!
+e1558|App Store aboneliğin sona erdi.
+e1559|Bu Apple Kimliğinde aktif bir abonelik bulunamadı.
+e1560|Şu anda App Store'a bağlanılamıyor. Lütfen daha sonra tekrar dene.
+e1561|Harici giriş
+e1563|Robot doğrulamasının tamamlanmasını bekle, ardından Apple ile tekrar dene.
+e1564|Apple ile giriş yapılamadı. Tekrar dene veya e-posta adresini kullan.
+e1565|Giriş yapıldı ☁️
+e1566|<0>iPhone uygulamasında</0>: Abonelik, ödemeyi alan App Store (Apple Kimliği) üzerinden satın alınır. Mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir. Ücretsiz deneme, iptal, ödeme yöntemi değişikliği ve iade talepleri, App Store koşullarına göre Apple üzerinden yapılır (Ayarlar › adın › Abonelikler veya reportaproblem.apple.com). Premium erişimi, ödenen dönemin sonuna kadar açık kalır.
+e1567|Hesapsız
+e1568|Adın (veya takma adın)
+e1569|<0>Adın</0>
+e1570|Yoldaşını seç:
+e1571|<0>🔒 Diğer ikisi sana <1>3. ve 6. seviyelerde</1> katılacak.</0>
+e1572|Solfito'yu nereden duydun?
+e1573|Başarı sonrası profil
+e1574|Tanıştığımıza memnun oldum{}! 🎵
+e1575|1. alıştırma tamamlandı
+e1576|Ligler yükleniyor
+e1577|Cadılar Bayramı Ligi yükleniyor
+e1578|Sıralama yükleniyor
+e1579|Yükleniyor
+e1580|Mücadeleler yükleniyor
+e1581|İlerlemen yükleniyor
+e1582|Aboneliğin yükleniyor
+e1583|Akıcı okuma
+e1584|Yavaş tanımadan anında okumaya geç.
+e1585|İki anahtarda da ustalaş
+e1586|Referans noktaları, ek çizgiler ve anahtar değişimleri, hem de ipin ucunu kaçırmadan.
+e1587|Bir müzisyen gibi oku
+e1588|Kalıplar, öngörü, deşifre okuma ve büyük final mücadelesi.
+e1589|Ritim duygunu geliştir
+e1590|Temel vuruş, alt bölümler, esler ve ilk zorluklar.
+e1591|Ölçülerde ustalaş
+e1647|Dengeni, alt bölümlere ayırmanı ve dinlemeni test edecek bir final oturumu.
+e1648|Aralıklar, yedililer, gamlar ve kadanslar: büyük kulak testi.
+e1649|Teori Bölüm Sonu Canavarı
+e1650|Büyük Premium tekrarı: çevrimler, dereceler, ilgili tonlar ve beşliler çemberi.
+e1651|Premium Ön İzleme — bu görevin kilidini aç
+e1652|Premium mücadelelerine ön bakış
+e1653|Premium mücadeleleri
+e1654|Premium ile gerçekten neler çalışabileceğini işte burada görebilirsin. Erişimini etkinleştirene kadar görevler kilitlidir.
+e1655|Tam da ihtiyacın olan beceriye odaklanan kısa, hedefli ve tekrar oynanabilir pratikler.
+e1656|Nota okuma, ritim, kulak ve teori. Mücadeleler giderek daha zorlu hale geliyor.
+e1657|Premium'un kilidini aç
+e1658|Hiç beklemeden dilediğin kadar pratik yap.
+e1659|Avatarını mağazada özelleştirmek için her pazartesi ana sayfadan alabileceğin bir bonus.
+e1660|Aralıklar, akorlar, melodiler, kalın ve ince sesler.
+e1661|Tüm teori
+e1662|Yazılı aralıklar, akorlar, donanımlar, terimler.
+e1663|İleri seviyeler
+e1664|Tam fa anahtarı, değiştirici işaretli notalar, gruplar halinde okuma, ritim dikteleri, değerler ve ölçü sayıları.
+e1665|Tüm şarkı koleksiyonun
+e1666|Sandıklardan kazandığın Orta seviyeden ⚡ Aşırı seviyeye kadar tüm şarkılar çalınabilir hale gelir.
+e1667|Mümkün olduğunca çok nota okumak için 60 saniyen var.
+e1668|Zor görevler
+e1669|Her 3 günde bir mücadele, ödülü ise bir görev sandığı.
+e1670|Tam pratik
+e1671|Her gün dört alanda alıştırmalar.
+e1672|Okulun tarafından hediye edildi.
+e1673|Bir arkadaşını davet ettiğin için teşekkürler!
+e1674|Seni davet eden arkadaşın sayesinde hoş geldin hediyesi.
+e1675|, ardından istersen 7 günlük ücretsiz denemeyle devam et
+e1676|{} Tüm Solfito'nun tadını çıkar{}.
+e1677|<0>⭐ 2 çocuk ve üzeri için ideal</0>
+e1678|4 profile kadar · haftada sadece <0>{}</0>
+e1679|· taahhütsüz
+e1680|4 profil, her birinin kendi ilerlemesi
+e1681|Tümü Premium, çevrim içi kaydedilir
+e1682|🪙 Her çocuk için haftalık {} altın
+e1683|Çocuklar için e-posta gerekmez
+e1684|Tek kişi için tüm Solfito
+e1685|🪙 Her hafta {} hediye altın
+e1686|İlerleme çevrim içi kaydedilir
+e1687|Çocuk, genç veya yetişkin için
+e1688|✓ Seçildi
+e1689|Seç
+e1690|ailedeki 4 profil için
+e1691|Ücretsiz denemen {} tarihine kadar geçerli.
+e1724|Her 3 günde bir açılacak bir görev sandığıyla gelen bir mücadele: altın, XP, seri dondurma ve bazen avatarın için nadir bir eşya.
+e1725|Bu adım Premium'a dahildir
+e1726|Dört alanda ilerleme, görevler ve mücadeleler içeren rehberli bir yol izle.
+e1727|<0>7 günlük ücretsiz deneme</0>, ardından başlayan fiyatlarla:
+e1728|Başlayan fiyatlarla:
+e1729|{} Yıllık plan ile haftalık 1,15 €.
+e1730|🎁 Bonus: 🪙 Her hafta {} hediye altın
+e1731|Planları gör
+e1732|Premium Özeti
+e1733|<0>İlk ödeme</0><1>{}</1>
+e1734|deneme süresinin sonunda,
+e1735|Denememi başlat
+e1736|Öde ve Premium'a devam et
+e1737|Kodun
+e1738|Özet
+e1739|Reşitim veya çocuğu için abone olan ebeveynim. <0>
+e1740|Şunları kabul ediyorum:
+e1741|satış koşulları
+e1742|ve Premium'a hemen erişmek istiyorum: {}bu dijital içerik için 14 günlük cayma hakkımı kaybettiğimi kabul ediyorum.
+e1743|🔒 Stripe ile güvenli ödeme: Kart bilgilerin Stripe formuna girilir, Solfito tarafından asla görülmez veya kaydedilmez.
+e1744|🔒 Güvenli ödeme
+e1745|Ödemeyi kapat
+e1746|Stripe formu: Kart bilgilerin doğrudan Stripe'a gider, Solfito'ya asla gitmez.
+e1747|Form yükleniyor…
+e1748|entegre form kullanılamıyor
+e1749|Entegre ödeme açık
+e1750|Ödeme onaylandı
+e1751|Ödeme onaylandı!
+e1752|⏳ Premium etkinleştiriliyor…
+e1753|⭐ Premium etkinleştirildi: Tüm derslerin, şarkıların ve alıştırmaların kilidi açıldı.
+e1754|Ödemen alındı. Premium birazdan etkinleşecek: Gerekirse sayfayı yenile.
+e1755|Premium'u başlatmak için giriş yap.
+e1756|Entegre form:
+e1757|Ödeme formu gösterilemedi. 20 saniye sonra tekrar dene: Bunun yerine Stripe ödeme sayfası açılacak.
+e1759|Stripe ödeme sayfası açılıyor…
+e1762|Ödeme: {}{}
+e1763|🎉 Premium etkinleşti!
+e1764|Ödeme alındı: Premium birazdan etkinleşecek. Gerekirse sayfayı yenile.
+e1765|Aboneliğini yönetmek için giriş yap.
+e1768|Abonelik: {}
+e1769|Bir daha asla pilin bitmesin
+e1770|Premium ile beklemeden, istediğin kadar pratik yaparsın.
+e1771|Kulağını eğit
+e1772|Aralıklar, akorlar, gamlar, kadanslar… ve gerçek bir müzisyen olmak için {} özel alıştırma.
+e1773|Çalınacak {} şarkı
+e1774|Beethoven, Mozart, Yılbaşı, TikTok'un popüler melodileri… Nota nota rehberlik, puanlar ve rekorlarla.
+e1775|{} hedefli meydan okuma
+e1776|Tam olarak takıldığın konuları çalışmak için kısa seanslar.
+e1777|80 rehberli ders
+e1778|Açık anlatımlar, dinlenecek örnekler ve anladığını kontrol edecek bir soru.
+e1779|Pilin mi bitti? Premium ile bir daha asla
+e1780|Sınırsız pil: Beklemeden, istediğin kadar pratik yapmaya devam edersin.
+e1781|Tebrikler, 1. bölüm bitti!
+e1782|Devamı seni bekliyor: Müzik kulağı, teori, yeni ritimler ve onlarca şarkıyla 6 bölüm daha.
+e1783|Art arda {} gün, tebrikler!
+e1784|Çok düzenlisin: Daha da ileri gitme zamanı! Premium ile her hafta ek olarak {} hediye altın.
+e1785|Harika bir seri, tebrikler!
+e1786|Harika ilerliyorsun. Premium ile daha da ileri gitmek için şarkıların, müzik kulağının ve sınırsız pilin kilidini aç.
+e1787|<0>{} sn içinde devam et</0>
+e1788|<0>Aylık pakette taahhüt yok. Ücretsiz olarak devam edebilirsin.</0> <1><2></2></1>
+e1789|{} sn içinde devam et
+e1792|Teklif iste
+e1793|Çevrim içi satın al
+e1794|Solfito Okullar Teklifi
+e1795|<0>Teklif iste</0>
+e1796|Teklif ile
+e1797|<0>Öğretmen veya müzik okulu musunuz?</0><br><1>Öğrencileriniz için bir sınıf kodu (Premium dahil) ve ilerleme takibi · {}</1>
+e1798|Eksik piyano sesleri:
+e1855|🧊 Seri dondurma satın alındı!
+e1861|Sandık açılıyor
+e1862|Şifre en az {} karakter uzunluğunda olmalı, harf ve rakam içermelidir.
+e1863|Doğrulama (anti-robot)
+e1866|⚠️ Bu bağlantının süresi dolmuş veya daha önce kullanılmış. Giriş yap veya yeni bir doğrulama e-postası iste.
+e1867|E-posta doğrulandı ✅ Hesabın hazır!
+e1868|Çıkış yapıldı. İlerlemen hesabında saklı.
+e1870|Çevrim içi yedekleme:
+e1871|Çevrim içi okuma:
+e1872|İlerleme bulundu: Seviye {} ☁️
+e1873|<0>Seviye {}</0> · {} XP<br><1>{} ders · {} şarkı · {} alıştırma</1>
+e1874|Hangi ilerleme saklansın?
+e1875|Bu cihaz ve hesabın aynı ilerlemeye sahip değil. Saklamak istediğini seç: Diğeri değiştirilecek.
+e1876|<0>☁️ Hesabım</0>{}
+e1877|Hesaptaki ilerleme saklandı ☁️
+e1878|Bu cihazdaki ilerleme saklandı
+e1879|⚠️ Çevrim dışı: İlerlemen bağlantı geri geldiğinde gönderilecek.
+e1880|⚠️ Hesap hizmeti şu anda kullanılamıyor.
+e1881|✅ İlerleme çevrim içi kaydedildi
+e1882|☁️ Giriş yapıldı
+e1883|📩 E-postanı doğrula
+e1884|<0>{}</0> hesabın doğrulama bekliyor. Etkinleştirmek için e-postana gelen bağlantıya tıkla.
+e1885|Doğruladım, giriş yap
+e1886|E-postayı tekrar gönder
+e1887|Başka bir adres kullan
+e1888|☁️ İlerlemeni kaydet
+e1889|İlerlemelerini asla kaybetmemek ve telefonunda, tabletinde ya da başka bir bilgisayarda bulmak için ücretsiz bir hesap oluştur.
+e1890|Şifremi değiştir
+e1891|Şifre oluştur
+e1892|☁️ Hesabım
+e1893|Çıkış yap
+e1894|Hesabımı sil
+e1895|<0>📩 <1>E-posta adresini doğrula</1>: Yedeklemeyi etkinleştirmek için <2>{}</2> adresine gönderilen bağlantıya tıkla.</0>
+e1896|({} XP'n)
+e1897|<0>💾 <1>İlerlemeyi kaydetmek için bir hesap oluştur</1>{}. Ücretsizdir ve tüm cihazlarında bulabilirsin.</0><2>
+e1898|Solfito hesabını oluştur
+e1899|Seni tekrar görmek güzel!
+e1900|Yaşın
+e1901|<0><1>Kaç yaşındasın?</1></0>
+e1902|<0><1>15 yaşından küçük müsün?</1> Ebeveyninden şu kutucuğu işaretlemesini iste: «Ebeveynim (veya yasal vasiyim) ve bu hesaba izin veriyorum.»</0>
+e1903|<0>(en az {} karakter, harf ve rakam)</0>
+e1904|Hesabımı oluştur
+e1905|Mevcut ilerlemen saklanacak ve hesabına bağlanacak. Kaydedilenler: E-posta adresin, adın ve ilerlemen. 15 yaşından küçük müsün? Hesabını bir ebeveyninle oluştur. Hesap oluşturarak şunları kabul etmiş olursun:
+e1906|kullanım koşullarını
+e1907|ve
+e1908|gizlilik politikasını
+e1909|Şifreni mi unuttun?
+e1910|<0><1>Şifre</1>{}</0> {} {}
+e1911|⏳ {} sonra tekrar dene
+e1959|<0><1>Yeni şifre</1> <2>(En az {} karakter, harf ve rakamlar)</2></0> {}
+e1960|Kaydet
+e1961|Şifre değiştirildi ✅
+e1962|Son ilerlemen henüz gönderilemedi (bağlantı yok). Şimdi çıkış yaparsan kaybolacak.
+e1963|Yine de çıkış yapılsın mı?
+e1964|Çıkış yap
+e1965|Oturumu açık tut
+e1966|Çıkış yapıldı. İlerlemen hesabında kayıtlı kalır.
+e1967|Çevrim içi ilerlemen kalıcı olarak silinecek.
+e1968|Hesabın silinsin mi?
+e1969|Sil
+e1970|Bu işlem geri alınamaz.
+e1971|Son kontrol
+e1972|Önce aboneliğini iptal et
+e1973|Premium aboneliğin hâlâ aktif. Ücret alınmasını istemiyorsan önce aboneliğini iptal et, ardından hesabını sil. Bunu hemen şimdi yapabilirsin.
+e1974|Silme işlemi başarısız oldu. Daha sonra tekrar dene.
+e1975|Hesabın silindi.
+e1976|Google ile giriş yapıyorsun. Bir şifre belirleyerek e-posta adresinle de giriş yapabilirsin.
+e1977|<0><1>Mevcut şifre</1></0>{}
+e1978|Mevcut şifreni mi unuttun?
+e1979|E-posta ile bağlantı al
+e1980|{} <0><1>Yeni şifre</1> <2>(En az {} karakter, harf ve rakamlar)</2></0> {} <3><4>Yeni şifreyi onayla</4></3> {}
+e1981|{}Diğer cihazlarındaki oturumlar kapatılacak.
+e1982|Çok fazla deneme. {} dk sonra tekrar dene veya « E-posta ile bağlantı al » seçeneğini kullan.
+e1983|Mevcut şifreni gir.
+e1984|İki yeni şifre eşleşmiyor.
+e1985|Yeni şifre mevcut şifrenden farklı olmalıdır.
+e1986|Çok fazla deneme. 10 dk sonra tekrar dene veya « E-posta ile bağlantı al » seçeneğini kullan.
+e1987|Mevcut şifre yanlış.
+e1988|Şifre değiştirildi ✅ Diğer cihazlarındaki oturumlar kapatıldı.
+e1989|Şifre oluşturuldu ✅
+e1990|Şifreyi göster
+e1991|Şifreyi gizle
+e2000|Solfito uygulamasını yükle
+e2001|<0>Tebrikler! Uygulamada devam et</0><1>Google Play'de ücretsiz: tam ekran, internetsiz ve serinin widget'ı ile.</1>
+e2002|Yükle
+e2006|{} günlük serin harika!
+e2007|Tekrar geldin, bu harika!
+e2008|{}Serini asla kaybetmemek için ücretsiz hesabını oluştur: seri bitmeden önce sana e-posta göndeririz ve ilerlemen tüm cihazlarında korunur.
+e2009|Serini koru
+e2011|Serini koru: ücretsiz hesabını oluştur (30 saniye).
+e2013|Tekrar çalışılacak notalar
+e2014|🔒 Bu ders Yol'da ilerledikçe açılır.
+e2015|Pek sayılmaz.
+e2016|🔗 Bağlantı kopyalandı!
+e2017|Kopyalanamadı: bağlantıyı elle seç.
+e2018|Solfito'da müzik öğreniyorum, sen de katıl!
+e2019|📋 Rapor kopyalandı
+e2020|Kopyalanamadı: metni elle seç.
+e2021|🤚 Sol el: melodi daha pes çalınır, fa anahtarı tarafında.
+e2022|Ücretsiz denemeni başlatmak için hesabını oluştur: Premium aboneliğin tüm cihazlarında bu hesaba bağlanacak.
+e2023|Tüm ilerlemen bu cihazda VE hesabında silinecek. Bu işlem kalıcıdır.
+e2024|Tüm ilerlemen silinecek. Bu işlem kalıcıdır.
+e2025|Tüm ilerlemen silinsin mi?
+e2079|<0>« Telefona ekle »</0> seçeneğini seç.
+e2080|Adres çubuğunun sağına bak: oradaysa {} simgesine tıkla.
+e2081|Aksi takdirde: <0>…</0> menüsü (sağ üstte), ardından <1>« Uygulamalar »</1>, sonra <2>« Bu siteyi uygulama olarak yükle »</2>.
+e2082|<0>« Yükle »</0> düğmesine tıkla.
+e2083|Safari menü çubuğunda <0>« Dosya »</0> menüsünü aç.
+e2084|<0>« Dock'a Ekle »</0> seçeneğini seç.
+e2085|Chrome'un {} menüsüne dokun (sağ üstte).
+e2086|<0>« Ana ekrana ekle »</0> ve ardından <1>« Yükle »</1> seçeneğini seç.
+e2087|Adres çubuğunun sağına bak: oradaysa {} « Solfito uygulamasını yükle » simgesine tıkla.
+e2088|Aksi takdirde: {} menüsü (sağ üstte), ardından <0>« Yayınla, kaydet ve paylaş »</0>, sonra <1>« Sayfayı uygulama olarak yükle »</1>.
+e2089|Bu seçenekleri bulamıyorsan Solfito zaten yüklü olabilir: uygulamalarında "Solfito"yu ara.
+e2090|📲 Yükleniyor…
+e2091|Dokun
+e2092|Solfito'yu <0>Safari</0>'de aç, ardından dokun:
+e2093|{} <0>Paylaş</0> düğmesi <1>
+e2094|(iPhone'da ekranın alt kısmında).
+e2095|Aşağı kaydır ve <0>« Ana Ekrana Ekle »</0> seçeneğini seç.
+e2096|<0>« Ekle »</0> düğmesine dokun: Solfito simgesi diğer uygulamalarının yanında görünür.
+e2097|Solfito artık çevrim dışıyken bile bir uygulama gibi açılacaktır.
+e2098|Anladım
+e2099|Tarayıcın bildirimleri desteklemiyor.
+e2100|Bildirimler reddedildi: tarayıcı ayarlarından izin verebilirsin.
+e2101|🔔 Hatırlatıcı aktif: Serini yapmadıysan Solfito akşam seni uyaracak.
+e2102|Solfito bu cihaza yüklendi ✓ İnternet olmadan da çalışır.
+e2103|Solfito'yu ana ekranına yükle: internetsiz bile bir uygulama gibi açılır.
+e2104|<br><0>Başlangıç:
+e2105|Akşam hatırlatıcısı
+e2106|<0>🔔 Akşam hatırlatıcısı</0><br><1>Serini korumak için bugün henüz oynamadıysan bir bildirim alırsın.</1> {}
+e2107|Tarayıcın MIDI klavyeleri desteklemiyor: Chrome veya Edge kullan.
+e2108|🎹 {} bağlandı!
+e2109|Klavye algılanmadı: USB ile bağla, otomatik olarak tanınacaktır.
+e2110|MIDI klavye erişimi reddedildi.
+e2111|Bu tarayıcıda mevcut değil (Chrome veya Edge kullan).
+e2112|Bağlandı: {}. Şarkıları çal ve alıştırmaları kendi tuşlarında yanıtla.
+e2113|Gerçek tuşlarda çalmak için bir elektronik klavyeyi USB ile bağla.
+e2114|Yenile
+e2115|Bağlan
+e2116|« Şarkı Söyle » düğmesine bas ve notayı uzat.
+e2117|🔊 Notayı dinle
+e2118|« la », « u » diye şarkı söyle veya mırıldan. Herhangi bir oktav olur. Sitenin sesi mikrofonu etkiliyorsa kulaklık kullan.
+e2119|Bu tarayıcı mikrofon kullanımına izin vermiyor.
+e2120|Mikrofon reddedildi veya bulunamadı. Tarayıcında Solfito için mikrofona izin ver.
+e2121|Seni dinliyorum… notayı söyle ve uzat.
+e2122|· biraz daha tiz!
+e2123|· biraz daha pes!
+e2124|Söylediğin nota: {}{}
+e2125|Henüz değil! Notayı tekrar dinle, sonra yeniden dene.
+e2126|Bir {} söyle (Do'dan sonra)
+e2127|Bu notayı söyle: {}
+e2283|🎁 Bu sandığı açmak için ünitedeki tüm adımları tamamla.
+e2284|Ünite hediyesi
+e2285|Tüm şarkılara sahipsin 🏆
+e2286|Bugünkü ücretsiz sandığın hazır!
+e2287|🪙 {} karşılığında bir sandık aç.
+e2288|İçinde yeni bir şarkı var.
+e2289|Bir sonraki ücretsiz sandık yarın ya da oynayarak {} altın daha kazan.
+e2290|Premium olmadan en fazla {} Başlangıç şarkısı oynayabilirsin: 1. bölümdeki 4 şarkı ve sandıklardan kazandığın ilk 4 şarkı.
+e2291|Sandığı aç
+e2292|Şanslar ve kurallar
+e2293|Günde 1 ücretsiz sandık, sonra 🪙 {} (oynayarak kazanılan altınlar, asla satın alınmaz).{}
+e2294|🪙 {} gerekiyor. Alıştırmalarla, görevlerle ve haritadaki ünite sandıklarıyla altın kazan.
+e2295|Yeni şarkı!
+e2296|Koleksiyonun için yeni şarkı
+e2297|Artık senin, hemen oyna.
+e2298|Zaten {} ücretsiz şarkına sahipsin: bu şarkı Premium ile oynanır.
+e2299|Seviye {}: Premium ile oynanır.
+e2300|Ücretsiz sandığımı aç
+e2301|“{}” sandıklarda
+e2302|Onu kazanmak için sandıkları aç. Bir {} şarkısı çıkma şansı: <0>{}</0>.
+e2303|indirme başarısız
+e2304|⏳ Premium içerik yükleniyor…
+e2305|Bağlantı yok
+e2306|Bağlantı çok yavaş
+e2307|Premium dersler ve alıştırmalar internetten yüklenir. Wi-Fi'ye veya mobil veriye tekrar bağlanıp yeniden dene.
+e2308|Premium içerik yüklenemedi. Bağlantını kontrol et ve yeniden dene.
+e2309|<0>İpucu: Solfito'yu bir kez internetle aç, ardından uygulama açık kaldığı sürece Premium dersler kullanılabilir kalır.</0>
+e2328|Soru:
+e2329|⏹ Okumayı durdur
+e2330|🔊 Dersi dinle
+e2331|Bölüm {} / {}
+e2332|Okuma durduruldu
+e2333|Sesin okuması için bir paragrafa da dokunabilirsin.
+e2334|“Atla” ve “Geri” sesi başlatır ve bir bölümden diğerine geçer.
+e2335|⏳ Hazırlanıyor…
+e2336|Sesli okuma bu tarayıcıda kullanılamıyor.
+e2337|Bu cihazda bazı bölümler için Türkçe ses bulunamadı.
+e2338|Hızlı
+e2339|Okumada ileri veya geri git
+e2340|Ses hızı
+e2341|<0>Okuma durduruldu</0>
+e2342|<0>“Atla” ve “Geri” sesi başlatır ve bir bölümden diğerine geçer.</0>
+e2343|<0>Öğretmenin hızı</0>
+e2347|⭐ Aboneliğim
+e2348|Aboneliğin yükleniyor…
+e2349|Abonelik:
+e2350|Şu anda aboneliğin yüklenemiyor ({}).
+e2351|Stripe sayfasını aç
+e2352|⏹ <0>İptal kaydedildi.</0> Premium <1>{}</1> tarihine kadar aktif kalır. Başka bir ödeme alınmayacak.
+e2353|🎁 <0>Ücretsiz deneme</0> <1>{}</1> tarihine kadar. İlk ödeme: Daha önce iptal edilmediği sürece o gün {}.
+e2354|Premium <0>{}</0> tarihine kadar açık kalır: Devam etmek için bu tarihten önce kartını güncelle veya faturayı öde.
+e2355|Premium duraklatıldı: Tekrar kullanmak için kartını güncelle veya faturayı öde.
+e2356|<0>Şimdi öde</0>
+e2357|⚠️ <0>Son ödeme başarısız oldu.</0> {}
+e2358|✅ <0>Aktif.</0> Sonraki ödeme: <2>{}</2> tarihinde <1>{}</1>.
+e2359|Bu hesapta aktif bir abonelik yok.
+e2360|Kart
+e2362|Kayıtlı ödeme yöntemi yok
+e2363|Ödendi
+e2364|Ödenecek
+e2365|İptal edildi
+e2366|Ödenmedi
+e2367|↩︎ Aboneliğimi tekrar etkinleştir
+e2368|📅 <0>{}</0> planına geçiş <1>{}</1> tarihinde planlandı.
+e2369|Bu değişikliği iptal et
+e2370|🔁 Planı değiştir
+e2371|<0>Gör</0>
+e2372|(ilk fatura deneme süresinin sonunda gelecek)
+e2373|Henüz fatura yok{}.
+e2374|💳 Ödeme yöntemi
+e2375|Kartı değiştir
+e2376|🧾 Faturalarım
+e2377|Başka bir ihtiyaç (fatura adresi…)?
+e2378|Tutar hesaplanıyor…
+e2379|Bu zaten senin planın.
+e2380|⚠️ Solo planı ile yalnızca ana profil Premium kalır ve çevrim içi yedeklenir. Diğer profiller cihazda kalır.
+e2381|Yıllık planın <0>12 aylık bir taahhüttür</0>: <1>{}</1> planına geçiş <2>{}</2> tarihinde otomatik olarak yapılacak. O zamana kadar hiçbir şey değişmez.
+e2382|Sonrasında: {}.
+e2383|Ücretsiz denemedesin: <0>bugün ödenecek bir şey yok</0>. Deneme sonunda: {}.
+e2384|Kalan tutar sonraki ödemelerin için kredi olarak saklanır.
+e2385|Bugün ödenecek tutar: <0>{}</0> <1>(mevcut planında ödediğin süre düşülmüştür)</1>.
+e2386|Sonrasında: {}.{}
+e2387|Bu değişikliği planla
+e2388|Değişikliği onayla
+e2389|🔁 {} planına geç
+e2390|Plan değiştiriliyor…
+e2391|<0>Ödemeyi onayla</0>
+e2392|🔐 Bankandan onay
+e2393|Plan değiştirildi
+e2394|📅 Değişiklik {} tarihinde planlandı.
+e2395|✅ {} planına geçtin.
+e2396|Yükleniyor…
+e2397|Ücretsiz denemedesin: <0>hiçbir ödeme alınmayacak</0>.
+e2398|İptalden sonra yeni bir ödeme alınmaz.
+e2399|Hesap: <0>{}</0>
+e2400|Premium <0>{}</0> tarihine kadar aktif kalır, ardından hesabın ücretsiz plana döner. İlerlemen korunur.
+e2401|Aboneliğimi koru
+e2402|İptali onayla
+e2403|İptal ediliyor…
+e2404|Abonelik iptal edildi
+e2405|Hiçbir ödeme alınmayacak.
+e2406|Yeni bir çekim yapılmayacak.
+e2407|İptal kaydedildi
+e2408|Tarih: <0>{}</0>
+e2409|Bu onayı saklayabilirsin (ekran görüntüsü alabilirsin). {} tarihine kadar «Aboneliğimi yeniden başlat» seçeneğiyle fikrini değiştirebilirsin.
+e2410|Aboneliğimi gör
+e2411|Yeniden başlatılıyor…
+e2412|Abonelik yeniden başlatıldı
+e2413|✅ Aboneliğin devam ediyor.
+e2414|Değişiklik iptal ediliyor…
+e2415|Plan değişikliği iptal edildi.
+e2416|Form hazırlanıyor…
+e2417|💳 Kartı değiştir
+e2418|Yeni kart kaydediliyor…
+e2419|✅ Yeni kart kaydedildi ve ödeme yapıldı.
+e2420|Yeni kart kaydedildi ancak ödeme yine başarısız oldu: bankanla iletişime geç.
+e2421|✅ Yeni kart kaydedildi.
+e2422|7 nota, dizek, sol ve fa anahtarları, temel vuruş, ilk nota değerleri ve ölçü.
+e2423|Oku ve say
+e2424|Referanslarla okuma, yarım vuruşları sayma, pes ve tiz sesler, ilk aralıklar ve akorlar, tam sesler, yarım sesler ve majör gam.
+e2425|Kulak uyanıyor
+e2426|Temel Düzey
+e2427|Kulaktan ikililer, üçlüler, dörtlüler, beşliler ve altılılar, gam dereceleri, çevrimler, 4 vuruşluk ölçü.
+e2428|Akorlar ve gamlar
+e2429|Yedililer, eksilmiş ve artmış akorlar, minör gamlar, ilgili tonlar, 3 ve 2 vuruşluk ölçüler ve 6/8'lik ölçü.
+e2430|Ritimler ve renkler
+e2431|Diyezli ve bemollü tonlar, beşliler çemberi, senkoplar, eksik ölçüler, ters vuruşlar, kadanslar ve melodik hafıza.
+e2432|Tarz ve ifade
+e2433|Hızlı ve karma okuma, gelişmiş üçlemeli ritimler, artikülasyonlar, vurgular ve müzikal formlar.
+e2434|Bağımsızlığa doğru
+e2435|Deşifre okuma ve son meydan okumalar: Nota karşısında tamamen özgür olmak.
+e2436|Pratik
+e2437|{} · pratik
+e2438|Şarkı: {}
+e2439|Bölüm {} sınavı
+e2440|Ünite meydan okuması
+e2441|Tekrar
+e2442|3 üzerinden {} yıldız{}
+e2443|Önce bu ünitedeki alıştırmaları tamamla.
+e2444|karma alıştırmalar
+e2445|Şarkı bulunamadı.
+e2446|🎵 Yeni şarkı açıldı: {}
+e2447|🎵 Adım tamamlandı · Yola devam et →
+e2448|Bölüm {} tamamlandı!
+e2449|« {} » kupası kazanıldı
+e2450|🏆 Bölüm {} « {} » tamamlandı! Kazanılan kupa: +{} XP ve 🪙 {}.
+e2451|Bölüm {} « {} » açıldı{}.
+e2452|👑 Bölüm « {} » ustalaşıldı! +{} XP · 🪙 +{}
+e2453|Bölüm sınavı
+e2454|Çalınacak şarkı
+e2455|<0>{} soru · geçmek için {}/{}</0>
+e2456|<0>Piyanoda sonuna kadar çal</0>
+e2457|(tamamlandı, 3 üzerinden {} yıldız{})
+e2458|(istediğin zaman çalabilirsin)
+e2459|<0>👑 Ustalaşıldı</0>
+e2460|<0>🏆 Tamamlandı</0>
+e2461|<0>Ücretsiz</0>
+e2462|<0>🔒 Kilitli</0>
+e2463|<0>{}</0> <1><2>Bölüm {} · {}</2><3>{}</3><4>{}</4> <5><6></6></5> <7>{}/{} adım · ★ {}/{} · {} ünite</7></1> {}<8>{}</8>
+e2464|{}Bu bölümü açmak için Bölüm {} sınavını tamamla. Programda: {}.
+e2465|<0><1>Ünite {} · {} {}</1>
+e2466|Ünite tamamlandı · adımlarını gözden geçirmek için dokun
+e2467|Ünite tamamlandı · 🎁 açılacak sandık
+e2468|{} adım{} tamamlandı{} / {}
+e2469|Gelecek {} adım · {}…
+e2470|Ünite sandığı
+e2471|Açıldı
+e2472|🎁 Açılmaya hazır!
+e2473|Üniteyi bitir
+e2474|<0>Sırada, Premium ile</0>
+e2475|{} bölüm{} daha
+e2476|Devam etmek için Bölüm {} sınavını tamamla. 7 gün ücretsiz deneme.
+e2477|🌙 Bugünkü {} yeni adımını tamamladın.
+e2478|Yolda gör ↓
+e2479|Bugün: <0>{}/{}</0> yeni Premium adımı
+e2480|<0>Tekrarlar, meydan okumalar, sınavlar ve şarkılar dahil değildir.</0>
+e2481|<0>Bölüm 1 ücretsizdir. 2 ile {} arasındaki bölümler Premium ile açılır.</0>
+e2482|🏆 Tüm yolu tamamladın! Tüm yıldızları ve taçları kazanmak için adımları tekrar oyna.
+e2483|🎉 Bravo, ücretsiz bölümü bitirdin! Yola devam etmek Premium ile mümkündür.
+e2484|<0>{} Bölüm {}: {}</0><1>{}/{} adım · ★ {} yıldız · 🏆 {}/{} kupa</1>
+e2485|🔁 Tekrarlar
+e2486|🧭 Konuya göre
+e2487|Yol görünümü
+e2488|Tümü
+e2489|🎯 Meydan Okumalar
+e2490|Bu alanda henüz okunmuş ders yok.
+e2491|Henüz hiçbir ders okumadın.
+e2492|▶ Yola devam et
+e2493|{} Sen yolda ilerledikçe burada görünecekler.
+e2494|Daha önce okuduğun dersleri istediğin zaman tekrar gözden geçirebilirsin. Yeni dersler şu bölümde açılır:
+e2495|Alanlar
+e2496|<0>Yol tamamlandı</0>
+e2497|Bravo, hepsini bitirdin!
+e2498|Tüm yıldızları kazanmak için adımları tekrar oyna.
+e2499|Yolu gör
+e2500|<0>Ücretsiz bölüm tamamlandı</0>
+e2501|Devamı Premium'da seni bekliyor
+e2502|6 bölüm daha: müzik kulağı, teori, ritimler ve şarkılar. 7 gün ücretsiz.
+e2503|Ders
+e2504|· <0>Ünite {}</0>
+e2505|{} · Bölümün {}/{} adımı
+e2506|🎁 {} hediyesi: İçeriği hesabına eklendi.
+e2507|Bölüm {} · Ünite {}
+e2508|Ünite {}
+e2509|{} ünite{} sonra « {} » bölümü sınavı var.
+e2510|Geriye sadece « {} » bölümü sınavı kaldı!
+e2511|🎁 Ünite hediyesini aç
+e2512|Ünite tamamlandı!
+e2513|Ünite tamamlandı
+e2514|Sandık açıldı!
+e2515|Çok nadir
+e2516|Efsanevi
+e2517|Hediyeye dokun!
+e2518|Tekrar!
+e2519|Son dokunuş: Açılıyor!
+e2520|Hediyeye dokun ({} defa)
+e2521|Şans: {}
+e2522|Hediye
+e2523|Hediye açıldı!
+e2524|{} hediyesi
+e2525|Haftalık Premium bonusun
+e2526|{} altın seni bekliyor. Her pazartesi yeni bir bonus gelir.
+e2527|{} {} al
+e2528|+{} altın. Gelecek pazartesi görüşürüz.
+e2529|🪙 +{} altın
+e2530|Hoş geldin! Ben Mélo. İlk dersin için « Başla » butonuna dokun 🎵
+e2531|Günün görevi 🪙 15 kazandırıyor. Denemek ister misin?
+e2532|Mağaza için yeterince altının var 🛍️!
+e2533|Biliyor muydun? 7 nota olan Do Re Mi Fa Sol La Si eski bir Latince ilahiden geliyor 🎶
+e2534|🔥 Art arda 3 doğru!
+e2535|⚡ Art arda 5 doğru, tebrikler!
+e2536|🌟 Art arda 8 doğru, inanılmaz!
+e2537|🏆 Art arda 10 doğru, harika!
+e2538|Harika! Sevinçten dans ediyorum!
+e2539|Tebrikler, devam edelim mi?
+e2540|Önemli değil, birlikte tekrar deneyelim!
+e2541|🔥 En iyi doğru cevap serisi: <0>{}</0>
+e2542|Yeni seviye
+e2543|Seviye {}!
+e2544|Artık « {} » oldun
+e2545|Süper!
+e2546|<0>🔥</0><1>Art arda {} gün!</1>
+e2547|Bir sonraki <0>{}</0> içinde yenilenecek.
+e2548|Sınırsız
+e2549|Pilimi doldur
+e2550|Art arda {} gün{}
+e2551|Korumak için {} dondurma{} hakkın var.
+e2552|Serini büyütmek için her gün en az bir alıştırma yap. Rekorun: <0>{} gün{}</0>.{}
+e2553|Altın
+e2554|Dersleri, görevleri ve antrenmanları tamamlayarak altın kazanırsın; Premium da her hafta {} altın verir. Mağazada avatarını süslemek için kullanılır. Satın alınamaz.
+e2555|Her doğru cevap XP kazandırır. <0>{} XP</0> daha lazım, seviye {} olmak için.<1><2></2></1>
+e2556|İlerlememi gör
+e2557|{}: {}. Daha fazla bilgi al
+e2558|Sayaçların
+e2559|↺ Kartlara geri dön
+e2560|<0>Son kart</0>
+e2561|Önceki kart
+e2562|Ders ilerlemesi
+e2563|Bu ipucunu bir daha gösterme
+e2564|<0>İpucu:</0> Daha büyük bir klavye için telefonunu yan çevir.
+e2565|👆 Dinlemek için <0>herhangi bir tuşa dokun</0>. Piyanoda her tuş bir nota çalar.
+e2566|<0>Siyah tuşlara</0> bak: <1>2'li gruplar</1> ve <2>3'lü gruplar</2> halindedirler. Yönümüzü onlar sayesinde buluruz.
+e2567|<0>Do</0> notası, <1>2 siyah tuşun hemen solundaki</1> beyaz tuştur. Bir Do bul ve çal!
+e2568|Do notasından sonra <0>Re, Mi, Fa, Sol, La, Si</0> gelir, ardından yeni bir Do başlar: Bu 7 nota tüm klavyede tekrarlanır. Parlayan tuşu takip ederek <1>Do Re Mi Fa Sol</1> çal ▼.
+e2569|<0>Sağa</0> doğru ses daha <1>tizleşir</1> 🐦. <2>Sola</2> doğru ise daha <3>kalınlaşır</3> 🐻. Klavyenin her iki ucundaki birer tuşu dene, sonra devam et.
+e2570|🎉 <0>Tebrikler, artık piyanoda yönünü bulabiliyorsun!</0> Şimdi ilk şarkını çal: Çalacağın tuş ışıldayacak, kendi ritminde onu takip etmen yeterli.
+e2571|Bu bir {} ({}).
+e2572|✅ Evet, bu bir <0>Do</0>!
+e2573|Bu {}. Do, <1>2 siyah tuşun</1> <0>hemen solundaki</0> beyaz tuştur.
+e2574|Do tuşları parlıyor ▼.
+e2575|✅ Do Re Mi Fa Sol: Harika!
+e2576|O değil: O, {} idi. Parlayan <0>{}</0> tuşunu çal ▼.
+e2577|🌙 « Au clair de la lune » şarkısını çal
+e2578|Çık
+e2579|Daha sağa git ➜
+e2580|⬅ Daha sola git
+e2581|Tüh, o {} idi. <0>{}</0> {} çal: Parlayan tuş ▼
+e2582|Tüh, bu nota değil. <0>{}</0> Dizekte vurgulanan notayı oku veya parlayan tuşu takip et ▼
+e2583|<0>Acele etme, zaman sınırı yok.</0>
+e2584|👉 {}{} çal: Parlayan tuş ▼{}
+e2585|👉 Dizekte vurgulanan notayı oku{}, veya parlayan tuşu takip et ▼{}
+e2586|· bu <0>orta Do</0>
+e2587|🎵 Çaldığın nota {} · {}{}
+e2588|👆 Dinlemek için bir tuşa dokun. İpucu: <0>Do</0>, <1>2 siyah tuşun</1> hemen solundaki beyaz tuştur.
+e2589|Telefonunu çevir
+e2590|Klavye daha büyük ve çalması daha kolay olacak.
+e2591|Dikey kal
+e2592|Bunu bir daha önerme
+e2593|👍 Harika, böyle daha büyük!
+e2594|Noktalı dörtlük nedir?
+e2595|Piyanoda Do notası nasıl bulunur?
+e2596|Sol anahtarı ile fa anahtarı arasındaki fark nedir?
+e2597|Notaları daha hızlı okumak için bir ipucu var mı?
+e2598|Mélo'ya bir soru sor
+e2599|{}<0>Mélo'ya sor</0>
+e2600|Mélo'ya sor
+e2601|<0>Müzik öğretmenin · yapay zekâ</0>
+e2602|Bana müzik hakkında her şeyi sorabilirsin: bir nota, ritim, piyano, bir besteci… Örneklerle basitçe anlatayım. 🎵
+e2603|Dörtlük es nedir?
+e2604|<0>Dörtlük es</0>, dörtlük nota gibi <1>1 vuruş</1> süren bir es'tir… ama ses çıkarmadan! 🤫
+e2605|⭐ Mélo Premium üyelere özeldir: günde {} soru.
+e2606|Selam! Ben Mélo. Bana müzikle ilgili bir soru sor: solfej, ritim, piyano… 🎹
+e2607|Mélo yazıyor
+e2608|Daha fazla soru için yarın yine gel
+e2609|Sorunu yaz…
+e2610|Yeni sohbet
+e2611|Sorun
+e2612|{}Mélo bir yapay zekadır ve hata yapabilir. Adını, adresini veya e-postanı asla paylaşma.{}
+e2613|🙈 E-postanı veya telefon numaranı asla paylaşma.
+e2614|Bugünkü {} sorunu sordun. Yarın yine gel, Mélo seni bekliyor olacak! 🌙
+e2615|Mélo Premium üyelere özeldir.
+e2616|Mélo hazırlanıyor… Biraz sonra tekrar gel.
+e2617|Mélo cevap veremedi. Birazdan tekrar dene (sorun sayılmadı).
+e2618|Bağlantı yok. İnternetini kontrol edip tekrar dene.
+e2621|<0>Google yükleniyor…</0>
+e2622|Devam ederek şunları kabul etmiş olursun:
+e2623|<0>veya e-posta adresinle</0>
+e2624|Şu anda {} ile giriş yapılamıyor.
+e2625|Google ile giriş şu anda kullanılamıyor. E-posta adresini kullan.
+e2626|Robot doğrulamasının tamamlanmasını bekle, ardından Google ile tekrar dene.
+e2627|Google ile giriş yapılamadı. Tekrar dene veya e-posta adresini kullan.
+e2628|🪙 Bugün kazanabileceğin maksimum altını kazandın. Pratik yapmaya devam et: XP ve ilerlemen hâlâ sayılıyor, yarın yine altın kazanabilirsin!
+e2632|📶 Satın almak için internet bağlantısı gerekiyor.
+e2633|Bu eşyaya zaten sahipsin: koleksiyonunda duruyor.
+e2634|Şu anda satın alma işlemi yapılamıyor.
+e2635|📶 Satın almak için internet bağlantısı gerekiyor. Birazdan tekrar dene.
+e2659|az önce
+e2660|{} dk önce
+e2661|{} sa önce
+e2662|{} gün önce
+e2679|3 ile 16 karakter arasında olmalı.
+e2680|Sadece Türkçe karakter içermeyen harfler, rakamlar ve _ (boşluk veya özel karakter yok).
+e2681|En az bir harf içermeli.
+e2682|Yan yana en fazla 4 rakam olabilir.
+e2683|_ karakteri başta, sonda veya art arda olamaz.
+e2684|Bu kullanıcı adına izin verilmiyor. Başka bir tane seç.
+e2685|Zaten alınmış! Başka bir varyasyon dene (rakam veya _ ekle).
+e2686|Önce giriş yap.
+e2687|Bilinmeyen profil.
+e2688|Kullanıcı adı:
+e2689|<0>Kullanıcı adın</0><1>…</1>
+e2690|(bu profil)
+e2691|Kendininkini seç
+e2692|Düzenle
+e2693|<0>Bu kullanıcı adı rastgele seçildi: istersen kendininkini seçebilirsin.</0>
+e2694|<0>Kullanıcı adın{}</0> <1><2>{}</2></1> <3>
+e2695|📋 Kullanıcı adı kopyalandı: {}
+e2696|Kullanıcı adın: {}
+e2697|<0>{} tarihinde tekrar değiştirebilirsin.</0>
+e2698|Haftada bir kez değiştirebilirsin.
+e2699|Kullanıcı adın
+e2700|Bu sana özeldir: başka kimsede aynısı olamaz. {}
+e2701|<0><1>Yeni kullanıcı adı</1></0>
+e2702|3 ile 16 karakter arası: İngilizce harfler, rakamlar ve _
+e2703|Soyadını, adresini veya telefon numaranı kullanma
+e2704|Kötü sözler kullanma: uygunsuz kullanıcı adları değiştirilir
+e2705|Şu anki kullanıcı adın bu.
+e2706|✅ "{}" kullanılabilir!
+e2707|Kullanılabilir değil.
+e2708|Kaydediliyor…
+e2709|{} tarihinde tekrar değiştirebilirsin.
+e2710|Şu anda mümkün değil.
+e2711|🎉 Yeni kullanıcı adın artık {}
+e2712|📶 İnternet bağlantısı gerekiyor. Birazdan tekrar dene.
+e2713|Özel eşyalar:
+e2714|Karakter
+e2715|Aksesuar
+e2716|Arka plan
+e2717|Şununla avatarın:
+e2718|Özel eşyalar!
+e2719|Özel eşya!
+e2720|Sadece senin için: başka hiç kimse bunu {}satın alamaz veya {} kazanamaz.
+e2721|Şimdi kuşan
+e2722|Özel eşyalar
+e2723|Özel eşya
+e2724|✨ Kuşandın! Yeni avatarın sana çok yakıştı.
+e2725|Solfito'dan bir hediye!
+e2726|Solfito ekibi sana {} altın{} hediye ediyor. Güle güle kullan!
+e2727|Solfito ekibi sana avatarın için bu eşyaları hediye ediyor.
+e2728|Solfito ekibi sana avatarın için bu eşyayı hediye ediyor.
+e2729|Hediyeler:
+e2730|· {} altın
+e2740|Platin
+e2741|Isınmış
+e2742|Çalışkan
+e2743|Centurion
+e2744|Yorulmaz
+e2745|Solfito'nun Direği
+e2746|Yaşayan Efsane
+e2747|Tam İsabet
+e2748|10 kez hatasız yap
+e2749|Cerrah
+e2750|25 kez hatasız yap
+e2751|Mükemmeliyetçi
+e2752|50 kez hatasız yap
+e2753|Mutlak Kusursuzluk
+e2754|100 kez hatasız yap
+e2755|Doğru cevap!
+e2756|100 doğru cevap ver
+e2757|Çalışkan öğrenci
+e2758|500 doğru cevap ver
+e2759|Bin kere bravo!
+e2760|1.000 doğru cevap ver
+e2761|Ansiklopedi
+e2762|5.000 doğru cevap ver
+e2763|Müzik dehası
+e2764|10.000 doğru cevap ver
+e2765|Sadık Dost
+e2766|Günün antrenmanını 10 kez tamamla
+e2767|Azimli
+e2768|Günün antrenmanını 50 kez tamamla
+e2769|Sarsılmaz
+e2770|Günün antrenmanını 100 kez tamamla
+e2771|İki hafta
+e2772|Art arda 14 gün
+e2773|İki ay
+e2774|Art arda 60 gün
+e2775|Asırlık
+e2776|Art arda 100 gün
+e2777|Tam bir yıl
+e2778|Art arda 365 gün
+e2779|30 gün müzik
+e2780|Son 90 gün içinde 30 farklı günde oyna
+e2781|60 gün müzik
+e2782|Son 90 gün içinde 60 farklı günde oyna
+e2783|Maratoncu
+e2784|Bir günde 10 alıştırma serisi tamamla
+e2785|Rekor günü
+e2786|Bir günde 300 XP kazan
+e2787|Hafta sonu müzisyeni
+e2788|4 hafta sonu gününde oyna
+e2789|Gece kuşu
+e2790|Saat 21.00'den sonra bir alıştırma tamamla
+e2791|Erkenci kuş
+e2792|Saat 08.00'den önce bir alıştırma tamamla
+e2793|İnsan metronom
+e2794|10 ritim seviyesini tamamla
+e2795|Süreli yarışmada 10 doğru nota
+e2796|Süpersonik
+e2797|Süreli yarışmada 30 doğru nota
+e2798|Işık hızı
+e2799|Süreli yarışmada 40 doğru nota
+e2800|Meraklı
+e2801|İlk dersini oku
+e2802|Çalışkan
+e2803|25 ders oku
+e2804|Bilgin
+e2805|50 ders oku
+e2806|Bilgi küpü
+e2807|100 ders oku
+e2808|Mutlak kulak
+e2809|10 müzik kulağı seviyesini tamamla
+e2810|Profesör
+e2811|10 teori seviyesini tamamla
+e2812|Küçük repertuar
+e2813|5 farklı şarkı çal
+e2814|Konser sanatçısı
+e2815|25 farklı şarkı çal
+e2816|Şarkı avcısı
+e2817|Koleksiyonunda 10 şarkı olsun
+e2818|Koleksiyonunda 25 şarkı olsun
+e2819|İlk kupa
+e2820|Yolculuğun bir bölümünü tamamla
+e2821|Üç bölüm
+e2822|Yolculuk tamamlandı
+e2823|7 bölümün hepsini tamamla
+e2824|Taçlı
+e2825|Bir bölümde uzmanlaş (tüm yıldızları al)
+e2826|Üçlü taç
+e2827|3 bölümde uzmanlaş
+e2828|Solfej kralı
+e2829|7 bölümün hepsinde uzmanlaş
+e2830|Hediye açan
+e2831|5 ünite hediyesi aç
+e2832|Kaşif
+e2833|15 ünite hediyesi aç
+e2834|Maceracı
+e2835|30 ünite hediyesi aç
+e2836|5. seviyeye ulaş
+e2837|15. seviyeye ulaş
+e2838|20. seviyeye ulaş
+e2839|30. seviyeye ulaş
+e2840|Hayvanat bahçesi
+e2841|10 karaktere sahip ol
+e2842|Satın alınmış 10 eşyaya sahip ol
+e2843|Gardırop
+e2844|Satın alınmış 25 eşyaya sahip ol
+e2845|Mağazadaki tüm eşyalara sahip ol
+e2846|Stilist
+e2847|Karakteri, aksesuarı ve arka planı kişiselleştir
+e2848|Dondurma kurtardı
+e2849|Seri dondurucu serini korudu
+e2850|Turbo
+e2851|2× XP takviyesi etkinleştir
+e2852|Eşsiz parça
+e2853|Özel bir eşyaya sahip ol
+e2854|🏅 Profilinde (Rozetler sekmesi) {} yeni madalya{} seni bekliyor{}{}
+e2855|🤫 Gizli ·
+e2856|+ Açılacak {} madalya{}
+e2857|🤫 Keşfedilecek {} gizli madalya{}{} kaldı…
+e2858|fa anahtarında
+e2859|{}{} notası
+e2860|💡 Nota isimleri
+e2861|Bu oyun için satın alınan yardım
+e2862|<0>💡 Nota isimleri</0>
+e2863|Bu oyun boyunca Do, Re, Mi… gösterilir
+e2864|💡 Nota isimleri · {} {}
+e2865|<0>Dizekteki notaları oku. Takıldın mı? Bu oyun için isimlerini göster.</0>
+e2866|Nota kağıdı otomatik kayar
+e2867|{} altın{} eksik. Altın kazanmak için alıştırmaları tamamla!
+e2868|💡 Nota isimleri bu oyun için gösteriliyor (−{} 🪙)
+e2869|Do Re Mi Fa Sol
+e2870|Yazıyla yazılmış ilk 5 nota.
+e2871|7 nota
+e2872|Do, Re, Mi, Fa, Sol, La, Si: klavyede onları bul.
+e2873|Nota dizekte (sol anahtarı): oku ve çal.
+e2874|İki oktav
+e2875|Dizek, orta Do'dan tiz Si'ye kadar (ek çizgiler).
+e2876|Fa♯, Si♭… siyah tuşlar oyuna katılıyor.
+e2877|Tam okuma
+e2878|Diyez ve bemollerle iki oktavlık dizek.
+e2879|Premium ile daha fazla oyun
+e2880|Premium olmadan Piano Challenge günde {} kez oynanabilir. Premium ile: sınırsız oyun, iki oktav, diyezler ve bemoller.
+e2881|Piano Challenge'ın bu seviyesi Premium
+e2882|Dizekte iki oktav, diyezler ve bemoller, tam okuma: klavyede gerçek bir nota okuyucu olmak için.
+e2883|<0>Yeni</0>
+e2884|Bir nota görünecek: klavyede olabildiğince hızlı çal. Kombo, süre, rekor!
+e2885|Henüz oynanmadı
+e2886|Yarın tekrar gel
+e2887|Tekrar edilecek konularla sana özel bir tur.
+e2888|+20 XP ve 🪙 bonus
+e2889|60 saniyede olabildiğince çok nota oku.
+e2890|Sol anahtarı, fa anahtarı, ek çizgiler.
+e2891|Ritimlere doğru zamanda dokun.
+e2892|Müzik kulağı
+e2893|Notaları, aralıkları ve akorları kulağınla tanı.
+e2894|Piyano şarkıları
+e2895|Nota kağıdını okuyarak parçalar çal.
+e2896|Eğlenerek pratik yapabileceğin mini oyunlar. Her oyun sana XP kazandırır ve serini 🔥 ilerletir.
+e2897|🎟️ Bugün <0>{} oyun{}</0> hakkın kaldı.
+e2898|🎟️ Bugünkü {} oyununu oynadın. Yarın tekrar gel ya da Premium ile sınırsız oyna.
+e2899|⭐ Premium ile sınırsız
+e2900|Bir nota görünür: klavyede çal. <0>{} saniyen</0> var. Art arda bildiğin her 5 doğru notada kombun artar (×2, ×3, ×4)!
+e2901|{}<0><1>İpucu:</1> Daha büyük bir klavye ile oynamak için telefonunu yan çevir.</0>
+e2902|Klavye çok daha büyük olacak: hızlı oynamak daha kolay!<br><0>Süre sen hazır olduğunda başlar.</0>
+e2903|Dikey oyna
+e2904|Bu notayı klavyede çal 👇
+e2905|Evet!
+e2906|daha sağda ➜
+e2907|⬅ daha solda
+e2908|<0>⏳ acele etme</0>
+e2909|<0>O değil</0> · {}{}
+e2910|İnanılmaz, roket gibisin! 🚀
+e2911|Rekorun: {} nota
+e2912|<0>Yeni madalya</0><1>{}</1><2>{}</2>
+e2913|⭐ Sınırsız tekrar oyna
+e2914|Bugün {} ücretsiz oyun{}{} kaldı.
+e2915|Bugünkü ücretsiz oyunların bitti.
+e2916|{} saniyede doğru nota
+e2917|<0><1>{}</1>puan</0><2><3>%{}</3>isabet</2><4><5>×{}</5>en iyi kombo ({})</4><6><7>{} sn</7>/nota</6>
+e2918|Becerikli parmaklar
+e2919|Tek bir Piano Challenge oyununda 10 doğru nota
+e2920|Sihirli parmaklar
+e2921|Tek bir Piano Challenge oyununda 20 doğru nota
+e2922|Şimşek piyanist
+e2923|Tek bir Piano Challenge oyununda 35 doğru nota
+e2924|Nota okumayı zaten biliyor musun?
+e2925|Temelleri zaten biliyor musun?
+e2926|Zaten bildiklerini atla
+e2928|Her turda {} soru, giderek zorlaşan
+e2930|Bir turu geçmek için {} sorudan {} doğru cevap. Test, başaramadığın ilk turda biter.
+e2931|Hiç pil harcanmaz. Yol haritasından tekrar yapabilirsin.
+e2932|Seviye testi
+e2933|Zaten bildiğin <0>1. bölüm ünitelerini atlamak</0> için kısa bir test (yaklaşık 3 dakika).
+e2934|<0>Atlayabilirsin</0>
+e2935|TESTİ YAP
+e2936|Hayır teşekkürler, en baştan başlıyorum
+e2937|Atlanacak bir şey yok: 1. bölümün tamamını zaten bitirdin!
+e2938|Testi başlatmak için en az bir pilin olmalı (test sırasında pil azalmaz).
+e2939|Test şu anda kullanılabilir değil.
+e2940|Seviye testi · tur {}/{}
+e2941|En baştan başlıyoruz, mükemmel!
+e2942|Etkileyici!
+e2943|{} ünite{} tamamlandı{}!
+e2944|1. Bölüm temelleri sağlam atmana yardımcı olacak. Testi daha sonra tekrar yapabilirsin.
+e2945|Doğrudan <0>1. bölüm sınavına</0> geçiyorsun. Kupayı kazanmak ve devamını açmak için sınavı geç.
+e2946|Yol haritasına <0>{}. ünite: {}</0> kısmından devam ediyorsun.
+e2947|Atlandı
+e2948|Çalışılacak
+e2949|Test edilmedi
+e2950|<0>{}</0><1><2>Ünite {} · {}</2>{}</1><3>{}</3><4>{}</4>
+e2951|🎵 Atlanan ünitelerin şarkılarını istediğin zaman çalabilirsin: sandıklarını açmak için onları çal 🎁
+e2952|Seviye testi · {} doğru cevap{}{}
+e2953|Yol haritamı gör
+e2954|Başka üniteleri de atlamak ister misin?
+e2955|Bazı konuları zaten biliyor musun?
+e2956|Testi yap
+e2957|<0>{}</0><1>Hızlı bir testle 1. bölümde bildiğin üniteleri atlayabilirsin.</1>
+e2958|sol anahtarında
+e2959|kulaktan
+e2960|klavyede
+e2961|Bu iki nota komşu: önce referans Do notasını söyle, sonra adım adım yukarı çık.
+e2962|Referans Do notasından sonra, {} notası {} notasından daha yükseğe çıkar: iki ses arasındaki "mesafeyi" dinle.
+e2963|2'li grup
+e2964|3'lü grup
+e2965|İkisi de aynı siyah tuş grubunun ({}) etrafında: {} daha solda, {} daha sağda.
+e2966|{} 2'li siyah tuş grubunun etrafında, {} ise 3'lü grubun etrafında: önce siyah tuşlara bak.
+e2967|İkisi de bir çizgide veya ikisi de bir aralıkta: dizeğin altından başlayarak çizgileri say.
+e2968|Bunlar komşu: biri bir çizgide, diğeri hemen yanındaki aralıkta.
+e2969|Fa, 4. çizgide
+e2970|Sol, 2. çizgide
+e2971|Güvenli bir referans noktası seç ({}) ve notaları oradan itibaren say.
+e2972|Sık sık {} ve {} notalarını karıştırıyorsun {}
+e2973|Odaklanmış alıştırma: {} mi {} mi?
+e2974|Dikkat: {} mi {} mi?
+e2975|Klavyede {} notasını bul
+e2976|Önce siyah tuşları bul.
+e2977|🎯 Harika! Bu karışıklığı yavaş yavaş çözüyorsun.
+e2978|sana sunuyor
+e2979|Premium ile sunacak
+e2980|🔍 Analizim
+e2981|Şimdilik bir karışıklık tespit edilmedi.{}
+e2982|<0>İki notayı sık sık karıştırdığında (örneğin Si ve Sol), Solfito bunu fark eder ve sana odaklanmış bir alıştırma {}.</0>
+e2983|🔍 Analizim <0>⭐ Premium</0>
+e2984|<0>Solfito yanıtlarında {} karışıklık{} tespit etti.</0>
+e2985|Premium ile hangileri olduğunu keşfet ve 10 soruluk odaklanmış alıştırmalarla pratik yap.
+e2986|⭐ Analizimi gör
+e2987|Odaklanmış alıştırma
+e2988|Kişiselleştirilmiş analiz Premium özelliğidir
+e2989|Solfito karıştırdığın notaları tespit eder (örneğin Si ve Sol) ve bir daha hata yapmaman için sana odaklanmış alıştırmalar hazırlar.
+e2990|Akıllı tekrar
+e2991|Tespit edilen karışıklıklar: {}
+e2992|Notalar
+e2993|Şarkının notalarını keşfet ve onları klavyede bul.
+e2994|Sağ el
+e2995|Tüm melodiyi sağ elinle, nota nota, kendi hızında çal.
+e2996|Ritim
+e2997|Metronomu takip ederek şarkının başındaki ritme vur.
+e2998|Melodi
+e2999|Notalar ve ritim birlikte, yavaş tempoda, metronomla.
+e3000|Parça
+e3001|Tüm şarkıyı puanlar ve kombolarla baştan sona çal.
+e3002|5 adımda şarkı
+e3003|{}. Adım: {} →
+e3004|<0>🎉 {}. Adım tamamlandı!</0>{}
+e3005|Bu şarkıda <0>{} nota</0> var. Hepsini tek tek çal: parlayan tuş sana nerede olduğunu gösterir.
+e3006|Şimdi <0>parlayan tuş olmadan</0> ve karışık sırayla! Her bir notayı bul.
+e3007|Tur {} / 2
+e3008|Tüm melodiyi nota nota çal. Süre sınırı yok: çalınacak nota nota kağıdında vurgulanır ve tuşu parlar.
+e3009|🔊 Şarkıyı dinle
+e3010|şarkının başının ({} nota)
+e3011|şarkının
+e3012|{} ritmine vur: her nota için doğru zamanda bir kez dokun. Önce dinle, sonra "1, 2, 3, 4" geri sayımından sonra butona, boşluk tuşuna veya piyano tuşuna bas.
+e3013|şarkının başını ({} nota)
+e3014|şarkıyı
+e3015|{} ritimle çal: geri sayımdan sonra çalınacak tuş doğru zamanda yanar. Yavaşlatılmış tempo: dörtlük başına {}.
+e3016|↺ Tekrar dene
+e3017|Son adım: tüm şarkıyı puanlar, kombolar ve rekorunla baştan sona çal. Öğrenmeyi tamamlamak için sonuna kadar başarıyla çal.
+e3018|▶ Parçayı çal
+e3019|<0>5 adımda öğren</0>
+e3020|{} {}. Adım · {}
+e3021|{}. Adım →
+e3022|🎉 <0>{}. Adım tamamlandı!</0> {}
+e3023|: parlayan tuş ▼
+e3024|👉 {} çal: parlayan tuş ▼
+e3025|Geri sayımı dinle…
+e3026|🥁 Dinle, sonra ritme vur.
+e3027|🎹 Dinle, sonra ritimle çal.
+e3028|🏆 Tüm parça için hazır mısın?
+e3029|Nota kağıdı
+e3030|🎓 {}. Adım tamamlandı · +{} XP
+e3031|Ops, bu {} idi. <0>{}</0>
+e3032|✅ Bravo! Şimdi <0>parlayan tuş olmadan</0>: hepsini karışık sırayla bul.
+e3033|hiç hata yapmadan
+e3034|{} notayı da öğrendin (« {} »){}.
+e3035|{} hatayla{}
+e3036|Tüm melodi çalındı{}!
+e3037|🔊 İyi dinle…
+e3038|🥁 Her nota için ritme vur: herhangi bir tuş veya boşluk tuşu!
+e3039|🎹 Yanan tuşa bas!
+e3040|· {} fazladan vuruş{}
+e3041|, fazladan vuruş yapmadan
+e3042|{}{} gerekiyor: tekrar dinle ve bir daha dene!
+e3043|{} tane gerekiyor: bir kez daha dinle, sonra tekrar dene!
+e3044|"{}" parçasına {}. adımdan devam edebilirsin.
+e3046|Premium ile tüm şarkılar 5 adımda
+e3047|Notalar, sağ el, ritim, melodi ve ardından tüm parça: her şarkıyı adım adım öğren. "Au clair de la lune" ile ücretsiz.
+e3048|🎓 5 adımda "{}" şarkısını öğrendin! +30 XP
+e3049|🎓 5 adım{}{}
+e3050|Tüm şarkılarında: oynatıcıdaki "🎓 5 adım" butonu.
+e3051|"Au clair de la lune" ile ücretsiz, tüm şarkılar Premium ile.
+e3052|<0>Bir şarkıyı 5 adımda öğren</0>
+e3053|Notalar, sağ el, ritim, melodi ve ardından tüm parça.{}
+e3054|Bir şarkıyı 5 adımda öğren
+e3055|Tüm şarkıların.
+e3056|Ücretsiz: "Au clair de la lune".
+e3057|Notalar → sağ el → ritim → melodi → parça. {}
+e3058|Do Re Mi
+e3059|Başlamak için üç nota: Do, sonra biraz yukarı çıkıyor (Re) veya biraz daha yukarı (Mi).
+e3060|Beş nota: Do, Re, Mi, Fa, Sol.
+e3061|Do, Re, Mi, Fa, Sol, La, Si: bütün gam.
+e3062|Hangi notayı duyuyorsun?
+e3063|Önce referans Do notası, ardından gizemli nota.
+e3064|Önce <0>Do</0> notasını duyacaksın, sonra gizemli bir nota: Hangisi bu? Pil harcamadan 10 soru. İstediğin kadar "🔊 Tekrar dinle" butonuna basabilirsin.
+e3065|<0>+</0><1><2>Aralıklar, akorlar, melodiler{}</2><3>Yolculuk'taki tüm kulak eğitimi alıştırmaları.</3></1><4></4>
+e3066|Premium ile kulaktan daha fazla nota
+e3067|Do'dan Sol'e, ardından 7 nota ve tüm kulak eğitimi alıştırmaları: aralıklar, akorlar, melodik dikte.
+e3068|Günün bonus meydan okuması Premium'a özel
+e3069|Her gün kazanılacak daha fazla altınla 2. bir zorlu meydan okuma: 🪙 12 ve 50 XP.
+e3070|🎯 Önce bugünün antrenmanını tamamla: bonus meydan okuma hemen ardından açılır.
+e3071|Günün bonus meydan okuması
+e3072|Bonus meydan okuma tamamlandı: +{} XP ve 🪙 {} bonus!
+e3073|Bonus meydan okuma: 🪙 {} kazanmak için en az {}/{} yapmalısın. Bugün tekrar deneyebilirsin!
+e3074|Günün bonus meydan okuması <0>⭐ Premium</0>
+e3075|Her gün kazanılacak 🪙 {} ve {} XP ile daha zor bir 2. meydan okuma.
+e3076|Keşfet
+e3077|Tebrikler! Yeni bir meydan okuma için yarın yine gel.
+e3078|10 daha zor soru · 🪙 {} ve {} XP kazanmak için {}/10
+e3079|Günün antrenmanından sonra açılır.
+e3080|Meydan okumayı kabul et
+e3081|Günün antrenmanından sonra daha zor bir 2. meydan okuma: 🪙 {} ve {} XP.
+e3082|✅ Bugün başarıyla tamamlandı
+e3083|Hazır!
+e3084|Do Re Mi, ardından 7 nota.
+e3085|Ücretsiz: Do, Re, Mi.
+e3086|Duyduğun notayı tanı. {}
+e3087|Kulaktan {} tanıma
+e3088|yakında
+e3089|Günlük pratik dakikası
+e3090|Bu hafta
+e3091|30 gün{}
+e3092|<0>{} {} - önceki 30 güne kıyasla</0>
+e3093|<0>{}</0><1>30 günde</1>{}
+e3094|<0>{}</0><1>pratik yapılan gün başına ortalama</1>
+e3095|<0>{}</0><1>pratik günü</1>
+e3096|<0>{}</0><1>en iyi gün{}</1>
+e3097|<0>{} {} - geçen haftaya kıyasla</0>
+e3098|<0>{}</0><1>geçen hafta</1>
+e3099|<0>Premium ile:</0> Bütün ay, önceki hafta ve ayla karşılaştırma ve veli raporunda pratik süresi.
+e3100|<0>{}</0><1>bu hafta</1>{}
+e3101|⏱️ Pratik süresi
+e3102|Alıştırma, ders, mini oyun yaparken veya piyano çalarken sayılır.
+e3103|Detaylı takip Premium'a özel
+e3104|30 günlük pratik süresi, önceki haftalar ve aylarla karşılaştırmalar ve veliler için kapsamlı bir rapor.
+e3106|• Pratik süresi: Son 7 günde {} (önceki 7 günde {}) · 30 günde {}
+e3107|• Antrenman günleri
+e3108|⏱️ 30 günlük pratik süresi
+e3109|Org
+e3110|Ksilofon
+e3111|Marimba
+e3112|Arp
+e3113|Glockenspiel
+e3114|Sentetizör
+e3115|Ses mevcut değil:
+e3116|⏹ Kayıt durduruldu (en fazla 3 dakika)
+e3117|⏺ Kaydedildi: {} nota{}
+e3118|Hiçbir şey kaydedilmedi: Kayıt sırasında birkaç nota çal.
+e3119|⏳ Ses yükleniyor…
+e3120|⏸ Durdur
+e3121|Daha yavaş
+e3122|Daha hızlı
+e3123|Ölçü başına vuruş
+e3124|⭐ Tempoyu seç
+e3125|⏺ Kaydet ve dinle ⭐
+e3126|⏹ Durdur <0>0:00</0>
+e3127|<0>Çal: Her şey kaydediliyor.</0>
+e3128|▶ Dinle ({})
+e3129|Kaydı sil
+e3130|<0>Tekrar dinlemek için parçanı kaydet.</0>
+e3131|<0>🥁 Metronom</0>
+e3132|<0>🎵 Ses</0> {}
+e3133|Kaydın silinecek. İstediğin zaman yeni bir kayıt yapabilirsin.
+e3134|Kaydın silinsin mi?
+e3135|Sil
+e3136|Sakla
+e3137|⏳ Ses yükleniyor: {}…
+e3138|Bu ses yüklenemedi. Bağlantını kontrol et ve tekrar dene.
+e3139|Gelişmiş serbest piyano Premium'a özel
+e3140|Metronom temposunu seç, kendini dinlemek için kaydet ve başka seslerle çal: org, ksilofon, sentetizör, müzik kutusu.
+e3141|Her tuş, notasını dizek üzerinde gösterir. Metronomla tempoyu koruyarak istediğini çal.
+e3142|7 notayı sırasıyla söylemek ve duymak
+e3143|Hiçbir şey
+e3144|dizeğin çizgilerini saymak ve bir notanın çizgi üstünde mi yoksa iki çizgi arasında mı olduğunu söylemek
+e3145|Sol anahtarı sayesinde Sol notasını ve ardından tüm diğer notaları bulmak
+e3146|dizeğin dışına taşan notaları okumak, örneğin orta Do
+e3147|müziğin temel vuruşunu hissetmek ve ritme göre vurmak
+e3148|Sessiz bir yer, ses açık
+e3149|birlik, ikilik ve dörtlük notaları ve kaç vuruş sürdüklerini tanımak
+e3150|esleri tanımak ve ne zaman çalmayacağını bilmek
+e3151|Fa anahtarındaki kalın notaları okumak
+e3152|Sol anahtarı ile Fa anahtarını birbirine bağlayan orta Do'yu bulmak
+e3153|siyah tuşlar sayesinde klavyedeki herhangi bir notayı bulmak
+e3154|Hiçbir şey (varsa piyano veya klavye)
+e3155|sekizlik notaları okumak ve vuruşlarını yapmak
+e3156|notanın arkasındaki küçük noktanın neyi değiştirdiğini anlamak
+e3157|bir ölçünün vuruşlarını saymak
+e3158|2'lik ve 3'lük müzik arasındaki farkı hissetmek
+e3159|👋 <0>Sıfırdan mı başlıyorsun? Harika.</0> Solfej ya da piyano bilmene hiç gerek yok.
+e3160|Hazırlanacak bir şey yok
+e3161|<0>🎯</0> <1><2>Sonunda şunları yapabileceksin:</2> {}.</1>
+e3162|👆 Hemen şimdi dene
+e3163|Beyaz tuşlara <0>soldan sağa</0> dokun: Do, Re, Mi, Fa, Sol, La, Si… ve ardından gelen daha ince Do sesini duyacaksın. Her notanın kendi rengi var.
+e3164|İpucu: <0>Do</0> notası her zaman <1>2 siyah tuşun</1> hemen solundadır.
+e3165|nota
+e3166|{} dinle
+e3167|👆 Notayı duymak için bir renge dokun.
+e3171|Nota okumayı öğrenmek
+e3172|Çocuğuma yardımcı olmak
+e3173|Okul veya konservatuvar için
+e3174|Rahatlamak, eğlenmek
+e3175|Başka bir şey
+e3177|Arama
+e3178|Öğretmenim veya okulum
+e3179|Bir arkadaş ya da ailem
+e3181|Diğer
+e3182|Evet, gerçek bir piyano
+e3183|Evet, elektronik bir klavye
+e3184|Hayır, ekranda çalacağım
+e3185|Rahat
+e3186|Ciddi
+e3187|Selam! Ben Mélo 🎵 Adım adım müzik öğrenmene yardımcı olacağım.
+e3188|Son soru: Solfito'yu nereden duydun?
+e3189|Neden müzik öğrenmek istiyorsun?
+e3190|Evde bir piyano veya klavyen var mı?
+e3191|Müzikte hangi seviyedesin?
+e3192|Her gün ne kadar süre çalmak istiyorsun?
+e3193|Adın ne? Şimdi arkadaşını seç: Tüm macera boyunca sana eşlik edecek!
+e3194|<0>Sana özel</0> yol haritasını hazırlamak için birkaç hızlı soru. Sadece 30 saniye sürer.
+e3195|🎹 Ekranda gerçek bir piyano, enstrümana gerek yok
+e3196|⏱️ Günde 5-10 dakika yeterli
+e3197|🎮 Oyunlar, şarkılar, ödüller
+e3198|Harika: Solfito 88 tuşlu bir piyanoya sahip.
+e3199|Hatta bilgisayara bile bağlayabilirsin.
+e3200|Günde {} dk
+e3201|· en çok tercih edilen
+e3202|<0>🔒 İyi seç: Diğer ikisi <1>3. ve 6. seviyelere</1> ulaştığında sana katılacak.</0>
+e3203|Tebrikler {}, senin
+e3204|Senin
+e3205|müzik öğrenmek
+e3206|· kısa bir test seviyeni belirleyecek
+e3207|Ekrandaki piyanoda çalacaksın
+e3208|Klavyeni yanında tut
+e3209|{} programın hazır!
+e3210|<0>{}</0><1>Hedef: <2>{}</2></1>
+e3211|<0>{}</0><1>Seviye: <2>{}</2>{}</1>
+e3212|<0>⏱️</0><1>Günde <2>{} dakika</2> ({} XP)</1>
+e3214|{}, kilitli: {} seviyesinde açılır
+e3215|🔒 {} seviye {}'de sana katılacak. Kilidi açmak için oynamaya devam et!
+e3216|Yeni arkadaş!
+e3217|{} sana katılıyor! 🎉
+e3218|Tebrikler, seviye {}'ye ulaştın. {} artık koleksiyonunda.
+e3219|Seç
+e3220|{} seçildi ✓
+e3222|🌍 Sıralamayı gör
+e3223|🌍 Dünya sıralamasına gönderiliyor…
+e3224|🌍 <0>Dünya sıralaması</0>: Burada yer almak için ücretsiz bir hesap oluştur.
+e3225|🌍 Dünya sıralaması yakında geliyor.
+e3226|🌍 Sonuç sıralamaya gönderilemedi (bağlantı sorunu?).
+e3227|🎯 İsabet oranı <0>%{}</0>: Dünya sıralamasına girmek için <1>%70</1> gerekiyor. Hızlı olmaktan çok doğru çalmaya odaklan!
+e3228|🌍 Sıralamaya girmek için en az bir doğru nota çal.
+e3229|· en iyi skorun!
+e3230|· bu haftaki en iyi skorun!
+e3231|{} Bu hafta <0>{}.</0> sıradasın{}{}
+e3232|Sıralamadaki adın: <0>{}</0>.
+e3233|Haftalık sıralama her pazartesi sıfırlanır.
+e3234|⭐ Bu seviyenin kilidini aç
+e3235|▶ Bu seviyeyi oyna
+e3236|Seviye seviye Piano Challenge'ın en yüksek skorları. Puanlar komboları da hesaplar: Doğru çalmak, hızlı çalmaktan daha çok puan kazandırır.
+e3237|Tüm zamanlar
+e3238|🛡️ Sıralamaya girmek için: Bir hesap ve en az <0>%70 isabet oranı</0> gerekir. Sunucu her oyunu zamanlar. Yalnızca <1>oyuncu adın</1> görünür, gerçek adın asla görünmez (bunu Hesabım bölümünden değiştirebilirsin).{}
+e3239|Dünya sıralaması yakında geliyor. 🎹
+e3240|bu hafta
+e3241|Bu seviyede henüz kimse {} sıralamaya girmedi. <0>1.</0> sıra seni bekliyor! 🏆
+e3242|· sıralamaya girmek için bu seviyeyi oyna!
+e3243|Katılmak için hesap oluştur
+e3244|{} oyuncu{} sıralamada{}{}{}
+e3245|<0>🌍</0><1><2>Dünya sıralaması</2><3>Tüm dünyadan oyuncularla seviye seviye yarış.</3></1><4>›</4>
+e3246|🌍 Piano Challenge sıralaması
+e3255|<0>{}</0> <1>Bu hafta <2>{} XP</2></1>
+e3256|İlerlemem: Bugün {} / {} XP, bu hafta {} XP. Aç
+e3257|<0></0>{}<1>📈 İlerlemem <2>›</2></1>
+e3258|haftası:
+e3261|<0>kupa</0>
+e3262|<0>{}</0> <1><2>Seviye {}'de {}</2><3>{} · {} · {} oyuncu{}</3></1> <4>{}</4>
+e3263|Haftanın şampiyonu!
+e3264|Kürsüde!
+e3265|İlk 10'da!
+e3266|Altın kazanmak için seviyede en az 2 oyuncu olmalıdır. Kupansa sende kalır!
+e3267|Dünya sıralaması
+e3268|Sıralamayı gör
+e3270|· <0>{} içinde bitiyor</0>
+e3271|🎁 Her seviyede <0>her pazartesi ödüller</0>{}
+e3272|<0>{} şampiyonları:</0> {}
+e3273|Haftanın altınları pazartesiden itibaren uygulamayı bir sonraki açışında otomatik olarak gelir.
+e3274|Hafta şu an bitseydi kazanacağın ödül
+e3275|Bir haftayı Piano Challenge sıralamasında ilk 10'da bitir
+e3276|Kürsüde
+e3277|Piano Challenge sıralamasında bir haftayı podyumda bitir
+e3278|Haftanın Şampiyonu
+e3279|Piano Challenge sıralamasının bir seviyesinde haftayı 1. olarak bitir
+e3280|Serbest piyanodan çık
+e3281|Şarkıdan çık (repertuvara dön)
+e3282|👆 <0>Do</0>: <1>2 siyah tuşun</1> hemen solundaki beyaz tuş.
+e3283|Emin misin?
+e3284|Evet
+e3285|Onaltılık notalar
+e3286|Sekizlik ve onaltılıklar
+e3287|Noktalı sekizlik - onaltılık
+e3288|Hangi ritmi duyuyorsun? (2 ölçü)
+e3289|Mücadele: {}. Geri sayım temel vuruşu verir.
+e3290|Öğrendiklerinle serbestçe pratik yap: {} soru.
+e3291|Bu konuya henüz başlamadın.
+e3292|🎲 Hepsini karıştır
+e3293|Bu konunun alıştırmaları Yol boyunca karşına çıkacak. Yolda ilerle, sonra istediğin kadar pratik yapmak için buraya geri dön.
+e3294|Yola git
+e3295|Serbest pratik · {}
+e3296|Pazar gece yarısına kadar kazandığın tüm XP'ler ikiye katlanıyor!
+e3298|{} gün {} saat içinde bitiyor
+e3299|{} saat {} içinde bitiyor
+e3300|{} dk içinde bitiyor
+e3301|<0>Yarın: 2× XP Hafta Sonu</0><1>Cumartesi ve Pazar günleri kazandığın tüm XP'ler ikiye katlanır.</1>
+e3302|fırsatı kaçırma!
+e3303|Bu kullanıcı adıyla bir oyuncu bulunamadı. Yazımı kontrol et (ör. Croche7K2P).
+e3304|Kullanıcı adı 3 ila 16 karakter olmalıdır: harfler, rakamlar ve _.
+e3305|Kendine meydan okuyamazsın 😄
+e3306|Bu oyuncu şu anda meydan okuma kabul edemiyor.
+e3307|Bugün için yeterince meydan okuma gönderdin. Yarın tekrar gel!
+e3308|Bu oyuncuyla zaten 3 bekleyen meydan okuman var.
+e3309|Bu oyunla bu oyuncuya zaten meydan okudun.
+e3310|Bu oyunun üzerinden bir saatten fazla geçti: birine meydan okumak için tekrar oyna.
+e3311|Bir arkadaşına meydan okumak için en az %70 doğruluk gerekiyor.
+e3312|{} gün içinde süresi doluyor
+e3313|{} saat içinde süresi doluyor
+e3314|<0>{}</0> adlı oyuncuya karşı kazandın: {} - {}!
+e3316|<0>{}</0> kazandı: {} - {}. Rövanş?
+e3317|⚔️ Arkadaş meydan okumaları
+e3318|Kullanıcı adınla Piano Challenge'da arkadaşlarına meydan oku. Ücretsiz bir hesap gereklidir.
+e3319|Meydan okumalar yükleniyor…
+e3320|Engelle: {}
+e3321|<0>{}</0> sana meydan okuyor<1>{} · Geçilecek puan: <2>{} puan</2> · {}</1>
+e3322|Reddet
+e3323|⏳ Bekliyor: {}{}
+e3324|Kullanıcı adın: <0>{}</0> (bunu arkadaşlarınla paylaş).
+e3325|Henüz alınan bir meydan okuma yok.
+e3326|Özet: <0>{} galibiyet{}</0> / {} meydan okuma{} ·
+e3327|Bu profil için meydan okumalar kapalı ·
+e3328|Tekrar aç
+e3329|Artık meydan okuma alma
+e3330|{} oyuncunun engelini kaldır{}
+e3331|<0>Piano Challenge</0>'da bir tur oyna, sonra kullanıcı adını kullanarak bir arkadaşına meydan oku.{}
+e3334|✅ Meydan okuma {} kişisine gönderildi! Sonucu Oyna bölümünde göreceksin.
+e3336|Meydan okumalar yakında geliyor.
+e3337|Meydan okuma gönderilemedi. Tekrar dene.
+e3338|⚔️ <0>{}</0> tarafından gönderilen meydan okuma: sonuç gönderiliyor…
+e3339|: meydan okumanın süresi doldu
+e3340|: meydan okuma zaten oynandı
+e3341|⚔️ Meydan okuma sonucu hesaba katılamadı{}.
+e3342|Doğruluğun %70'in altındaydı: oyun 0 sayıldı. Hızlı olmaktan çok doğru yapmaya odaklan!
+e3343|⚔️ Rövanş: bu oyunla {} kişisine meydan oku
+e3344|⚔️ Bu puanla bir arkadaşına meydan oku
+e3345|Arkadaşın {} seviyesini oynayacak ve <0>{} puanı</0> geçmeye çalışacak.
+e3346|<0>Arkadaşının kullanıcı adı</0>
+e3347|bu oyuncu
+e3348|Artık {} kullanıcısından meydan okuma almayacaksın. Engellediğini bilmeyecek.
+e3349|Bu oyuncu engellensin mi?
+e3350|Engelle
+e3351|🚫 Oyuncu engellendi.
+e3352|Bu profilde artık kimse sana meydan okuyamayacak ve bekleyen meydan okumalar reddedilecek. İstediğin zaman tekrar açabilirsin.
+e3353|Meydan okumalar kapatılsın mı?
+e3354|Meydan okumaları kapat
+e3355|Engellenen oyuncular sana tekrar meydan okuyabilecek.
+e3356|Herkesin engeli kaldırılsın mı?
+e3357|⚔️ Oyna bölümünde {} meydan okuma seni bekliyor!
+e3358|⚔️ {} sana Piano Challenge'da meydan okuyor! Oyna bölümüne git.
+e3359|⚔️ {} kişisine karşı meydan okuma sonucun: Oyna bölümüne git!
+e3360|Kazanılan ilk düello
+e3361|Piano Challenge'da bir arkadaşına karşı meydan okuma kazan
+e3362|Düelloların Kralı
+e3363|Piano Challenge'da arkadaşlarına karşı 10 meydan okuma kazan
+e3364|İlk adımlar:
+e3365|Abonelik ana profilden yönetilir{}.
+e3366|Aboneliği iptal etmek veya değiştirmek için profil değiştir.
+e3368|Premium çok yakında geliyor! Bu sırada 1. bölümün tamamı, piyano ve ilk şarkılar ücretsiz.
+e3369|⭐ Premium yakında geliyor
+e3370|Abonelikler çok yakında açılıyor. Bu sırada ücretsiz olan her şeyin tadını çıkar: yolun 1. bölümü, piyano ve ilk şarkılar.
+e3371|Yakında
+e3372|<0>⭐ Premium yakında geliyor.</0> Bu sırada ücretsiz olan her şeyle devam et!
+e3373|Nelerin geleceğini gör
+e3374|Premium yakında geliyor
+e3375|7 gün
+e3376|İnanılmaz: Hiç ara vermeden {} gün! En istikrarlı oyunculardan birisin.
+e3377|Hedefe ulaşıldı! Böyle devam et.
+e3378|Alevini korumak için yarın tekrar gel. Yedekte {} {} dondurucu{} var.
+e3379|Alevini canlı tutmak için yarın tekrar gel!
+e3380|{} Seri dondurma ile kurtarıldı!
+e3381|Seri hedefi
+e3382|Günün serisi tamamlandı
+e3383|bir gün
+e3384|{} gününü kaçırdın ama dondurucun serini korudu.
+e3385|Art arda {} <0>gün{}</0>
+e3386|{} günlük seri
+e3387|Yedekte {} seri dondurucu{} var
+e3388|. Daha fazla bilgi al
+e3389|, yedekte {} dondurucu{}. Daha fazla bilgi al
+e3390|Bu kategoride koleksiyonundan hiç Premium şarkı yok.
+e3391|Bu kategoride çalınabilecek şarkı yok. Şarkı kazanmak için sandık aç!
+e3392|Sandıklardan bu {} şarkıyı kazandın. Premium olmadan {} Başlangıç şarkısı çalınabilir (1. bölümdeki {} şarkı ve kazanılan ilk {} şarkı): Bunlar Premium ile açılır. Bu sırada bir önizleme dinle.
+e3393|Kategoriler
+e3394|🎵 Şarkılarım
+e3395|🔒 Premium ile
+e3396|🎁 Keşfet
+e3397|Bu Google Play aboneliği zaten <0>başka bir Solfito hesabına</0> bağlı. Premium'u kullanmak için o hesapla giriş yap.
+e3398|Google Play ödemesi bu cihazda kullanılamıyor. Google Play uygulamasını ve Google Chrome'u güncelle, sonra tekrar dene.
+e3399|Toplam
+e3401|Premium etkinleştiriliyor…
+e3402|doğrulama yapılamıyor
+e3403|Google Play ödemesi: {}. Ödeme alındıysa Premium, uygulamayı bir sonraki açışında etkinleşecek.
+e3404|⏹ <0>İptal işlemi kaydedildi.</0> Premium <1>{}</1> tarihine kadar aktif kalacak.
+e3405|⚠️ <0>Son ödeme başarısız oldu.</0> Premium'u korumak için Google Play'deki ödeme yöntemini güncelle.
+e3406|✅ <0>Aktif.</0> Bir sonraki yenileme <1>{}</1> tarihinde.
+e3407|Plan değiştirmek için: Google Play'den aboneliğini iptal et, aboneliğin bitince Solfito'dan yeni planını seç.
+e3408|Aboneliğin Android uygulamasında Google Play ile başlatıldı: <0>İptal etmek</0>, <1>ödeme yöntemini</1> değiştirmek veya <2>makbuzlarını</2> görmek için Google Play'i kullanabilirsin.
+e3409|Premium aboneliğin Google Play ile başlatılmamış: solfito.com sitesinden, bir tarayıcı üzerinden yönetilebilir (Profil, "Aboneliğimi yönet").
+e3410|🏫 Okul lisansları bilgisayardan sipariş edilir. Öğrenciler uygulamayı sınıf kodlarıyla kullanır.
+e3411|🔒 Ödeme, Google hesabındaki ödeme yöntemiyle Google Play üzerinden yapılır. Google Play'deki Abonelikler bölümünden istediğin zaman iptal edebilirsin.
+e3412|⚠️ Hem sitede HEM DE Google Play'de Premium aboneliğin var: İki kez ödeme yapmamak için birini iptal et.
+e3413|<0>Android uygulamasında</0>: Abonelik, ödemeyi alan Google Play üzerinden satın alınır. Ücretsiz deneme, yenileme, iptal, ödeme yöntemi değişikliği ve iade talepleri Google Play şartlarına göre Google Play (Abonelikler) üzerinden yapılır. Premium erişimi, ödenen sürenin sonuna kadar açık kalır.
+e3416|Hesap ilerlemesi geri yüklendi ☁️
+e3417|☁️ Cihazlarındaki ilerlemeler birleştirildi: Hiçbir şey kaybolmadı.
+e3418|Bu hesap başka bir cihazda da kullanıldı
+e3419|Buradaki ilerlemenle hesaptaki ilerlemen aynı değil. Diğer cihazda kim oynuyor?
+e3420|<0>🙋 Benim</0><1>Birden fazla cihazda oynuyorum: Her şeyi birleştiriyoruz, hiçbir şey kaybolmuyor.</1>
+e3421|<0>👥 Başka biri</0><1>Kardeş, ebeveyn... Herkes kendi ilerlemesini korur.</1>
+e3422|, ailendeki yeni bir profilde
+e3423|: ona kendi ücretsiz hesabını oluşturması önerilecek
+e3424|Hangisi bu hesabın ilerlemesi?
+e3425|Diğeri diğer kişi{} için saklanacak.
+e3426|<0>☁️ Hesaptaki</0>{}
+e3427|<0>📱 Bu cihazdaki</0>{}
+e3428|Bir hesap, bir kişi demektir. Birden fazla çocuk için: Her birine ücretsiz hesap veya Aile paketi (aynı hesapta 4 profil).
+e3429|Bu cihazın ilerlemesi hesapta tutuldu. Diğer kişi kendi ilerlemesini kendi cihazında bulacak.
+e3486|🎹 <0>Dene:</0> parlayan tuşa bas ve <1>Do</1> çal!
+e3487|🎉 <0>Bravo, az önce Do, Re, Mi çaldın!</0> Tüm notaları okumayı 5 dakikada öğren 👇
+e3489|Bu <0>{}</0>. Şimdi parlayan tuşu, yani <1>{}</1> notasını bul.
+e3491|ve {} altının
+e3492|{} XP{} puanın başka bir cihazda bile saklanır.
+e3493|İlk şarkını çaldın bile!
+e3494|İlk alıştırmanı bitirdin bile!
+e3495|{} İlerlemeni kaydetmek için ücretsiz hesabını oluştur.{}
+e3497|İlerlemeni kaydet: ücretsiz hesabını oluştur.
+e3498|İpucunu kapat
+e3499|<0>💡</0> <1>Daha büyük bir klavye için <2>tableti yan çevir</2>.</1>
+e3500|İpucu: Notayla aynı renkteki düğmeye dokun.
+e3502|Piyanoda kolay bir şarkıyla başla: Doğru tuş ışıldar, sana sadece takip etmek kalır. Nota okumayı bilmene gerek yok.
+e3503|İlk şarkın mı?
+e3504|"{}" parçasını çal
+e3506|Oyunlar
+e3507|🎯 Antrenman
+e3508|Oyna, XP kazan ve serini 🔥 ilerlet.
+e3509|Ana menü
+e3510|Neler öğreneceksin
+e3511|Alt bilgi
+e3512|<0>Solfito alıştırmaları ve piyanosu için JavaScript gerekiyor.</0> Tarayıcında kapalı veya engellenmiş olabilir (reklam veya script engelleyici, "gelişmiş güvenlik" modu vb.). <1>solfito.com</1> için JavaScript'e izin ver ve sayfayı yenile.
+e3515|<0>İçeriğe atla</0>
+e3516|Online solfeji <0>ücretsiz ve oyun oynayarak</0> öğren
+e3517|Nota okuma, ritim, kulak eğitimi ve piyano; hepsi 5 dakikalık kısa alıştırmalarla. 7 yaşından büyük çocuklar, gençler ve yetişkin yeni başlayanlar için.
+e3518|<0>Ücretsiz · 7 yaş ve üzeri · Hesapsız başla</0> <1>100+ ders · 69 şarkı · Reklamsız</1>
+e3519|<0>🎼 Nota okuma</0><1>🥁 Ritim</1><2>👂 Müzik kulağı</2><3>📘 Teori</3><4>🎹 Piyano</4><5>🎵 69 şarkı</5>
+e3520|Ücretsiz ve eğlenceli alıştırmalar
+e3521|Oyun gibi kısa <0>solfej alıştırmaları</0>: Notaları oku, ritim tut, XP kazan.
+e3522|Adım adım nota okumayı öğren
+e3523|İlk Do'dan deşifreye kadar, <0>7 bölümlük bir yolculuk</0> ve 100'den fazla ders.
+e3524|Seni kendine çeken bir uygulama
+e3525|Seriler, görevler, sandıklar ve madalyalar. Mélo seni destekliyor; günde 5 dakika yeterli.
+e3526|Piyanoda nota nota şarkılar
+e3527|Ekran piyanosu ve nota nota ilerleyen <0>69 kolay piyano şarkısı</0>.
+e3528|Çocuklar, aileler ve okullar için
+e3529|Çocuklar için <0>solfej</0>, <1>Aile</1> paketi ve sınıflar için <2>öğretmen alanı</2>.
+e3530|İlk notanı çalmaya hazır mısın?
+e3531|E-posta gerekmeden 20 saniyede profilini oluştur.
+e3534|Sol'ün hemen altında, aralıkta: <0>Fa</0>; sonra 1. çizgide: <1>Mi</1>.
+e3535|Dizeğin altında La, Si, Do; üstünde La, Si, Do.
+e3623|Solfito'nun Google API'lerinden aldığı bilgileri kullanımı ve aktarımı, Sınırlı Kullanım (Limited Use) gereklilikleri de dahil olmak üzere <0>Google API Hizmetleri Kullanıcı Verileri Politikası</0>'na (Google API Services User Data Policy) uygundur.
+e3624|Siteyi iyileştirmek için anonim ziyaret istatistikleri: meşru menfaat.
+e3625|, hesap e-postalarının gönderilmesi
+e3626|<0>Mistral AI</0> (Mistral AI SAS, Paris, Fransa): « Mélo'ya Sor » asistanının cevapları (Premium üyeler). Cevap üretmek için sadece mevcut konuşmadaki soruların metni gönderilir; bu metinler yapay zekayı eğitmek için kullanılmaz. Solfito konuşmaları kaydetmez, sadece günlük sorulan soru sayısını tutar (90 gün sonra silinir). Oraya asla kişisel bilgilerini yazma.
+e3627|<0>Umami</0> (Umami Software, Inc., ABD): Çerez içermeyen ve kimliğini belirlemeye yarayan hiçbir veri toplamayan anonim ziyaret istatistikleri.
+e3628|<0>Cloudflare</0> (Cloudflare, Inc., ABD): Kayıt ve giriş sırasında robot kontrolü (Turnstile). ABD'ye veri aktarımları, AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) kapsamındadır.
+e3629|Sitenin nasıl kullanıldığını anlamak ve onu iyileştirmek için Solfito, <1>çerez içermeyen</1> bir izleyici olan <0>Umami</0> ile ziyaretleri sayar: Cihazına hiçbir şey yüklemez, adını veya e-postanı bilmez, seni siteler arasında takip etmez ve reklam amaçlı kullanılmaz (anonim istatistikler: görüntülenen sayfalar, tamamlanan adımlar, cihaz türü, ülke). Bu ölçüm, CNIL tavsiyelerine göre onaya tabi değildir.
+e3630|Solfito herhangi bir ziyaretçi ölçüm aracı kullanmaz.
+e3631|; Cloudflare'in robot kontrolü de aynı şekilde çalışır
+e3632|Kısaca (çocuklar ve ebeveynler için)
+e3633|Solfito'yu <0>hesap açmadan</0> kullanabilirsin: Bu durumda ilerlemen sadece kendi cihazında kalır.
+e3634|Eğer bir hesap oluşturursan, ilerlemeni her yerde bulabilmen için <0>e-posta adresini, adını ve ilerlemeni</0> (puanlar, seviyeler, madalyalar...) saklarız.
+e3635|Hiçbir şeyi satmıyoruz, reklam yapmıyoruz ve seni diğer sitelerde takip etmiyoruz.
+e3636|İstediğin zaman <0>hesabını silebilirsin</0>: Profil, ardından « Hesabımı sil ».
+e3637|Eğer <0>15 yaşından küçüksen</0>, hesabı seninle birlikte bir ebeveynin oluşturur.
+e3638|Veri sorumlusu
+e3639|İşlenen veriler
+e3640|<0>Hesap olmadan</0>: İlerleme sadece tarayıcıya kaydedilir (yerel depolama). Hiçbir şey gönderilmez.
+e3641|<0>Hesapla</0>: E-posta adresi, şifre (Supabase tarafından tek yönlü bir işlem olan 'hash' yöntemiyle saklanır: Hiç kimse, biz bile onu okuyamayız), ad, ilerleme (XP, altın, seviyeler, skorlar, okunan dersler, çalınan şarkılar, madalyalar, avatar, ayarlar), kayıt sırasında kabul edilen koşulların tarihi ve sürümü.
+e3642|<0>Premium</0>: Paket, abonelik tarihleri, faturalar. Banka kartı verileri sadece Stripe tarafından işlenir, asla Solfito tarafından değil.
+e3643|<0>Sınıflar (Okul teklifi)</0>: Eğer öğretmeninin koduyla bir sınıfa katılırsan, bu öğretmen adını ve ilerleme göstergelerini (seviye, XP, seri, ders ve alıştırma sayısı, son etkinlik tarihi) görür. E-posta adresini veya cevaplarını görmez. Profilinden istediğin zaman sınıftan ayrılabilirsin; öğretmen de seni çıkarabilir.
+e3644|<0>Okullar için fiyat teklifi talebi</0>: Kurum, şehir, öğrenci sayısı, ad, görev, e-posta ve isteğe bağlı telefon; sadece talebe cevap vermek için kullanılır.
+e3645|<0>Güvenlik</0>: Kötü niyetli denemeleri engellemek için giriş ve kod yazma denemeleri.
+e3646|Neden ve hangi temelde
+e3647|Hizmeti sağlamak ve ilerlemeyi kaydetmek: Kullanım koşullarının yerine getirilmesi.
+e3648|Gerekli e-postaları göndermek (adres onayı, şifremi unuttum, iptal, yıllık abonelik yenilenmeden önce hatırlatma): Sözleşmenin yerine getirilmesi ve yasal yükümlülük.
+e3649|Faturalandırma ve muhasebe: Yasal yükümlülük.
+e3650|Hizmeti robotlara ve suistimallere karşı korumak: Meşru menfaat.
+e3651|Öğretmen tarafından sınıf takibi: Okulla yapılan sözleşmenin yerine getirilmesi ve senin sınıfa katılma tercihin.
+e3652|Alıcılar ve alt yükleniciler
+e3653|Veriler satılmaz veya kiralanmaz. Sadece Solfito adına hareket eden aşağıdaki teknik hizmet sağlayıcılara iletilir:
+e3654|<0>Supabase</0> (Supabase Pte. Ltd., Singapur): Hesapların ve verilerin barındırılması{}. Veriler Avrupa Birliği'nde (İsveç) saklanır. Birlik dışından olası erişimler (destek, bakım), Avrupa Komisyonu'nun standart sözleşme maddeleriyle korunur.
+e3655|<0>Hostinger</0> (Hostinger International Ltd, Kıbrıs, Avrupa Birliği): Site barındırma ve iletişim e-postaları{}.
+e3656|<0>Stripe</0> (Stripe Technology Europe, Limited, İrlanda): Ödeme ve faturalar. Ödeme formu Stripe tarafından sağlanır ve Solfito içinde güvenli bir çerçevede görüntülenir. Kart verileri doğrudan Stripe'a gider; Stripe dolandırıcılığı önlemek için cihaz hakkında teknik bilgiler de toplayabilir. <1>Stripe gizlilik politikasına</1> göz atabilirsin.
+e3657|Saklama süresi
+e3658|<0>Hesap ve ilerleme</0>: Hesap var olduğu sürece. Hesabın silinmesi (profildeki düğme), çevrimiçi ilerlemeyi anında siler.
+e3659|<0>İnaktif hesap</0>: <1>3 yıl</1> boyunca hiç giriş yapılmayan bir hesap, en az bir ay önce gönderilen bir uyarı e-postasından sonra silinir. Aktif aboneliği olan hesaplar bundan etkilenmez.
+e3660|<0>Faturalar ve ilgili ödeme verileri</0>: Hesabın silinmesinden sonra bile, yasaların gerektirdiği şekilde (Fransız Ticaret Kanunu madde L123-22) <1>10 yıl</1> saklanır.
+e3661|<0>Fiyat teklifi talepleri</0>: Son yazışmadan en fazla <1>3 yıl</1> sonra.
+e3662|<0>Güvenlik verileri</0> (giriş ve kod yazma denemeleri): En fazla <1>12 ay</1>.
+e3663|Reşit olmayanlar
+e3664|Fransa'da, reşit olmayan bir kişi <0>15 yaşından</0> itibaren verilerinin işlenmesine tek başına onay verebilir. Bu yaşın altındakiler için hesap, velayet sahibinin onayıyla oluşturulmalıdır: Kayıt sırasında bu hatırlatılır. Solfito yaşını sormaz ve yaşla ilgili hiçbir veri toplamaz.
+e3665|Çerezler ve yerel depolama
+e3666|Solfito hiçbir reklam çerezi kullanmaz.{} Tarayıcının yerel depolaması sadece uygulamanın çalışması (ilerleme, oturum, ayarlar) için kullanılır. Ödeme sırasında Stripe, ödeme güvenliği ve dolandırıcılıkla mücadele için gerekli çerezleri yerleştirir{}. Bu izleyiciler talep edilen hizmet için kesinlikle gereklidir: Onay gerektirmezler.
+e3667|Hakların
+e3668|Erişim, düzeltme, silme, taşınabilirlik, kısıtlama ve itiraz: {} adresine yazabilirsin. Bir ay içinde cevap veririz. Hesabını profilinden kendin de silebilirsin. Anlaşmazlık durumunda <0>CNIL</0>'e başvurabilirsin.
+e3669|Kullanım ve satış koşulları
+e3670|nettir, KDV eklenmez.
+e3671|tüm vergiler dahil olarak belirtilmiştir.
+e3672|Net fiyatlar, KDV eklenmez.
+e3673|Fiyatlara tüm vergiler dahildir.
+e3674|tüketici hakem heyetine: {}
+e3675|bir tüketici hakem heyetine
+e3676|Solfito, {} tarafından yayınlanan bir solfej ve piyano öğrenme sitesidir (bkz.
+e3677|yasal uyarılar
+e3678|). Bu koşullar, ücretsiz veya Premium kullanımını kapsar. {} tarihli sürüm.
+e3679|Hesap açmak isteğe bağlıdır. Bir bağlantı ile onaylanmış geçerli bir e-posta adresi gerekir. 15 yaşından küçükler hesaplarını bir ebeveynle birlikte oluşturur. Herkes şifresini gizli tutar.
+e3680|<0>Premium Solo</0>: {} (aylık paket) veya {} (tek seferde ödenen yıllık paket).
+e3681|<0>Premium Aile</0>: {} (aylık paket) veya {} (tek seferde ödenen yıllık paket). Aynı hesapta çevrimiçi kaydedilen 4 adede kadar Premium profil.
+e3682|<0>Fiyatlar</0>: {} {}
+e3683|Hesap başına bir kez <0>7 günlük ücretsiz deneme</0>: Deneme süresi bitmeden abonelik iptal edilirse hiçbir ücret alınmaz.
+e3684|<0>Aylık paket</0>: Taahhütsüzdür, her ay yenilenir, istenildiği zaman iptal edilebilir; erişim, ödenen ayın sonuna kadar açık kalır.
+e3685|<0>Yıllık paket</0>: 12 aylık taahhüt, iptal edilmediği sürece her yıl yenilenir. Tüketici Kanunu madde L215-1 uyarınca, yenileme tarihinden 3 ay ile 1 ay öncesi arasında (en geç 30 gün önce), yenilememe seçeneğiyle birlikte bir hatırlatma e-postası gönderilir.
+e3686|İki tıkla <0>çevrimiçi iptal</0>: Profil, « Aboneliğimi iptal et », ardından « İptali onayla ». Tarihli bir onay ekranı görüntülenir; Premium erişim, ödenen dönemin (veya denemenin) sonuna kadar açık kalır.
+e3687|Profil, « Aboneliğimi yönet » kısmından <0>paket değişikliği</0>: Kalan süre oranında anında gerçekleşir; yıllık paketten aylık pakete geçiş, yıllık dönemin sonunda yürürlüğe girer.
+e3688|Banka kartı veya Stripe tarafından sunulan başka bir yöntemle <0>ödeme</0>. Ödeme reşit bir kişi (çocuk için bir ebeveyn) tarafından yapılmalıdır.
+e3689|<0>Teklifler</0>: 3 aylık Premium Solo (19,99 €) veya 4 profile kadar 1 yıllık Premium Aile (89,99 €). {}
+e3690|Reşit bir kişi için kart veya Stripe tarafından sunulan başka bir yöntemle <0>tek seferlik ödeme</0>. <1>Abonelik yok, yenileme yok</1>: Hediye edilen dönemin sonunda hiçbir ücret alınmaz.
+e3691|<0>Kod</0>, ödemeden sonra görüntülenir ve alıcının profilinde görünür kalır. Kullanım süresi sınırı yoktur ve sadece bir kez kullanılabilir.
+e3692|<0>Kullanım</0>: Alıcı kodu Profil, « Hediye kodum var » kısmına yazar. Premium, varsa mevcut hediye günlerinin devamına eklenerek planlanan süre boyunca hemen açılır. Halihazırda aktif bir aboneliği olan bir hesap kod kullanamaz (aboneliği bittikten sonra kullanabilir).
+e3693|<0>Cayma ve iade</0>: Alıcı, kod kullanılmadığı sürece satın alma işleminden sonraki 14 gün içinde {} adresine yazarak tam iade talep edebilir. Kod kullanıldıktan sonra alıcı dijital içeriğe anında erişim talep etmiş sayılır: Cayma hakkı artık geçerli olmaz.
+e3694|İade edilen kod iptal edilir. Bir kod para ile takas edilemez veya başkasına satılamaz.
+e3695|4. Cayma hakkı
+e3696|Tüketici prensipte cayma için 14 güne sahiptir. Premium, anında sağlanan dijital bir içeriktir: Abonelik sırasında tüketici, anında erişim talep ettiğini ve cayma hakkından feragat ettiğini belirten bir kutucuğu işaretler (Tüketici Kanunu madde L221-28, 13°).
+e3697|<0>Ücretsiz deneme ile</0>: 7 günlük deneme süresi boyunca abonelik hiçbir ücret ödemeden iptal edilebilir. Cayma hakkından feragat, deneme süresinin sonunda, ilk ödemeyle birlikte yürürlüğe girer.
+e3698|<0>Deneme olmadan</0> (deneme zaten kullanılmışsa): Premium erişim anında açıldığı için feragat abonelik anında yürürlüğe girer.
+e3699|5. Şikayetler ve arabuluculuk
+e3700|Anlaşmazlık durumunda önce {} ile iletişime geç. Bir çözüm bulunamazsa, ücretsiz olarak {} başvurabilirsin.
+e3701|5 bis. Okul ve öğretmen teklifi
+e3702|Kurumlara, derneklere ve öğretmenlere özeldir. Lisans, belirli bir öğrenci sayısı ve bitiş tarihi sağlar. Öğretmen kişisel bir öğretmen kodu alır, sınıflarını oluşturur ve sınıf kodlarını dağıtır. Her öğrenci kendi Solfito hesabını kullanır.
+e3703|<0>Çevrimiçi satın alma</0> (60 öğrenciye kadar): Ödemeden itibaren bir yıllık lisans, kartla tek seferde ödenir, <1>otomatik yenileme yoktur</1>; fatura e-posta ile gönderilir.
+e3704|<0>Fiyat teklifi ile</0>: Fatura e-posta ile gönderilir, 30 gün içinde kartla veya banka havalesiyle ödenir; lisans, ödeme alındığında aktifleşir.
+e3705|Tüketici olarak satın alan özel öğretmen, dijital içeriğe anında erişim talep eder ve aktivasyonla birlikte cayma hakkını kaybettiğini kabul eder. Bir sınıftaki öğrenciler lisans sonuna kadar Premium'dan yararlanır; lisans sonunda hesapları ücretsiz pakete döner ve ilerlemeleri korunur. Kurum, ailelerin bilgilendirilmesini sağlar.
+e3706|6. İçerik ve sorumluluk
+e3707|Solfito, hata veya kesinti olmayacağını garanti edememekle birlikte, doğru ve erişilebilir bir hizmet sunmak için elinden geleni yapar. Solfito içerikleri izin alınmadan başka bir amaçla kopyalanamaz.
+e3708|Bu koşullar Fransız hukukuna tabidir. Tüketici, kendi seçimine göre ikametgahının bulunduğu yerdeki veya zararın meydana geldiği yerdeki mahkemeye başvurabilir.

@@ -1,0 +1,120 @@
+e2|€10 per leerling per jaar · vanaf 15 leerlingen · zonder verlenging
+e3|Solfito kon niet opstarten
+e4|Controleer je verbinding en probeer het opnieuw. Je voortgang is opgeslagen.
+e5|Opnieuw proberen
+e6|Details:
+e7|Details: geen fouten gemeld
+e11|Pianogeluiden niet beschikbaar (open de site via een webserver):
+e12|Notenbalk in de {}sleutel: {}
+e13|Notenbalk in de {}sleutel
+e14|Luisteren
+e16|Tip: de bassleutel staat om de 4e lijn, die van de F.
+e17|Tip: de solsleutel krult om de 2e lijn, die van de G.
+e18|Namen van de noten op de notenbalk
+e19|{} De noten gaan telkens een stapje omhoog: lijn, tussenruimte, lijn…
+e20|Ritme
+e21|🐢 Heel langzaam
+e22|Langzaam
+e23|Normaal
+e24|Tempo {}
+e25|Snelheid
+e26|<0>Snelheid</0> {} <1>{}</1>
+e27|Achtste noot
+e28|Kwartnoot
+e29|Halve noot
+e30|Hele noot
+e31|Virtuoos
+e32|Maestro
+e33|Noten lezen
+e34|Noten lezen in de solsleutel en de bassleutel.
+e35|Ritmes lezen en herkennen met de metronoom.
+e36|Gehoor
+e37|Toonhoogtes, intervallen, akkoorden en melodieën herkennen.
+e38|Theorie
+e39|Intervallen, akkoorden, toonsoorten en woorden.
+e40|Kwartnoten en halve noten
+e41|Hele noten en kwartrusten
+e42|Achtste noten
+e43|De gepunteerde kwartnoot
+e44|6/8 maat (ternair)
+e45|Kleine secunde
+e46|Grote secunde
+e47|Kleine terts
+e48|Grote terts
+e49|Rein kwart
+e50|Tritonus
+e51|Rein kwint
+e52|Kleine sext
+e53|Grote sext
+e54|Klein septiem
+e55|Groot septiem
+e56|Octaaf
+e57|Secunde
+e58|Terts
+e59|Kwart
+e60|Kwint
+e61|Sext
+e62|Septiem
+e63|Priem
+e64|Majeur
+e65|Mineur
+e66|Verminderd
+e67|Overmatig
+e68|Noten in de solsleutel
+e69|Noem de noten die op de notenbalk staan.
+e70|C tot G
+e71|Eén octaaf
+e72|De hele notenbalk
+e73|Hulplijnen
+e74|Noten in de bassleutel
+e75|De lage noten, voor de linkerhand.
+e106|Geschreven akkoorden
+e107|Geef de naam van het geschreven akkoord.
+e108|Alle akkoorden
+e109|Toonsoortaanduidingen en toonsoorten
+e110|Vind de toonsoort met behulp van de toonsoortaanduiding.
+e111|Tot 2 voortekens
+e112|Tot 4 voortekens
+e113|Woordenschat
+e114|De Italiaanse woorden op de bladmuziek.
+e115|Dynamiek
+e116|Tempo
+e117|Symbolen
+e118|+{} ⚡ reeks van {}!
+e119|Je komt {} munten tekort
+e120|Batterij opgeladen 🔋
+e121|Onbeperkte batterij
+e122|batterijen van
+e123|Oefen zonder ooit te hoeven wachten.
+e125|Muzikaal gehoor
+e126|Intervallen, akkoorden en dictees.
+e128|Alle liedjes
+e129|Van beginnersniveau tot extreem.
+e131|Het hele traject
+e132|De 7 hoofdstukken, de theorie en de uitdagingen.
+e133|JE PREMIUM-VOORDELEN
+e134|Je batterij is vol.
+e135|Volgende batterij over {}
+e136|<0><1>∞</1></0><2>Onbeperkt</2><3>ONTDEKKEN</3>
+e137|Elk antwoord kost 1 batterij, maar {} goede antwoorden op een rij geven je er {} terug. Elke 6 minuten komt er vanzelf een batterij bij. Elke dag wordt je batterij aangevuld tot {}, en je kunt {} gratis batterijen ophalen. De lessen en de piano kosten niets.
+e138|Sluiten
+e139|{} munten. Open de winkel
+e140|Batterij
+e141|Met Premium oefen je zoveel je wilt.
+e142|Elk antwoord in een oefening kost 1 batterij.
+e143|Batterij leeg!
+e144|Geen paniek: neem een pauze, lees een les terug of laad je batterij op.
+e145|Terug
+e146|Een les herlezen
+e147|Maandelijks
+e148|Incl. btw per maand, dat is € 1,84 / week · zonder verplichtingen
+e149|Zonder verplichtingen: op elk moment opzegbaar met een paar klikken in je profiel. Je houdt toegang tot het einde van de betaalde maand.
+e150|Jaarlijks
+e151|Incl. btw per jaar, dat is € 1,15 / week · € 35,89 bespaard vergeleken met maandelijks · 12 maanden abonnement
+e152|Abonnement voor 12 maanden, in één keer betaald, wordt elk jaar verlengd tenzij je opzegt. Je krijgt een e-mail voor elke verlenging.
+e153|Familie maandelijks
+e154|Incl. btw per maand, dat is € 2,77 / week · tot 4 profielen · zonder verplichtingen
+e155|Familie-aanbod: tot 4 Premium-profielen binnen hetzelfde account. Zonder verplichtingen: op elk moment opzegbaar in je profiel. Je houdt toegang tot het einde van de betaalde maand.
+e156|Familie jaarlijks
+e157|Incl. btw per jaar, dat is € 1,73 / week · € 53,89 bespaard · tot 4 profielen · 12 maanden abonnement
+e158|Familie-aanbod: tot 4 Premium-profielen binnen hetzelfde account. Abonnement voor 12 maanden, in één keer betaald, wordt elk jaar verlengd tenzij je opzegt. Je krijgt een e-mail voor elke verlenging.

@@ -1,0 +1,814 @@
+e2|10 € za ucznia rocznie · od 15 uczniów · bez automatycznego odnawiania
+e3|Solfito nie mogło się uruchomić
+e4|Sprawdź połączenie i spróbuj ponownie. Twoje postępy są zapisane.
+e5|Spróbuj ponownie
+e6|Szczegóły:
+e7|Szczegóły: nie zgłoszono błędów
+e11|Dźwięki pianina są niedostępne (otwórz stronę przez serwer WWW):
+e12|Pięciolinia w kluczu {}: {}
+e13|Pięciolinia w kluczu {}
+e14|Słuchaj
+e16|Wskazówka: klucz basowy obejmuje 4. linię, czyli linię F.
+e17|Wskazówka: klucz wiolinowy owija się wokół 2. linii, czyli linii G.
+e18|Nazwy nut na pięciolinii
+e19|{} Nuty wchodzą o jeden stopień wyżej: linia, pole, linia…
+e20|Rytm
+e21|🐢 Bardzo wolno
+e22|Wolno
+e23|Normalnie
+e24|Tempo {}
+e25|Prędkość
+e26|<0>Prędkość</0> {} <1>{}</1>
+e27|Ósemka
+e28|Ćwierćnuta
+e29|Półnuta
+e30|Cała nuta
+e31|Wirtuoz
+e32|Maestro
+e33|Czytanie nut
+e34|Czytaj nuty w kluczu wiolinowym i basowym.
+e35|Czytaj i rozpoznawaj rytmy z metronomem.
+e36|Słuch
+e37|Rozpoznawaj wysokości dźwięków, interwały, akordy i melodie.
+e38|Teoria
+e39|Interwały, akordy, tonacje i słownictwo.
+e40|Ćwierćnuty i półnuty
+e41|Całe nuty i pauzy ćwierćnutowe
+e42|Ósemki
+e43|Ćwierćnuta z kropką
+e44|Metrum trójdzielne 6/8
+e45|Sekunda mała
+e46|Sekunda wielka
+e47|Tercja mała
+e48|Tercja wielka
+e49|Kwarta czysta
+e50|Tryton
+e51|Kwinta czysta
+e52|Seksta mała
+e53|Seksta wielka
+e54|Septyma mała
+e55|Septyma wielka
+e56|Oktawa
+e57|Sekunda
+e58|Tercja
+e59|Kwarta
+e60|Kwinta
+e61|Seksta
+e62|Septyma
+e63|Unison
+e64|Durowy
+e65|Molowy
+e66|Zmniejszony
+e67|Zwiększony
+e68|Nuty w kluczu wiolinowym
+e69|Nazwij nuty widoczne na pięciolinii.
+e70|Od C do G
+e71|Jedna oktawa
+e106|Zapisane akordy
+e107|Podaj nazwę zapisanego akordu.
+e108|Wszystkie akordy
+e109|Znaki przykluczowe i tonacje
+e110|Rozpoznaj tonację po znakach przykluczowych.
+e111|Do 2 znaków chromatycznych
+e112|Do 4 znaków chromatycznych
+e113|Słownictwo
+e114|Włoskie określenia na partyturze.
+e115|Dynamika
+e116|Tempo
+e117|Znaki
+e118|+{} ⚡ seria {}!
+e119|Brakuje ci {} monet
+e120|Bateria naładowana 🔋
+e121|Nielimitowana bateria
+e122|baterii z
+e123|Ćwicz bez żadnego czekania.
+e125|Słuch muzyczny
+e126|Interwały, akordy i dyktanda.
+e128|Wszystkie piosenki
+e129|Od poziomu początkującego do ekstremalnego.
+e131|Cała ścieżka
+e132|Wszystkie 7 rozdziałów, teoria i wyzwania.
+e133|TWOJE KORZYŚCI PREMIUM
+e134|Twoja bateria jest pełna.
+e135|Następna bateria za {}
+e136|<0><1>∞</1></0><2>Nielimitowana</2><3>ODKRYWAJ</3>
+e137|Każda odpowiedź zużywa 1 baterię, ale {} poprawnych odpowiedzi z rzędu zwraca ci {}. Bateria odnawia się sama co 6 minut. Każdego dnia twoja bateria jest uzupełniana do {}, a ty możesz odebrać {} darmowych baterii. Lekcje i pianino nic nie zużywają.
+e138|Zamknij
+e139|{} monet. Otwórz sklep
+e140|Bateria
+e141|Z Premium ćwiczysz tyle, ile chcesz.
+e142|Każda odpowiedź w ćwiczeniu zużywa 1 baterię.
+e143|Bateria wyczerpana!
+e144|Bez paniki: zrób przerwę, przejrzyj lekcję lub naładuj baterię.
+e145|Wróć
+e146|Przeczytaj lekcję ponownie
+e147|Miesięczny
+e148|Brutto miesięcznie, czyli 1,84 € / tydzień · bez zobowiązań
+e149|Bez zobowiązań: możesz zrezygnować w każdej chwili kilkoma kliknięciami w profilu. Dostęp pozostaje aktywny do końca opłaconego miesiąca.
+e150|Roczny
+e151|Brutto rocznie, czyli 1,15 € / tydzień · 35,89 € oszczędności względem planu miesięcznego · umowa na 12 miesięcy
+e152|Umowa na 12 miesięcy, płatna jednorazowo, odnawiana co roku, chyba że zrezygnujesz. Przed każdym odnowieniem otrzymasz e-mail.
+e153|Rodzinny miesięczny
+e154|Brutto miesięcznie, czyli 2,77 € / tydzień · do 4 profili · bez zobowiązań
+e155|Oferta Rodzinna: do 4 profili Premium na jednym koncie. Bez zobowiązań: możesz zrezygnować w każdej chwili w swoim profilu. Dostęp pozostaje aktywny do końca opłaconego miesiąca.
+e156|Rodzinny roczny
+e157|Brutto rocznie, czyli 1,73 € / tydzień · 53,89 € oszczędności · do 4 profili · umowa na 12 miesięcy
+e209|Wartości nut
+e210|Jak długo trwa każda nuta?
+e211|Ósemki i szesnastki
+e212|Nuty z kropką
+e213|Równoważniki
+e214|Metrum
+e215|2/4, 3/4 czy 4/4? Policz miary w takcie.
+e216|Z ósemkami i całymi nutami
+e217|Tempo na słuch
+e218|Largo, Andante, Allegro czy Presto? Posłuchaj metronomu.
+e219|Wolno czy szybko
+e220|Trzy tempa
+e221|Cztery tempa
+e222|Gamy na słuch
+e223|Durowa, molowa, pentatoniczna: rozpoznaj kolor gamy.
+e224|Durowa czy molowa
+e225|Nuty w gamie
+e226|Po akordzie C rozpoznaj zagraną nutę.
+e227|Cała gama
+e228|Interwały harmoniczne
+e229|Dwie nuty brzmią jednocześnie: to trudniejsze!
+e230|Akordy septymowe
+e231|Barwy jazzu i popu.
+e232|Dominantowy czy septymowy wielki
+e233|+ zmniejszone
+e234|Kadencje
+e235|Jak kończy się fraza muzyczna?
+e236|Kadencja doskonała czy zawieszona
+e237|Przewroty akordów
+e238|Postać zasadnicza, pierwszy czy drugi przewrót?
+e239|Akord C
+e240|Akordy w gamie C-dur
+e241|Znajdź akord
+e242|Tonacje paralelne
+e243|Każda tonacja durowa ma swoją molową bliźniaczkę.
+e244|W obie strony
+e245|Stopnie gamy
+e246|Tonika, dominanta, dźwięk prowadzący… i pasujące do nich nuty.
+e247|Nazwy stopni
+e248|Wszystkie stopnie
+e249|Koło kwintowe
+e250|Znaki przykluczowe, kolejność krzyżyków i bemoli.
+e251|Ile znaków chromatycznych?
+e252|Kolejność znaków
+e253|Jaka to tonacja?
+e254|Wielki miks
+e255|Wyjdź z ćwiczenia
+e256|🔊 Posłuchaj jeszcze raz
+e257|Naciśnij klawisz o odpowiedniej wysokości. Na klawiaturze: Tab, a potem Enter.
+e258|Naciśnij odpowiedni klawisz na pianinie.
+e259|Wskazówka: klawisze 1–7 na klawiaturze odpowiadają nutom od C do H.
+e260|Ukryj pomoc
+e261|Pomoc: pokaż nazwy nut
+e262|<0>Dobrze!</0>
+e263|<0>To było {}</0>
+e264|Brawo!
+e265|Doskonale!
+e266|Idealnie!
+e267|Super!
+e268|Świetnie!
+e269|Genialnie!
+e270|Błąd naprawiony!
+e271|Znowu pomyłka, to jeszcze wróci
+e272|Niezupełnie…
+e273|Poprawna odpowiedź: {}.
+e274|Poziom już zaliczony: {} monet zamiast {}. Pobij swój rekord ({}/{}), aby zdobyć wszystkie!
+e275|Poziom zaliczony po raz pierwszy: 🪙 +{} bonusu
+e276|Etap już zaliczony: {} monet zamiast {}. Pobij swój rekord ({}%), aby zdobyć wszystkie!
+e277|Etap zaliczony po raz pierwszy: 🪙 +{} bonusu
+e278|Nowy rekord!
+e279|Dzisiejszy trening ukończony: +20 XP i 🪙 {} bonusu
+e280|⚡ Boost ×2 XP aktywny: Twoje XP jest podwojone!
+e281|{} {}: Twoje XP liczy się ×{}!
+e282|Ale szybkość!
+e283|Świetny czas!
+e284|Głowa do góry, zaraz się uda!
+e285|Bez żadnego błędu, imponujące!
+e286|Bardzo dobrze!
+e287|Nieźle, jeszcze trochę!
+e288|Przeczytaj lekcję jeszcze raz i spróbuj ponownie, dasz radę.
+e289|Zagraj jeszcze raz
+e290|Powrót do menu
+e291|Powrót do gry
+e292|Kontynuuj naukę →
+e293|Powrót do ścieżki
+e294|poprawnych nut w
+e295|· pozostałe wrócą później
+e296|🔁 Dawne błędy naprawione: <0>{}/{}</0>{}
+e297|Poziom {} osiągnięty!
+e298|<0>Etap zaliczony! Dalsza część ścieżki jest odblokowana.</0>
+e299|<0>Poziom {} odblokowany!</0>
+e300|Zdobądź {}/{}, aby odblokować ciąg dalszy.
+e301|Zdobądź {}/{}, aby zaliczyć ten etap.
+e302|<0>Nowy medal {}</0><1>{}</1><2>{}</2>
+e303|+ {} kolejny{} medal{} w Twoim profilu
+e304|Poziom zaliczony
+e305|🔊 Posłuchaj wzoru
+e306|🎧 Słuchaj rytmu podczas stukania
+e307|Stukaj
+e308|Kliknij gdziekolwiek (lub Spacja)
+e309|Stukasz trochę za wcześnie.
+e310|Stukasz trochę za późno.
+e311|<0><1></1>idealnie w punkt</0><2><3></3>trochę obok</2><4><5></5>bardzo obok lub pominięta</4>
+e312|{} idealnie w punkt
+e313|{} trochę obok{}
+e314|{} pominięta{}
+e315|{} o {} za dużo
+e316|Zaliczone!
+e317|Prawie idealnie: następnym razem zerknij na nutę zaznaczoną na czerwono.
+e318|Pomarańczowe nuty były trochę obok: spróbuj stukać je idealnie w punkt.
+e319|Idealnie, wszystko w punkt!
+e320|Masz o kilka stuknięć za dużo: uważaj na pauzy i długie nuty. Posłuchaj wzoru i spróbuj jeszcze raz.
+e321|Czerwone nuty zostały pominięte lub są bardzo obok. Posłuchaj wzoru i spróbuj jeszcze raz, zanim pójdziesz dalej.
+e322|Prawie!
+e323|Powtórka nie zmienia wyniku, ale brawo.
+e324|Jeszcze nie…
+e325|Jeszcze nie: została ci 1 próba! Tym razem usłyszysz rytm w tym samym czasie.
+e326|Udało się za 2. razem!
+e327|Pospolity
+e328|Rzadki
+e329|Epicki
+e330|Legendarny
+e331|Mélo
+e332|Kot
+e333|Pies
+e334|Królik
+e335|Miś
+e336|Żaba
+e337|Lis
+e338|Panda
+e339|Koala
+e340|Pingwin
+e341|Sowa
+e342|Tygrys
+e343|Lew
+e344|Ośmiornica
+e345|Jednorożec
+e346|Smok
+e347|Mysz
+e348|Aksolotl
+e349|Robot muzyk
+e350|Mélo, maskotka
+e351|Feniks twórcy
+e352|Brak
+e353|Kokarda
+e354|Szalik
+e355|Beret
+e356|Okulary gwiazdy
+e357|Cylinder
+e358|Słuchawki
+e359|Czapka absolwenta
+e360|Spinka gwiazdka
+e361|Korona
+e362|Czapka z daszkiem
+e363|Muszka
+e364|Kapelusz czarodzieja
+e365|Złota aureola
+e366|Klucz wiolinowy Mélo
+e367|Aureola 7 nut
+e368|Pięciolinia
+e369|Konfetti
+e370|Gwiaździsta noc
+e371|Tęcza
+e372|Klawiatura pianina
+e373|Zachód słońca
+e374|Galaktyka
+e375|Scena Mélo
+e376|Postacie
+e377|Akcesoria
+e378|Tła
+e379|Pierwsze kroki
+e380|Regularność
+e381|Czytanie i rytm
+e382|Słuch i teoria
+e383|Pianino
+e384|Prestiż
+e385|Brąz
+e386|Srebro
+e387|Pierwsze nuty
+e388|Ukończ pierwsze ćwiczenie
+e389|Regularny
+e390|Ukończ dzisiejszy trening
+e391|Bez błędów
+e392|Zdobądź 10/10 w ćwiczeniu
+e393|W rytmie
+e394|3 dni z rzędu
+e395|Idealny tydzień
+e396|7 dni z rzędu
+e397|Idealny miesiąc
+e398|30 dni z rzędu
+e399|Czytanie w kluczu wiolinowym
+e400|Zalicz wszystkie poziomy w kluczu wiolinowym
+e401|Czytanie w kluczu basowym
+e402|Zalicz wszystkie poziomy w kluczu basowym
+e403|Mistrz rytmu
+e404|Zalicz 3 poziomy rytmu
+e405|Błyskawica
+e406|20 poprawnych nut w wyzwaniu na czas
+e407|Pilny uczeń
+e408|Przeczytaj 10 lekcji
+e409|Złote ucho
+e410|Ukończ 5 poziomów słuchu
+e411|Teoretyk
+e412|Ukończ 5 poziomów teorii
+e413|Pianista
+e414|Zagraj całą piosenkę
+e415|Meloman
+e416|Zagraj 10 różnych piosenek
+e417|Repertuar
+e418|Zagraj wszystkie piosenki
+e419|Kolekcjoner
+e420|Zdobądź 6 postaci
+e421|Osiągnij poziom 10
+e422|, jeszcze niezdobyty
+e423|{}, medal {}{}
+e424|Zdobyto dnia
+e425|Zdobyto
+e426|Postęp
+e427|Wszystkie medale są Twoje. Brawo, maestro!
+e428|Tak trzymaj: każdy medal przybliża Cię do tytułu maestra.
+e429|Ukończ swoje pierwsze ćwiczenie, aby zdobyć pierwszy medal.
+e430|Moja gablota z medalami
+e431|7 nut muzycznych
+e432|Co to jest nuta?
+e433|<0>Nuta</0> to <1>dźwięk</1>: na przykład gdy naciskasz klawisz pianina lub gdy śpiewasz „laaa”. Piosenka to nuty grane jedna po drugiej.
+e434|Istnieje tylko <0>7 nazw nut</0>, zawsze w tej samej kolejności: <1>C, D, E, F, G, A, H</1>.
+e435|<0>D</0>
+e436|<0>G</0>
+e437|<0>A</0>
+e438|Recytuj je na głos, jak alfabet, aż nauczysz się ich na pamięć.
+e439|A co po H?
+e440|Po H <0>zaczynamy od nowa od C</0>: C, D, E… Tak jak dni tygodnia: po niedzieli wracamy do poniedziałku.
+e441|Każda nuta ma swój kolor
+e442|W Solfito <0>każda nuta ma zawsze ten sam kolor</0>. Na początku kolory Ci pomogą. Z czasem zaczniesz rozpoznawać nuty bez nich.
+e443|Jeśli utkniesz podczas ćwiczenia, przycisk <0>💡 Pomoc</0> pokaże Ci nazwy nut.
+e444|<0>Zapamiętaj:</0> 7 nut, zawsze w tej samej kolejności: C, D, E, F, G, A, H… a potem znowu C.
+e445|Dotknij nuty, aby jej posłuchać: C, D, E, F, G, A, H, C. Wznoszą się jak po schodach.
+e446|Pięciolinia
+e447|Pięciolinia: 5 linii ponumerowanych od 1 na dole do 5 na górze. Nuta leży na linii albo w polu.
+e448|Co to jest pięciolinia?
+e449|Aby zapisać muzykę na papierze, używamy <0>pięciolinii</0>. To po prostu <1>5 linii</1> poziomych, ułożonych jedna nad drugą.
+e450|To trochę jak linie w zeszycie szkolnym: dzięki nim wiemy, <0>gdzie położyć</0> każdą nutę.
+e451|na linii
+e452|w polu
+e453|Linie liczymy od dołu do góry: 1 na dole, 5 na górze.
+e454|Liczymy od dołu do góry
+e455|Linie liczymy zawsze <0>od dołu</0>: linia na samym dole to <1>1. linia</1>, a ta na samej górze to <2>5. linia</2>. Zupełnie jak piętra w bloku: zaczynamy od dołu.
+e509|Na 4 polach, od dołu do góry: <0>A, C, E, G</0>.
+e510|<0>Zapamiętaj:</0> klucz basowy służy do niskich nut. Jego dwie kropki otaczają 4. linię: nuta na tej linii to F.
+e511|Pięć linii w kluczu basowym: G, H, D, F, A.
+e512|Środkowe C, między dwoma kluczami
+e513|Dwa klucze, dwie ręce
+e514|Na pianinie często czytamy <0>dwie pięciolinie jednocześnie</0>, jedną nad drugą. Na górze klucz wiolinowy dla prawej ręki (wysokie dźwięki). Na dole klucz basowy dla lewej ręki (niskie dźwięki).
+e515|Nuta, która jest mostem
+e516|Między tymi dwiema pięcioliniami jedna nuta służy jako most: <0>środkowe C</0>, które znajduje się mniej więcej na środku klawiatury.
+e517|w <0>kluczu basowym</0> zapisuje się je na małej linii <1>nad</1> pięciolinią.
+e518|Dwa sposoby zapisu, ale to <0>dokładnie ten sam dźwięk</0>, ten sam klawisz pianina.
+e519|Obrazek, który pomoże ci to zapamiętać
+e520|Od tego C klucz wiolinowy <0>idzie w górę</0> do wysokich dźwięków, a klucz basowy <1>schodzi w dół</1> do niskich.
+e521|<0>Zapamiętaj:</0> środkowe C zapisuje się na małej linii pod kluczem wiolinowym i na małej linii nad kluczem basowym. Ta sama nuta, ten sam klawisz.
+e522|F, G, A, H… i środkowe C na samej górze.
+e523|Orientacja na klawiaturze
+e524|Białe i czarne klawisze
+e525|Pianino ma <0>białe klawisze</0>, długie, oraz <1>czarne klawisze</1>, krótsze i nieco cofnięte. Białe klawisze to 7 nut: C, D, E, F, G, A, H. Czarne poznamy później.
+e526|Sekret: grupy czarnych klawiszy
+e527|Przyjrzyj się czarnym klawiszom: nie wszystkie są obok siebie. Tworzą małe grupy: <0>grupę 2 klawiszy</0>, potem <1>grupę 3 klawiszy</1>, potem znowu 2, potem 3… i tak przez całą klawiaturę.
+e528|To twoje <0>punkty orientacyjne</0>. Bez nich wszystkie białe klawisze wyglądałyby tak samo.
+e529|Jak znaleźć C
+e530|To <0>C</0> to zawsze biały klawisz <1>tuż po lewej stronie grupy 2 czarnych klawiszy</1>. Na pianinie jest kilka C: po jednym przed każdą grupą 2 klawiszy.
+e531|I pozostałe nuty
+e532|Zaczynając od C, idź w prawo po białych klawiszach: <0>C, D, E, F, G, A, H</0>, a potem kolejne C, o <1>oktawę</1> wyżej.
+e533|Inny przydatny punkt: <0>F</0> to biały klawisz tuż po lewej stronie grupy <1>3</1> czarnych klawiszy.
+e534|W prawo wysoko, w lewo nisko
+e535|Im bardziej idziesz w <0>prawo</0> na klawiaturze, tym dźwięk jest <1>wyższy</1>. W <2>lewo</2> dźwięk staje się <3>niższy</3>.
+e536|Dwa C oddalone o oktawę: ta sama nazwa, wyższy dźwięk.
+e537|Puls i tempo
+e538|Co to jest rytm?
+e539|Granie muzyki to nie tylko wybieranie, <0>jaki dźwięk</0> zagrać. To także wiedza, <1>kiedy</1> go zagrać i <2>jak długo</2> go trzymać. To właśnie jest <3>rytm</3>. A wszystko zaczyna się od pulsu.
+e540|Puls
+e541|Kiedy słuchasz piosenki, na pewno zdarzyło ci się <0>tupać nogą</0> lub kiwać głową bez zastanowienia. To regularne uderzanie, „bum… bum… bum…”, to właśnie <1>puls</1>.
+e542|To jak <0>tykanie zegara</0> lub bicie twojego serca: zawsze regularne, bez przyspieszania ani zwalniania.
+e543|Każde uderzenie nazywamy <0>miarą</0>. To jednostka, która służy do mierzenia czasu trwania nut.
+e544|Tempo
+e545|Mierzymy je w <0>uderzeniach na minutę</0>. 60 uderzeń na minutę to jedno uderzenie na sekundę, jak wskazówka zegarka. 120 to dwa razy szybciej.
+e546|Metronom
+e547|<0>Metronom</0> to urządzenie, które robi „klik… klik… klik…” dokładnie w rytm pulsu, aby pomóc ci grać równo.
+e548|W ćwiczeniach Solfito najpierw usłyszysz <0>4 kliknięcia na start</0>, jak „1, 2, 3, 4… start!”. Potem zaczyna się ćwiczenie.
+e549|Cztery ćwierćnuty w takcie, jedna na każdy puls.
+e550|Cała nuta, półnuta i ćwierćnuta
+e551|Długie i krótkie nuty
+e552|Niektóre nuty trwają długo, inne bardzo krótko. Aby wiedzieć, jak długo trzymać nutę, patrzymy na jej <0>kształt</0>, czyli <1>wartość rytmiczną</1>.
+e553|Przypomnienie: jedna <0>miara</0> to jedno uderzenie pulsu, jak „tyk” zegara.
+e554|Dwa słowa, które warto znać
+e555|Nuta ma <0>główkę</0>: to to kółko. Często ma też <1>laskę</1>: pionową kreskę przyczepioną do główki. Główka może być <2>zamalowana</2> (czarna) lub <3>pusta</3> (tylko obwódka).
+e556|Trzy podstawowe nuty
+e557|<0>Ćwierćnuta</0>: zamalowana główka + laska. Trwa <1>1 miarę</1>.
+e558|<0>Półnuta</0>: pusta główka + laska. Trwa <1>2 miary</1>.
+e559|<0>Cała nuta</0>: pusta główka, bez laski, samo kółko. Trwa <1>4 miary</1>: jest najdłuższa z tej trójki.
+e560|Jak je trzymać
+e561|Aby zagrać półnutę, uderzasz w klawisz i <0>trzymasz</0> go, licząc „1, 2”. Przy całej nucie trzymasz go, licząc „1, 2, 3, 4”.
+e562|Jak z pieniędzmi
+e563|Jedna cała nuta (4 miary) jest warta tyle co <0>2 półnuty</0> (2 + 2) lub <1>4 ćwierćnuty</1> (1 + 1 + 1 + 1). A półnuta jest warta 2 ćwierćnuty. To tak, jakby moneta 2 euro była warta dwie monety po 1 euro.
+e564|Jedna cała nuta, dwie półnuty, cztery ćwierćnuty: każdy takt trwa 4 miary.
+e565|Pauzy
+e566|Ciszę też się liczy
+e567|W muzyce nie gra się przez cały czas: są momenty, w których się <0>zatrzymujemy</0>. Te momenty nazywamy <1>pauzami</1> i one też mają określony czas trwania, dokładnie tak jak nuty.
+e568|Pauza jest częścią muzyki. Pomyśl o kimś, kto opowiada kawał: ta krótka cisza tuż przed puentą sprawia, że jest śmieszny!
+e569|Każda nuta ma swoją pauzę
+e570|<0>Pauza ćwierćnutowa</0> trwa <1>1 miarę</1>, tak jak ćwierćnuta. Wygląda jak mała błyskawica.
+e571|<0>Pauza półnutowa</0> trwa <1>2 miary</1>, tak jak półnuta. To mały czarny prostokąt <2>leżący na</2> 3. linii, jak kapelusz.
+e572|<0>Pauza całonutowa</0> trwa <1>4 miary</1>, tak jak cała nuta. To mały czarny prostokąt <2>podwieszony pod</2> 4. linią, jak odwrócony kapelusz.
+e573|Podczas pauzy
+e574|Podczas pauzy nic nie grasz… ale <0>dalej liczysz</0> puls w głowie. Inaczej zaczniesz grać za wcześnie lub za późno.
+e575|Pauza ćwierćnutowa wygląda jak mała błyskawica.
+e576|Krócej niż ćwierćnuta
+e577|Ćwierćnuta trwa 1 miarę. Ale gdy muzyka płynie szybciej, potrzebujemy <0>krótszych</0> nut. Oto <1>ósemka</1>: trwa <2>pół miary</2>.
+e578|Jak ją rozpoznać
+e579|Ósemka wygląda jak ćwierćnuta (zamalowana główka + laska), ale ma dodatkowo mały <0>ogonek</0>, jak chorągiewkę, na końcu laski.
+e580|Jak je liczyć
+e581|Licz miary, dodając „i” między liczbami: „<0>1 i 2 i 3 i 4 i</0>”. Każda sylaba to jedna ósemka. Liczby wypadają dokładnie na puls (gdy tupiesz nogą), a „i” wypadają pomiędzy uderzeniami.
+e582|Inny sposób: mów „<0>ta</0>” na ćwierćnutę i „<1>ti-ti</1>” na dwie ósemki. „Ti-ti” zajmuje dokładnie tyle samo czasu co „ta”.
+e583|Kropka
+e584|Mała kropka, która zmienia wszystko
+e585|Czasami zobaczysz małą <0>kropkę</0> tuż po prawej stronie nuty (obok niej, nie nad nią). Ta kropka oznacza: „ta nuta trwa <1>dłużej</1>”.
+e586|Zasada
+e587|Kropka <0>dodaje połowę</0> czasu trwania nuty. Oto najczęstszy przykład, krok po kroku:
+e588|Nierozłączny duet
+e589|Po ćwierćnucie z kropką (1 i pół miary) bardzo często następuje <0>ósemka</0> (pół miary). Razem wypełniają dokładnie <1>2 miary</1>.
+e590|To daje rytm, który fajnie „utyka”: <0>dłu-ga-krótka, dłu-ga-krótka</0>. Usłyszysz to w wielu piosenkach i marszach.
+e591|Takt
+e592|Dzielenie muzyki na małe pudełka
+e593|Cały utwór muzyczny jest długi. Aby się w nim połapać, dzielimy go na małe kawałki o tym samym czasie trwania, zwane <0>taktami</0>. To trochę jak zdanie podzielone na słowa.
+e594|W nutach takty są oddzielone <0>kreskami taktowymi</0>: to proste pionowe linie przechodzące przez pięciolinię.
+e595|Ile miar jest w każdym pudełku?
+e596|Na początku nut, tuż za kluczem, znajdują się dwie cyfry jedna nad drugą: to <0>metrum</0>.
+e597|<0>4/4</0> : 4 miary w takcie. To najczęstsze metrum (pop, rock, wyliczanki). Liczymy „1, 2, 3, 4”.
+e598|<0>3/4</0> : 3 miary. To rytm <1>walca</1>: „1, 2, 3”.
+e599|<0>2/4</0> : 2 miary. To rytm <1>marsza</1>: „lewa, prawa”.
+e600|Wypełnianie pudełka
+e601|Pierwsza miara jest najważniejsza
+e602|<0>Pierwsza miara</0> każdego taktu jest najsilniejsza, najbardziej podkreślona. Posłuchaj walca: „<1>BUM</1>-pa-pa, <2>BUM</2>-pa-pa”. W ćwiczeniach metronom wydaje wyższy dźwięk na tę pierwszą miarę.
+e603|<0>Zapamiętaj:</0> takt to takie pudełko na miary. Górna cyfra mówi, ile miar się w nim mieści.
+e604|Posłuchaj wyższego kliknięcia na pierwszą miarę każdego taktu.
+e605|Podział dwudzielny i trójdzielny
+e606|Dzielenie miary na kawałki
+e607|Wiesz już, że miarę można podzielić na dwie ósemki: „1 i 2 i”. Ale można ją też podzielić na <0>trzy</0>. To całkowicie zmienia nastrój muzyki!
+e608|Podział dwudzielny: na 2
+e609|W takcie <0>dwudzielnym</0> („bi” znaczy dwa), jak 4/4, każda miara dzieli się na <1>2</1> ósemki: „<2>1</2>-i, <3>2</3>-i”. To brzmi bardzo równo, jak marsz: „le-wa, pra-wa”.
+e610|Trójdzielny: na 3
+e611|W takcie <0>trójdzielnym</0> („ter” znaczy trzy), każda miara dzieli się na <1>3</1> ósemki: „<2>1</2>-2-3, <3>4</3>-5-6”. To brzmi płynnie i kołysząco, jak kołysanka, łódka na falach albo galopujący koń.
+e612|Takt 6/8
+e613|Najczęstszy takt trójdzielny zapisujemy jako <0>6/8</0>: 6 ósemek w takcie, ułożonych w <1>2 grupy po 3</1>. Czujemy więc <2>2 główne miary</2> w takcie, na 1 i na 4.
+e614|Żeby to poczuć, licz „<0>1</0>-2-3, <1>4</1>-5-6”, akcentując mocniej 1 i 4, i kołysz się na boki.
+e615|Czytanie według punktów odniesienia
+e616|Linie i pola bez wahania
+e617|Czytanie nut sąsiednich
+e618|Czytanie skoków o tercję
+e619|Czytanie kwart i kwint
+e620|Linie dodane w kluczu wiolinowym
+e621|Linie dodane w kluczu basowym
+e622|Środkowe C jako most
+e623|Zmiana klucza bez gubienia się
+e624|Czytanie bez liczenia każdej linii
+e625|Czytanie gamy na pięciolinii
+e626|Rozpoznawanie powtórzeń
+e627|Czytanie znaków chromatycznych z nutą
+e628|Czytanie melodii grupami
+e629|Szybkie czytanie: patrz do przodu
+e630|Czytanie w kluczu basowym: punkty odniesienia
+e631|Zaawansowane czytanie mieszane
+e632|Przewidywanie interwałów wzrokiem
+e633|Czytanie a vista
+e634|Finałowe wyzwanie z czytania
+e635|Licz przed graniem
+e636|Liczenie połówek miar
+e637|Ćwierćnuta z kropką i ósemka
+e638|Czytanie pauz bez gubienia pulsu
+e639|Budowanie taktu 4/4
+e640|Budowanie taktu 3/4
+e641|Budowanie taktu 2/4
+e642|Zrozumieć 6/8
+e643|Równy podział rytmiczny
+e644|Czytanie rytmów mieszanych
+e645|Wyczuwanie mocnych miar
+e646|Przedtakt i start przed pierwszą miarą
+e647|Synkopa: przesunięcie akcentu
+e648|Contretemps
+e649|Czytanie zapętlonego rytmu
+e650|Dyktando: porównywanie rytmów
+e651|Dyktando: wyłapywanie pauz
+e652|Zaawansowane rytmy trójdzielne
+e653|Przygotowanie rytmu przed graniem
+e654|Finałowe wyzwanie rytmiczne
+e655|Niskie i wysokie dźwięki
+e656|Rozpoznawanie interwałów
+e709|<0>{}</0> zagranych piosenek
+e710|<0>{}</0> gier w Piano Challenge
+e711|<0>{}</0> ukończonych poziomów
+e712|🎹 W tym tygodniu w Solfito: {}
+e713|🏆 Jesteś <0>1.</0> w Piano Challenge na poziomie 1 w tym tygodniu! Utrzymaj swoje miejsce
+e714|Graj
+e715|🏆 Pobij rekord <0>{}</0> w Piano Challenge na poziomie 1: <1>{}</1> punktów
+e716|🎯 Twój dzisiejszy trening czeka
+e717|Zacznij
+e718|💡 Porada od Mélo: {}
+e719|: zagrano
+e720|w tamtym miesiącu
+e721|w tym miesiącu
+e722|Kalendarz twojej serii: {}
+e723|Poprzedni miesiąc
+e724|Następny miesiąc
+e725|<0> <1><2>‹</2> <3>{}</3> <4>›</4></1> <5>{}{}</5> <6>🔥 <7>{}</7> dzień{} zagrano{} {}</6></0>
+e726|Umiesz czytać nuty? <0>Naucz się w 5 minut dziennie</0>
+e727|Tak jak w filmiku: małe wyzwania z nutami, rytmem i słuchem, za darmo i przez zabawę. Dla dzieci od 7 lat, nastolatków i dorosłych początkujących.
+e728|<0>Opłata {} / rok</0> · umowa na rok
+e729|1,15 € tygodniowo
+e730|1,15 € tygodniowo w planie rocznym
+e731|5 € miesięcznie w planie rocznym (59,99 € / rok)
+e732|1 profil · zamiast 23,97 €
+e733|3 miesiące Solfito Premium
+e734|Do 4 profili · 7,50 € / mies.
+e735|1 rok Solfito Premium dla Rodziny (4 profile)
+e736|Podaruj {}
+e737|🎁 Podaruj Solfito na święta
+e738|Jednorazowa płatność, <0>bez subskrypcji</0>. Otrzymasz kod pod choinkę wraz z ładną kartką do wydrukowania.
+e739|Kod jest ważny bezterminowo. Możliwość zwrotu w ciągu 14 dni, o ile nie został użyty: wystarczy do nas napisać.
+e740|zwrócona
+e741|użyta
+e742|jeszcze nieużyta
+e743|Wydrukuj kartkę
+e744|<0>Podarowane przez ciebie karty</0>
+e745|Mam kod podarunkowy
+e746|Załóż konto, aby podarować Solfito: swoje kody znajdziesz w profilu.
+e747|Zaloguj się, aby podarować Solfito.
+e748|Przygotowywanie płatności…
+e749|Płatność niedostępna
+e750|Nie udało się otworzyć płatności.
+e751|Ups
+e752|{} Spróbuj ponownie za chwilę.
+e753|Załóż konto (lub zaloguj się), aby użyć kodu podarunkowego.
+e754|Kod podarunkowy
+e755|Wpisz kod z karty (na przykład SOLF-7KQ2-M9TX-4HRB).
+e756|Aktywuj prezent
+e757|Anuluj
+e758|Wpisz swój kod.
+e759|Sprawdzanie…
+e760|Ten kod jest nieprawidłowy.
+e810|Początkujący
+e811|Średniozaawansowany
+e812|Zaawansowany
+e813|Au clair de la lune
+e814|Francuska melodia ludowa
+e815|Ah! vous dirai-je, maman
+e816|Panie Janie
+e817|Mary miała owieczkę
+e818|Amerykańska melodia ludowa
+e819|Ciepłe bułeczki
+e820|Angielska melodia ludowa
+e821|J'ai du bon tabac
+e822|Londyński most
+e823|Stary Donald farmę miał
+e824|Melodia tradycyjna
+e825|Wszystkiego najlepszego
+e826|Mildred i Patty Hill
+e827|Jingle Bells
+e828|Cicha noc
+e829|Deck the Halls (Fa la la)
+e830|Walijska melodia ludowa
+e831|Joy to the World
+e832|Marsz weselny
+e833|Oda do radości
+e834|Dla Elizy
+e835|Marsz turecki
+e836|Eine kleine Nachtmusik
+e837|Kanon w D
+e838|Kołysanka
+e839|Largo z Symfonii „Z Nowego Świata”
+e840|Menuet (z Notatnika Anny Magdaleny Bach)
+e841|Wiosna
+e842|W grocie Króla Gór
+e843|La Cucaracha
+e844|Meksykańska melodia ludowa
+e845|Japońska melodia ludowa
+e846|Auld Lang Syne
+e847|Szkocka melodia ludowa
+e848|Greensleeves
+e849|Włoska melodia ludowa
+e850|Korobejniki
+e851|Rosyjska pieśń ludowa
+e852|Tradycyjna szanta
+e853|Jezioro łabędzie
+e854|Piotr Czajkowski
+e855|Gymnopédie nr 1
+e856|Fryderyk Chopin
+e857|Sonata Księżycowa (część I)
+e858|Poranek (Peer Gynt)
+e859|Taniec Cukrowej Wieszczki
+e860|Lot trzmiela
+e861|Nikołaj Rimski-Korsakow
+e862|Marsz turecki (z powtórką, szybkie tempo)
+e863|Preludium C-dur
+e864|Johann Sebastian Bach
+e865|Kankan
+e866|Toccata i fuga d-moll
+e867|Sur le pont d'Avignon
+e868|O choinko
+e869|Niemiecka melodia ludowa
+e870|Amerykańska melodia ludowa (John Newton)
+e871|Nad pięknym modrym Dunajem
+e872|Lipa
+e873|La donna è mobile
+e874|Jeanie with the Light Brown Hair
+e875|Irlandzka melodia ludowa
+e876|Niemiecka wyliczanka
+e877|O du lieber Augustin
+e878|Wiedeńska melodia ludowa
+e879|Lisku, ukradłeś gęś
+e880|Muss i denn
+e881|Szwabska melodia ludowa
+e882|Hänschen klein
+e911|Mélo:
+e912|Wideo Mélo:
+e913|Twoja seria {} dni{} 🔥 czeka! Może małe ćwiczenie?
+e914|Gotowy na swoją pierwszą nutę dnia? 🎵
+e915|Twoje dzisiejsze zadanie daje monety 🪙. Spróbujesz?
+e916|Być muzykiem to 5 minut dziennie, każdego dnia 💪
+e917|Czy wiesz, że C D E F G A H pochodzą ze starej łacińskiej pieśni? 🎶
+e918|Wskazówka: zaśpiewaj nutę, zanim ją zagrasz, Twój słuch rozwinie się szybciej 🎤
+e919|Trening ukończony
+e920|Trening dnia
+e921|Możesz to powtórzyć, żeby zdobyć więcej XP
+e922|Powtórz
+e923|Wyzwanie bonusowe zaliczone
+e924|Wyzwanie bonusowe
+e925|Po dzisiejszym treningu
+e926|Wyzwanie
+e927|Ukierunkowana powtórka
+e928|<0>Mélo:</0> {}
+e929|Zadania
+e930|Twoje dzisiejsze wyzwania: wykonaj je, aby zdobyć XP, monety i skrzynie.
+e931|Start:
+e932|Start
+e933|Nauka
+e934|<0>🎯</0>Zadania
+e935|Zadania dnia
+e936|🎯 <0>Zadania</0>
+e937|Powrót do rozdziałów
+e938|Rozdział {}, dział {}
+e939|<0>Następne</0>
+e940|Zobacz rozdziały
+e941|Pokaż wszystko
+e942|Potwierdź swój e-mail, aby zapisać postępy!
+e943|Stwórz profil, aby zapisać postępy!
+e944|Potwierdzone
+e945|Stwórz profil
+e946|Linki
+e947|Sklep
+e948|Premium
+e949|Profil
+e950|👑 Opanowane
+e951|🏆 Ukończone
+e952|▶ W toku
+e953|Za darmo
+e954|🔒 Zablokowane
+e955|<0>{}</0> <1><2>Rozdział {} · {}</2><3>{}</3><4>{}</4> <5><6></6></5> <7>{}/{} etapów · ★ {}/{}</7></1> {}
+e956|Ścieżka
+e957|Szafirowa
+e958|Rubinowa
+e959|Szmaragdowa
+e960|Ametystowa
+e961|Perłowa
+e962|Obsydianowa
+e963|Diamentowa
+e964|Ligi:
+e966|Awansujesz do ligi {}!
+e967|Spadasz do ligi {}
+e968|Zostajesz w lidze {}
+e969|Jeden dobry tydzień i wrócisz na górę!
+e970|{} <0>+{} monet</0> dodano do Twojego portfela
+e971|Koniec tygodnia · {}<0>{}</0> z {}
+e972|{} XP zdobytych w tym tygodniu.{}
+e973|Liga: koniec tygodnia
+e1012|<0>Zadania</0>
+e1013|Ukończ jeszcze {} lekcj{}, aby dołączyć do rywalizacji
+e1014|Stwórz darmowy profil, żeby dołączyć do rywalizacji
+e1015|Ładowanie rankingu…
+e1016|{}<0>{}</0> z {} · koniec za: {}
+e1017|{}<0>Za łatwe</0>
+e1018|{}<0>Za trudne</0>
+e1019|{}<0>Zgłoś</0>
+e1020|Poprawna odpowiedź to:
+e1021|Odpowiedź:
+e1022|Dzięki, zgłoszenie wysłane!
+e1023|Dzięki, zapisałem!
+e1024|Pomiń
+e1025|Sprawdź
+e1026|Kolekcja
+e1027|Odblokuj wszystkie piosenki
+e1028|Kolekcja skompletowana!
+e1029|Odblokowałeś wszystkie {} piosenek w Solfito.
+e1030|<0>Zagrano: <1>{}</1></0>{}
+e1031|🎲 Zagraj losową piosenkę
+e1032|Kolekcja skompletowana
+e1033|Odblokowałeś <0>wszystkie</0> piosenki w Solfito. Twoja kolekcja jest pełna!
+e1034|🏅 Zdobyto odznakę <0>Kolekcja</0>
+e1035|Prawdziwe pianino na ekranie
+e1036|nie potrzebujesz instrumentu
+e1037|5 minut dziennie
+e1038|wystarczy, żeby robić postępy
+e1039|Gry, piosenki
+e1040|i nagrody do zdobycia
+e1041|Witaj w Solfito
+e1042|Ucz się dalej
+e1043|Mélo, maskotka Solfito
+e1044|Ucz się muzyki <0>przez zabawę</0>
+e1046|Godzina przypomnienia
+e1047|<0>Od</0>
+e1048|Powiadomienie
+e1049|Utrzymaj swoją serię!
+e1050|Brawo za pierwsze ćwiczenie! Czy chcesz, żeby Mélo przypominał ci o graniu wieczorem, jeśli jeszcze nie zrobisz lekcji?
+e1051|Tylko jedno powiadomienie dziennie, o godzinie {}:00. Możesz je wyłączyć lub zmienić godzinę w Profilu.
+e1052|Nie teraz
+e1053|Zaproszenie do przypomnień
+e1054|<0>Utrzymaj serię!</0><1>Włącz wieczorne przypomnienie.</1>
+e1055|Włącz
+e1056|Przypomnienie włączone
+e1061|Witaj
+e1062|Lekcje
+e1063|Informacje prawne
+e1064|Strefa nauczyciela
+e1065|Administracja
+e1066|Bateria · następna za
+e1067|{}. Otwórz baterię
+e1070|Monety: {} · otwórz sklep
+e1071|Poziom {}. Otwórz mój poziom
+e1072|Mój profil
+e1073|Poz. {}
+e1074|Przeczytaj swoją pierwszą lekcję
+e1075|2 minuty. Nauczyciel może ci ją przeczytać na głos.
+e1076|Do zrobienia teraz
+e1117|← Powtórki
+e1118|Lekcja przeczytana ✓
+e1120|{} <0>6</0> dni z rzędu
+e1122|<0>Swobodna gra</0>
+e1123|📶 Potrzebujesz połączenia, aby otworzyć skrzynię.
+e1124|📶 Potrzebujesz połączenia, aby otworzyć skrzynię. Spróbuj ponownie za chwilę.
+e1125|🎁 Ten prezent został już otwarty.
+e1126|🎁 Maksymalnie 10 prezentów z działu dziennie: wróć jutro!
+e1127|⭐ Skrzynia z zadaniem jest tylko dla Premium.
+e1128|Twój portfel się przygotowuje, spróbuj ponownie za chwilę.
+e1129|Tego prezentu nie można teraz otworzyć.
+e1130|Zamrożenie serii
+e1131|Chroni twoją serię w dniu nieobecności
+e1132|{} · do założenia w twoim profilu
+e1133|Prezent otwarty
+e1134|🎁 Twoja dzisiejsza darmowa skrzynia jest już otwarta. Wróć jutro!
+e1135|Brakuje ci {} monet.
+e1136|🏆 Masz już wszystkie piosenki!
+e1137|Tej skrzyni nie można teraz otworzyć.
+e1138|Moje postępy
+e1139|Odznaki
+e1140|Strefa rodzica
+e1141|Ustawienia
+e1142|Profil (układ):
+e1143|Muzyk
+e1144|Zmień awatar
+e1145|<0>Łącznie {} XP · jeszcze {} XP do poziomu {}</0>
+e1146|{} <0>{}</0> monet
+e1147|z rzędu
+e1148|Zdobyte XP
+e1149|medal
+e1150|poprawne odpowiedzi
+e1151|przeczytane lekcje
+e1152|Statystyki
+e1153|Medale
+e1154|Pokaż wszystko ›
+e1155|Nie masz jeszcze medali: wykonuj ćwiczenia, aby je zdobyć.
+e1156|luty
+e1157|sierpień
+e1158|grudzień
+e1159|✅ Drugie zadanie dnia wykonane · ⚡ +{} XP
+e1160|Ukończone ✓
+e1161|<0>Dzisiejsze</0><1>{}</1>
+e1162|Zadania (2. zadanie):
+e1163|🏆 Zadanie na {} wykonane: zdobywasz odznakę miesiąca!
+e1164|🏆 Udało się! Odznaka za {} jest twoja.
+e1165|Każde wykonane zadanie się liczy: 2 zadania dnia i trudne zadanie z Premium. Nagroda: odznaka miesiąca.
+e1166|Zadanie na {}
+e1167|⏱ {} dni{}
+e1168|<0>Ukończ {} zadań</0>
+e1169|Twoje odznaki miesiąca. Wykonuj zadania co miesiąc, aby je zbierać.
+e1170|Zdobądź swoją pierwszą odznakę! Co miesiąc wykonuj zadanie miesiąca, aby otrzymać wyjątkową odznakę.
+e1171|Odznaki miesięczne
+e1172|Zadanie miesiąca:
+e1173|Złoty nietoperz! +5 🪙
+e1174|Nietoperz Vampi
+e1175|Okulary dynie
+e1176|Muzyczny kapelusz czarodzieja
+e1181|Halloween:
