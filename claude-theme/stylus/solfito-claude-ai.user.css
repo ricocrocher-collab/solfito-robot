@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Solfito pour claude.ai
 @namespace    solfito
-@version      0.5.0
+@version      0.6.0
 @description  Couleurs de l'appli Solfito (nuit violette, bulles jaune doré) sur claude.ai et claude.ai/code. Fait pour le mode SOMBRE.
 @updateURL    https://raw.githubusercontent.com/ricocrocher-collab/solfito-robot/main/claude-theme/stylus/solfito-claude-ai.user.css
 ==/UserStyle== */
@@ -38,6 +38,7 @@
   /* Filet de sécurité : le fond de la page et de la barre de gauche directement */
   html, body { background-color: #17143A !important; }
   nav, aside, .z-sidebar, .z-sidebar > *, [class*="sidebar"], [class*="Sidebar"] { background-color: #1C1844 !important; }
+  .dframe-nav-scroll, .dframe-sidebar-body { background-color: #1C1844 !important; }
 
   /* Tes messages : bulle jaune doré */
   [data-user-message-bubble="true"], [data-testid="user-message"], [class*="user-message"], [class*="userMessage"] { background: #F2C12E !important; border-radius: 16px !important; }
