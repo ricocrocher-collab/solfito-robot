@@ -1,13 +1,13 @@
 // Détecteur de français oublié (lancé après chaque mise en ligne, voir .github/workflows/verif-traductions.yml).
 // Réutilise les robots de solfito/outils/i18n/robots/ (ecrans, boutons, joueur) : on en copie le code dans un dossier temporaire
 // en changeant seulement l'adresse du serveur local et le chemin du dépôt, puis on lit ce qu'ils notent.
-// Usage : node verifier.js [langues...]   (défaut : en es pt de it ja ko zh ar)   Variables : SRC (dépôt solfito, défaut ../../src), PORT (8765)
+// Usage : node verifier.js [langues...]   (défaut : en es pt de it ja ko zh ar id tr)   Variables : SRC (dépôt solfito, défaut ../../src), PORT (8765)
 // Sortie : rapport.txt (vide si rien) + code de sortie 0 (rien) / 3 (textes manquants) / 1 (le robot lui-même a planté).
 const fs = require('fs'), path = require('path'), {spawn, spawnSync} = require('child_process');
 const SRC = path.resolve(process.env.SRC || path.join(__dirname, '..', '..', 'src'));
 const PORT = process.env.PORT || '8765';
-const LANGS = process.argv.slice(2).length ? process.argv.slice(2) : ['en', 'es', 'pt', 'de', 'it', 'ja', 'ko', 'zh', 'ar'];
-const NOMS = {en: 'anglais', es: 'espagnol', pt: 'portugais', de: 'allemand', it: 'italien', ja: 'japonais', ko: 'coréen', zh: 'chinois', ar: 'arabe'};
+const LANGS = process.argv.slice(2).length ? process.argv.slice(2) : ['en', 'es', 'pt', 'de', 'it', 'ja', 'ko', 'zh', 'ar', 'id', 'tr'];
+const NOMS = {en: 'anglais', es: 'espagnol', pt: 'portugais', de: 'allemand', it: 'italien', ja: 'japonais', ko: 'coréen', zh: 'chinois', ar: 'arabe', id: 'indonésien', tr: 'turc'};
 const PAR = +(process.env.PARALLELE || 3), LIMITE_MS = +(process.env.LIMITE_MIN || 12) * 60000;
 const ROB = path.join(SRC, 'outils', 'i18n', 'robots'), TMP = path.join(__dirname, '.tmp');
 fs.rmSync(TMP, {recursive: true, force: true}); fs.mkdirSync(TMP, {recursive: true});
