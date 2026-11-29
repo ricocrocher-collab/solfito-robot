@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Claude at Night (réparé)
 @namespace      solfito
-@version        7.1.1
+@version        7.1.2
 @description    Thème sombre, translucide et violet pour claude.ai (d'après « Claude at Night » de ENDE), réparé pour les nouveaux noms de couleurs de claude.ai (cds / dframe / epitaxy).
 @author         ENDE (original), réparation Solfito
 @updateURL      https://raw.githubusercontent.com/ricocrocher-collab/solfito-robot/main/claude-theme/stylus/claude-at-night-repare.user.css
@@ -89,12 +89,13 @@
   .max-w-3xl, .max-w-\[75ch\], .max-w-\[70ch\] { max-width: min(96vw, 1800px) !important; }
   main [class*="max-w-"] { max-width: min(96vw, 1800px) !important; }
 
-  /* Dégradé de fond */
+  /* Dégradé de fond (réparation : le fond de claude.ai est opaque et cachait le fondu → il passe PAR-DESSUS,
+     en mode « screen » : il éclaire légèrement en violet sans cacher le texte ni bloquer les clics) */
   body::before {
-    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 2147483000; mix-blend-mode: screen;
     background:
-      radial-gradient(ellipse 80% 60% at 20% 10%, hsl(/*[[hue]]*/, 60%, 8%) 0%, transparent 60%),
-      radial-gradient(ellipse 60% 50% at 85% 80%, hsl(/*[[hue]]*/, 50%, 5%) 0%, transparent 55%);
+      radial-gradient(ellipse 80% 60% at 20% 10%, hsl(/*[[hue]]*/, 60%, 14%) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 50% at 85% 80%, hsl(/*[[hue]]*/, 50%, 10%) 0%, transparent 55%);
   }
 
   /* Ombres */
