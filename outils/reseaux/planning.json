@@ -2825,12 +2825,15 @@
   "legende": "Le SI, il vient d'où ?\nLe si vient des initiales de Sancte Iohannes (saint Jean).\n#musique #anecdote #solfito #solfege #notes",
   "type": "anecdote",
   "fait": {
-   "youtube": "2026-11-21"
+   "youtube": "2026-11-21",
+   "facebook": "2026-11-29",
+   "instagram": "2026-11-29"
   },
   "source": "Wikipédia « Solfège » ; hymne Ut queant laxis",
   "yt_trad": "2026-11-21",
   "com": {
-   "youtube": "2026-11-21"
+   "youtube": "2026-11-21",
+   "facebook": "2026-11-29"
   }
  },
  {
@@ -2929,8 +2932,14 @@
   "titre": "Où est le violon de Paganini ? Dans une mairie !",
   "legende": "Le violon de Paganini : où ?\nLe violon « Il Cannone » de Paganini est légué à Gênes, où il est conservé (et parfois joué).\n#musique #anecdote #solfito #violon #paganini",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Il Cannone Guarnerius » ; Comune di Genova, Palazzo Tursi"
+  "fait": {
+   "youtube": "2026-11-29"
+  },
+  "source": "Wikipédia « Il Cannone Guarnerius » ; Comune di Genova, Palazzo Tursi",
+  "yt_trad": "2026-11-29",
+  "com": {
+   "youtube": "2026-11-29"
+  }
  },
  {
   "fichier": "videos/anecdote-010.mp4",
