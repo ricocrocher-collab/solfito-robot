@@ -1,0 +1,43 @@
+# Nettoyage du serveur Hostinger : efface les fichiers en ligne qui ne sont plus dans site/ du dépôt solfito
+# (vieilles versions, anciens paquets de l'appli Android…). Lancé À LA MAIN seulement (jamais d'horaire).
+# 1) mode « lister » : montre ce qui serait effacé, sans rien toucher. 2) mode « effacer » : efface vraiment.
+# Les vidéos des réseaux (site/videos/reseaux/) sont dans le dépôt : elles ne sont jamais effacées.
+name: Nettoyer le serveur (vieux fichiers)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "lister = seulement montrer ; effacer = supprimer"
+        type: choice
+        options: [lister, effacer]
+        default: lister
+concurrency: {group: deploy-solfito, cancel-in-progress: false}   # jamais en même temps qu'une mise en ligne
+permissions:
+  contents: read
+jobs:
+  nettoyer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v5
+        with: {path: robot}
+      - uses: actions/checkout@v5
+        with: {repository: ricocrocher-collab/solfito, token: "${{ secrets.SOLFITO_PAT }}", path: src}
+      # Refabrique le paquet de l'appli Android comme la mise en ligne, pour savoir quels fichiers app-bundle/ doivent rester.
+      - name: Fabriquer le paquet de l'appli Android
+        id: ota
+        continue-on-error: true
+        working-directory: src
+        run: |
+          set -e
+          rm -rf site/app-bundle
+          cd appli-android && npm ci --no-audit --no-fund && node outils/fabriquer-ota.js && cd ..
+          test -f site/app-bundle/version.json
+          printf 'Header set Cache-Control "no-store"\n' > site/app-bundle/.htaccess
+      - name: Comparer (et effacer si demandé)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+        run: python3 robot/outils/serveur/nettoyer.py src/site "${{ inputs.mode }}" "${{ steps.ota.outcome == 'success' && '1' || '0' }}"
