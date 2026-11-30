@@ -1,7 +1,7 @@
 """Publication automatique des vidéos (lancé chaque jour par .github/workflows/planning-reseaux.yml).
 Lit outils/reseaux/planning.json : [{fichier, date (AAAA-MM-JJ), titre, legende, fait:{youtube, facebook, instagram}}].
 Rythme par réseau (18 nov.) : YouTube 2/jour (12 h 30, 20 h 30), Facebook et Instagram 1/jour (20 h 30) ; voir RYTHME plus bas.
-TikTok (30 nov.) : 1/jour à 12 h 30, en BROUILLON (notification dans l'appli TikTok), voir publier_tiktok.py.
+TikTok (30 nov.) : 1/jour à 17 h 30, en BROUILLON (notification dans l'appli TikTok), voir publier_tiktok.py.
 Chaque réseau est noté dans « fait » dès qu'il a réussi (un réseau en panne est retenté le lendemain, sans republier les autres).
 Le fichier mis à jour est renvoyé dans le dépôt par le workflow."""
 import json, os, subprocess, sys, datetime, zoneinfo
@@ -19,7 +19,7 @@ if not force and os.environ.get("YT_REFRESH_TOKEN"):
 # 18 nov. (propriétaire) : un rythme PAR RÉSEAU. Créneaux (Paris) : 8 h, 12 h 30, 17 h 30, 20 h 30 (lancés par Supabase).
 #   YouTube : 2 par jour (12 h 30 et 20 h 30) ; Facebook et Instagram : 1 par jour (20 h 30).
 #   Chaque réseau prend la plus ancienne vidéo prête qu'il n'a pas encore. Un numéro forcé (FORCER) part partout tout de suite.
-RYTHME = {"youtube": {12: 1, 20: 2}, "facebook": {20: 1}, "instagram": {20: 1}, "tiktok": {12: 1}}   # heure de début du créneau -> total permis ce jour-là
+RYTHME = {"youtube": {12: 1, 20: 2}, "facebook": {20: 1}, "instagram": {20: 1}, "tiktok": {17: 1}}   # heure de début du créneau -> total permis ce jour-là
 h = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Paris")).hour
 def permis(res):
     if force: return 99
