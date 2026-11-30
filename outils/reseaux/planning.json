@@ -800,7 +800,9 @@
   "date": "2026-11-29",
   "titre": "Rythme : 3/3 ?",
   "legende": "Rythme : 3/3 ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
-  "fait": {},
+  "fait": {
+   "youtube": "2026-11-30"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -814,7 +816,8 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-11-30"
  },
  {
   "fichier": "videos/v2-26.mp4",
