@@ -361,7 +361,9 @@
   "titre": "Teste ton oreille",
   "legende": "Teste ton oreille 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #musique #piano #solfège #defi #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-11-30",
+   "instagram": "2026-11-30"
   },
   "verif": {
    "ok": true,
@@ -372,7 +374,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-11-30"
   }
  },
  {
@@ -832,7 +835,9 @@
    "↓",
    "↑"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-11-30"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -842,7 +847,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-11-30",
+  "com": {
+   "youtube": "2026-11-30"
+  }
  },
  {
   "fichier": "videos/tuto-13.mp4",
