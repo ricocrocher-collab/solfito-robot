@@ -1,0 +1,196 @@
+e2|10 € mỗi học sinh một năm · từ 15 học sinh · không tự động gia hạn
+e3|Solfito không thể khởi động
+e4|Bạn hãy kiểm tra kết nối rồi thử lại nhé. Tiến trình của bạn đã được lưu.
+e5|Thử lại
+e6|Chi tiết:
+e7|Chi tiết: không có lỗi nào
+e11|Không có âm thanh piano (hãy mở trang web qua máy chủ web):
+e12|Khuông nhạc ở khóa {} : {}
+e13|Khuông nhạc ở khóa {}
+e14|Nghe
+e16|Gợi ý: khóa Fa nằm quanh dòng kẻ thứ 4, dòng của nốt Fa.
+e17|Gợi ý: khóa Son cuộn quanh dòng kẻ thứ 2, dòng của nốt Son.
+e18|Tên các nốt nhạc trên khuông nhạc
+e19|{} Các nốt nhạc đi lên từng bậc một: dòng kẻ, khe, dòng kẻ…
+e20|Tiết tấu
+e21|🐢 Rất chậm
+e22|Chậm
+e23|Bình thường
+e24|Nhịp độ {}
+e25|Tốc độ
+e26|<0>Tốc độ</0> {} <1>{}</1>
+e27|Nốt móc đơn
+e28|Nốt đen
+e29|Nốt trắng
+e30|Nốt tròn
+e31|Bậc thầy
+e32|Maestro
+e33|Đọc nốt nhạc
+e34|Đọc các nốt nhạc ở khóa Son và khóa Fa.
+e35|Đọc và nhận biết tiết tấu theo máy đếm nhịp.
+e36|Cảm âm
+e37|Nhận biết cao độ, quãng, hợp âm và giai điệu.
+e38|Nhạc lý
+e39|Các quãng, hợp âm, giọng và từ vựng.
+e40|Nốt đen và nốt trắng
+e41|Nốt tròn và dấu lặng đen
+e42|Nốt móc đơn
+e43|Nốt đen có chấm dôi
+e44|Nhịp 6/8
+e45|Quãng hai thứ
+e46|Quãng hai trưởng
+e47|Quãng ba thứ
+e48|Quãng ba trưởng
+e49|Quãng bốn đúng
+e50|Quãng ba cung
+e51|Quãng năm đúng
+e52|Quãng sáu thứ
+e53|Quãng sáu trưởng
+e54|Quãng bảy thứ
+e55|Quãng bảy trưởng
+e56|Quãng tám
+e57|Quãng hai
+e58|Quãng ba
+e59|Quãng bốn
+e60|Quãng năm
+e61|Quãng sáu
+e62|Quãng bảy
+e63|Đồng âm
+e64|Trưởng
+e65|Thứ
+e66|Giảm
+e67|Tăng
+e68|Các nốt ở khóa Son
+e69|Gọi tên các nốt nhạc hiển thị trên khuông nhạc.
+e70|Đô đến Son
+e71|Một quãng tám
+e72|Toàn bộ khuông nhạc
+e73|Các dòng kẻ phụ
+e74|Các nốt ở khóa Fa
+e106|Hợp âm trên bản nhạc
+e107|Cho biết tên của hợp âm này nhé.
+e108|Tất cả hợp âm
+e109|Hóa biểu và giọng
+e110|Tìm giọng dựa vào hóa biểu.
+e111|Lên đến 2 dấu hóa
+e112|Lên đến 4 dấu hóa
+e113|Từ vựng
+e114|Các từ tiếng Ý trên bản nhạc.
+e115|Sắc thái
+e116|Nhịp độ
+e117|Ký hiệu
+e118|+{} ⚡ chuỗi {}!
+e119|Bạn còn thiếu {} xu
+e120|Pin đã đầy 🔋
+e121|Pin không giới hạn
+e122|pin trên
+e123|Luyện tập mà không cần chờ đợi.
+e125|Cảm âm
+e126|Quãng, hợp âm và nghe chép nhạc.
+e128|Tất cả bài hát
+e129|Từ trình độ mới bắt đầu đến nâng cao.
+e131|Toàn bộ lộ trình
+e132|7 chương, lý thuyết và các thử thách.
+e133|ĐẶC QUYỀN PREMIUM CỦA BẠN
+e134|Pin của bạn đã đầy.
+e135|Lượt pin tiếp theo sau {}
+e136|<0><1>∞</1></0><2>Không giới hạn</2><3>KHÁM PHÁ</3>
+e137|Mỗi câu trả lời tốn 1 pin, nhưng {} câu trả lời đúng liên tiếp sẽ giúp bạn hồi lại {}. Cứ mỗi 6 phút pin sẽ tự động đầy lại một phần. Mỗi ngày, pin của bạn sẽ được nạp đầy đến {}, và bạn có thể nhận {} pin miễn phí. Các bài học và piano không tốn pin đâu.
+e138|Đóng
+e139|{} xu. Mở cửa hàng
+e140|Pin
+e141|Với Premium, bạn có thể luyện tập bao nhiêu tùy thích.
+e142|Mỗi câu trả lời trong bài tập sẽ tốn 1 pin.
+e143|Hết pin rồi!
+e144|Đừng lo nhé: hãy nghỉ ngơi một chút, xem lại bài học hoặc nạp thêm pin nào.
+e145|Quay lại
+e146|Xem lại bài học
+e147|Hàng tháng
+e148|Đã bao gồm thuế mỗi tháng, tức là 1,84 € / tuần · không ràng buộc
+e149|Không ràng buộc: có thể hủy bất cứ lúc nào chỉ với vài cú nhấp chuột trong hồ sơ của bạn. Bạn vẫn có quyền truy cập cho đến hết tháng đã thanh toán.
+e150|Hàng năm
+e151|Đã bao gồm thuế mỗi năm, tức là 1,15 € / tuần · tiết kiệm 35,89 € so với gói hàng tháng · cam kết 12 tháng
+e152|Cam kết 12 tháng, thanh toán một lần, tự động gia hạn mỗi năm trừ khi hủy. Bạn sẽ nhận được email thông báo trước mỗi lần gia hạn.
+e153|Gói Gia đình hàng tháng
+e154|Đã bao gồm thuế mỗi tháng, tức là 2,77 € / tuần · tối đa 4 hồ sơ · không ràng buộc
+e155|Gói Gia đình: tối đa 4 hồ sơ Premium trong cùng một tài khoản. Không ràng buộc: có thể hủy bất cứ lúc nào trong hồ sơ của bạn. Bạn vẫn có quyền truy cập cho đến hết tháng đã thanh toán.
+e156|Gói Gia đình hàng năm
+e157|Đã bao gồm thuế mỗi năm, tức là 1,73 € / tuần · tiết kiệm 53,89 € · tối đa 4 hồ sơ · cam kết 12 tháng
+e158|Gói Gia đình: tối đa 4 hồ sơ Premium trong cùng một tài khoản. Cam kết 12 tháng, thanh toán một lần, tự động gia hạn mỗi năm trừ khi hủy. Bạn sẽ nhận được email thông báo trước mỗi lần gia hạn.
+e209|Giá trị các nốt nhạc
+e210|Mỗi hình nốt kéo dài bao nhiêu phách?
+e211|Nốt móc đơn và móc kép
+e212|Nốt có chấm dôi
+e213|Các giá trị tương đương
+e214|Số chỉ nhịp
+e215|2/4, 3/4 hay 4/4? Bạn hãy đếm số phách trong ô nhịp nhé.
+e216|Với nốt móc đơn và nốt tròn
+e217|Cảm âm nhịp độ
+e218|Largo, Andante, Allegro hay Presto? Bạn hãy nghe máy đếm nhịp nhé.
+e219|Chậm hay nhanh
+e220|Ba mức nhịp độ
+e221|Bốn mức nhịp độ
+e222|Cảm âm gam
+e223|Trưởng, thứ, ngũ cung: nhận biết màu sắc của gam.
+e224|Trưởng hay thứ
+e225|Các nốt trong gam
+e226|Sau hợp âm Đô, bạn hãy nhận biết nốt vừa vang lên nhé.
+e227|Cả gam
+e228|Quãng hòa thanh
+e229|Hai nốt vang lên cùng lúc: khó hơn rồi đây!
+e230|Hợp âm bảy
+e231|Màu sắc của nhạc jazz và pop.
+e232|Hợp âm át hoặc trưởng 7
+e233|+ hợp âm giảm
+e234|Kết câu
+e235|Câu nhạc kết thúc như thế nào nhỉ?
+e236|Kết hoàn toàn hay nửa kết
+e237|Đảo hợp âm
+e238|Thể nền, đảo 1 hay đảo 2?
+e239|Hợp âm Đô
+e240|Các hợp âm Đô trưởng
+e241|Tìm hợp âm
+e242|Giọng song song
+e243|Mỗi giọng trưởng đều có một giọng thứ song hành.
+e244|Theo cả hai chiều
+e245|Các bậc của gam
+e246|Chủ âm, âm át, âm cảm… và các nốt đi kèm.
+e247|Tên các bậc
+e248|Tất cả các bậc
+e249|Vòng tròn bậc năm
+e250|Hóa biểu, thứ tự các dấu thăng và dấu giáng.
+e251|Có bao nhiêu dấu hóa?
+e252|Thứ tự các dấu hóa
+e253|Giọng gì nhỉ?
+e254|Tổng hợp
+e255|Thoát bài tập
+e256|🔊 Nghe lại
+e257|Nhấn phím đúng cao độ nhé. Trên bàn phím: Tab rồi nhấn Enter.
+e258|Nhấn phím đàn piano tương ứng.
+e259|Mẹo: dùng phím 1 đến 7 trên bàn phím cho nốt Đô đến Si.
+e260|Ẩn trợ giúp
+e261|Trợ giúp: xem tên nốt
+e262|<0>Đúng rồi!</0>
+e263|<0>Đó là {}</0>
+e264|Giỏi quá!
+e265|Xuất sắc!
+e266|Hoàn hảo!
+e267|Tuyệt vời!
+e268|Làm tốt lắm!
+e269|Tuyệt quá!
+e270|Đã sửa lỗi!
+e271|Vẫn chưa đúng, nó sẽ quay lại sau nhé
+e272|Chưa đúng lắm…
+e273|Đáp án đúng là: {}.
+e274|Cấp độ đã hoàn thành: nhận {} xu thay vì {}. Hãy phá kỷ lục ({}/{}) để nhận tất cả nhé!
+e275|Lần đầu hoàn thành cấp độ: 🪙 +{} tặng bạn
+e276|Phần đã hoàn thành: nhận {} xu thay vì {}. Hãy phá kỷ lục ({} %) để nhận tất cả nhé!
+e277|Lần đầu hoàn thành phần này: 🪙 +{} tặng bạn
+e278|Kỷ lục mới!
+e279|Luyện tập hôm nay đã xong: +20 XP và tặng bạn 🪙 {}
+e280|⚡ Đang dùng Boost ×2 XP: điểm XP của bạn được nhân đôi!
+e281|{} {} : điểm XP của bạn được ×{} !
+e282|Nhanh quá đi!
+e283|Thời gian ấn tượng đấy!
+e284|Tiếp tục nào, bạn sắp làm được rồi!
+e285|Không sai lỗi nào luôn, thật ấn tượng!

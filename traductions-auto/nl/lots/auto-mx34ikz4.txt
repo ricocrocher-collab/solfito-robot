@@ -1,0 +1,100 @@
+e76|F tot C
+e77|C tot C
+e78|Beide sleutels
+e79|De sleutel verandert bij elke noot: blijf opletten.
+e80|Op de notenbalk
+e81|Het hele toetsenbord
+e82|Ritme lezen
+e83|Tik het ritme mee met de metronoom.
+e84|Ritmisch dictee
+e85|Luister en vind het gespeelde ritme.
+e86|Laag of hoog
+e87|Is de tweede noot hoger of lager?
+e88|Grote sprongen
+e89|Middelgrote sprongen
+e90|Kleine sprongen
+e91|Intervallen
+e92|Herkene de afstand tussen twee noten.
+e93|Alle
+e94|Majeur en mineur
+e95|Akkoorden
+e96|Majeur, mineur… aan jou om het te raden.
+e97|Majeur of mineur
+e98|+ verminderd
+e99|+ overmatig
+e100|Melodisch dictee
+e101|Luister naar de melodie en kies de juiste bladmuziek.
+e102|Intervallen benoemen
+e103|Tel de noten ertussen, inclusief beide noten.
+e104|Secunde tot kwint
+e105|Tot het octaaf
+e159|Btw niet van toepassing, art. 293 B van de Franse CGI.
+e160|Welke noot is dit?
+e161|Let op: {} sleutel
+e162|Tik dit ritme
+e163|Luister naar het aftellen en tik elke noot: knop, klik ergens of spatiebalk. Rusten tik je niet. Je hebt 2 pogingen.
+e164|gepunteerde kwartnoot, achtste noot
+e165|gepunteerde kwartnoot
+e166|gepunteerde kwartrust
+e167|gepunteerde achtste, zestiende noot
+e168|Welk ritme hoor je?
+e169|Het aftellen geeft de puls aan.
+e170|Keuze {} : {}
+e171|het gemarkeerde ritme
+e172|Tonica
+e173|Mediant
+e174|Dominant
+e175|Leidtoon
+e176|Geen voortekens
+e177|{} kruis{}
+e178|{} mol{}
+e179|de hele noot
+e180|de halve noot
+e181|de kwartnoot
+e182|de achtste noot
+e183|de zestiende noot
+e184|de gepunteerde halve noot
+e185|de gepunteerde kwartnoot
+e186|Majeur
+e187|Natuurlijk mineur
+e188|Harmonisch mineur
+e189|Pentatonisch
+e190|Dominant-septiem
+e191|Half-verminderd
+e192|Verminderd 7
+e193|Hij sluit af, als een punt.
+e194|Hij blijft in de lucht hangen, als een komma.
+e195|Zacht, als een 'amen'.
+e196|Hij verrast: je verwachtte het einde.
+e197|Kruisen en mollen
+e198|Lees de noten met voortekens: F♯, B♭, C♯…
+e199|De kruisen
+e200|De mollen
+e201|In bassleutel
+e202|Vind de toets
+e203|Lees de noot en speel hem op de piano.
+e204|Solsleutel
+e205|Bassleutel
+e206|Lezen in groepen
+e207|Lees meerdere noten tegelijk, als een echte pro.
+e208|Grote sprongen
+e209|Nootwaarden
+e210|Hoe lang duurt elke noot?
+e211|Achtste en zestiende noten
+e212|Gepunteerde noten
+e213|Gelijkwaarden
+e214|Maatsoorten
+e215|2/4, 3/4 of 4/4? Tel de tellen in de maat.
+e216|Met achtste en hele noten
+e217|Tempo op het gehoor
+e218|Largo, Andante, Allegro of Presto? Luister naar de metronoom.
+e219|Langzaam of snel
+e220|Drie tempo's
+e221|Vier tempo's
+e222|Toonladders op het gehoor
+e223|Majeur, mineur, pentatonisch: herken de kleur van een toonladder.
+e224|Majeur of mineur
+e225|Noten in de toonladder
+e226|Herken de gespeelde noot na het C-akkoord.
+e227|De hele toonladder
+e228|Harmonische intervallen

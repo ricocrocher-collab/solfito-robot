@@ -1,0 +1,976 @@
+e72|Cała pięciolinia
+e73|Linie dodane
+e74|Nuty w kluczu basowym
+e75|Niskie nuty, dla lewej ręki.
+e76|F do C
+e77|C do C
+e78|Oba klucze
+e79|Klucz zmienia się przy każdej nucie: bądź uważny.
+e80|Na pięciolinii
+e81|Cała klawiatura
+e82|Czytanie rytmiczne
+e83|Wystukaj rytm z metronomem.
+e84|Dyktando rytmiczne
+e85|Posłuchaj i znajdź zagrany rytm.
+e86|Niski czy wysoki
+e87|Czy druga nuta jest wyższa, czy niższa?
+e88|Duże skoki
+e89|Średnie skoki
+e90|Małe skoki
+e91|Interwały
+e92|Rozpoznaj odległość między dwoma nutami.
+e93|Wszystkie
+e94|Durowe i molowe
+e95|Akordy
+e96|Dur, moll… spróbuj zgadnąć.
+e97|Dur czy moll
+e98|+ zmniejszony
+e99|+ zwiększony
+e100|Dyktando melodyczne
+e101|Posłuchaj melodii i znajdź właściwy zapis.
+e102|Nazywanie interwałów
+e103|Policz nuty między nimi, wliczając obie.
+e104|Sekunda do kwinty
+e105|Aż do oktawy
+e158|Oferta Rodzinna: do 4 profili Premium na jednym koncie. Umowa na 12 miesięcy, płatna z góry, odnawiana co roku, chyba że zrezygnujesz. O każdym odnowieniu powiadomimy Cię e-mailem.
+e159|VAT nie dotyczy, art. 293 B du CGI.
+e160|Co to za nuta?
+e161|Uwaga: klucz {}
+e162|Wystukaj ten rytm
+e163|Posłuchaj odliczania, a potem wystukaj każdą nutę: przyciskiem, kliknięciem w dowolnym miejscu lub spacją. Nie stukaj w pauzy. Masz 2 próby.
+e164|ćwierćnuta z kropką, ósemka
+e165|ćwierćnuta z kropką
+e166|pauza ćwierćnutowa z kropką
+e167|ósemka z kropką, szesnastka
+e168|Jaki rytm słyszysz?
+e169|Odliczanie nadaje puls.
+e170|Wybór {}: {}
+e171|podświetlony rytm
+e172|Tonika
+e173|Medianta
+e174|Dominanta
+e175|Nuta prowadząca
+e176|Brak znaków chromatycznych
+e177|{} krzyżyk{}
+e178|{} bemol{}
+e179|cała nuta
+e180|półnuta
+e181|ćwierćnuta
+e182|ósemka
+e183|szesnastka
+e184|półnuta z kropką
+e185|ćwierćnuta z kropką
+e186|Durowa
+e187|Molowa naturalna
+e188|Molowa harmoniczna
+e189|Pentatoniczna
+e190|Septymowy dominanty
+e191|Półzmniejszony
+e192|Zmniejszony 7
+e193|Zamyka frazę, jak kropka.
+e194|Zostawia zawieszenie, jak przecinek.
+e195|Łagodna, jak „amen”.
+e196|Zaskakuje: spodziewaliśmy się końca.
+e197|Krzyżyki i bemole
+e198|Czytaj nuty ze znakami: F♯, B, C♯…
+e199|Krzyżyki
+e200|Bemole
+e201|W kluczu basowym
+e202|Znajdź klawisz
+e203|Odczytaj nutę, a potem zagraj ją na klawiaturze pianina.
+e204|Klucz wiolinowy
+e205|Klucz basowy
+e206|Czytanie w grupach
+e207|Czytaj po kilka nut naraz, jak prawdziwy muzyk.
+e208|Duże skoki
+e456|Pola
+e457|Między dwoma liniami jest wolna przestrzeń. Ta przestrzeń to <0>pole</0> (z łaciny „inter” znaczy „między”). Przy 5 liniach mamy <1>4 pola</1>, również liczone od dołu do góry.
+e458|Gdzie leży nuta?
+e459|Nuta wygląda jak małe kółeczko. Są tylko <0>dwa możliwe miejsca</0>:
+e460|<0>w polu</0>: kółeczko znajduje się między dwoma liniami i żadna linia przez nie nie przechodzi.
+e461|Na górze jest wysoko, na dole – nisko
+e462|Nuta umieszczona <0>na górze</0> pięciolinii daje dźwięk <1>wysoki</1> (cienki, jak śpiew ptaszka). Nuta umieszczona <2>na dole</2> daje dźwięk <3>niski</3> (gruby, jak mruknięcie niedźwiedzia).
+e463|Za każdym razem, gdy przechodzisz o jedno miejsce wyżej (z linii na pole tuż nad nią, potem na kolejną linię…), przechodzisz do <0>następnej nuty</0>: C, D, E, F… Jak po stopniach schodów.
+e464|<0>Zapamiętaj:</0> pięciolinia to 5 linii i 4 pola, liczone od dołu do góry. Nuta leży albo na linii, albo w polu.
+e465|Dotknij nuty, aby jej posłuchać: idą w górę z linii na pole.
+e466|Klucz wiolinowy
+e467|Problem
+e468|Na pięciolinii widzisz kółeczko na linii… ale co to za nuta? C? E? Nie da się tego dowiedzieć bez <0>punktu odniesienia</0>.
+e469|Klucz, czyli instrukcja obsługi pięciolinii
+e470|Tym punktem odniesienia jest <0>klucz</0>: duży znak narysowany na samym początku pięciolinii, po lewej stronie. Wskazuje on nazwę <1>jednej</1> linii. Od tego miejsca można odnaleźć wszystkie pozostałe nuty.
+e471|Najczęściej używana to <0>klucz wiolinowy</0>. Widać go w prawie wszystkich nutach do śpiewu, na flet, skrzypce i dla prawej ręki na pianinie.
+e472|Gdzie patrzeć?
+e473|Klucz wiolinowy ma małą pętelkę, jak ślimak, która owija się wokół <0>2. linii</0> (licząc od dołu, pamiętasz?).
+e474|Ta linia staje się <0>linią G</0>: każda nuta położona na niej nazywa się <1>G</1>. Dlatego mówi się na niego „klucz G”.
+e475|Znajdowanie pozostałych nut
+e476|Gdy znajdziesz już G, idziesz w górę lub w dół o jedno miejsce naraz, wymieniając nuty po kolei:
+e477|Nuty do zapamiętania na pamięć
+e478|Na 5 liniach, od dołu do góry: <0>E, G, H, D, F</0>. Zauważ: za każdym razem przeskakujemy jedną nutę (E, <1>F</1>, G, <2>A</2>, H…), bo pominięte nuty znajdują się w polach.
+e479|W 4 polach, od dołu do góry: <0>F, A, C, E</0>.
+e480|<0>Zapamiętaj:</0> klucz wiolinowy owija się wokół 2. linii: nuta na tej linii nazywa się G. Pozostałe znajdujesz, licząc po kolei.
+e481|Pięć linii: E, G, H, D, F.
+e482|Linie dodane
+e483|Gdy pięciolinia jest za mała
+e484|Pięciolinia ma tylko 5 linii. Ale wiele nut jest wyższych lub niższych, niż może zmieścić. Co zrobić, gdy nuta „wystaje”?
+e485|Dodajemy małe linie
+e486|Rysujemy <0>małą linię</0> tylko dla tej nuty, nad lub pod pięciolinią. Nazywamy ją <1>linią dodaną</1>, czyli linią „ekstra”. To jak dodanie stopnia do schodów.
+e487|Działa dokładnie tak samo jak zwykłe linie: nuta może być <0>na</0> tej małej linii albo <1>tuż obok</1>, w przestrzeni między nią a pięciolinią.
+e488|Pod pięciolinią (klucz wiolinowy)
+e489|1. linia to E. Schodząc w dół po kolei: <0>D</0> tuż pod pięciolinią, a potem <1>C</1> na 1. małej linii.
+e490|To C to słynne <0>środkowe C</0> na pianinie (we Francji nazywane też Do3). Zapamiętaj je dobrze: to bardzo ważny punkt odniesienia.
+e491|Jeszcze niżej: <0>H</0> tuż pod tą małą linią, a potem <1>A</1> na 2. małej linii.
+e492|Nad pięciolinią
+e493|5. linia to F. Idąc w górę: <0>G</0> tuż nad nią, potem <1>A</1> na 1. małej linii, <2>H</2> tuż nad nią i <3>C</3> na 2. małej linii.
+e494|Sposób
+e495|Bez paniki przed bardzo odległą nutą: zacznij od najbliższej znanej nuty (E na dole, F na górze) i licz miejsca jedno po drugim, w kolejności nut.
+e496|<0>Zapamiętaj:</0> linie dodane przedłużają pięciolinię. W kluczu wiolinowym 1. mała linia poniżej to środkowe C.
+e497|Klucz basowy
+e498|Dlaczego drugi klucz?
+e499|Klucz wiolinowy jest idealny dla wysokich dźwięków. Ale dla dźwięków <0>niskich</0> (lewa ręka na pianinie, gitara basowa, wiolonczela, niski męski głos) potrzebnych byłoby mnóstwo małych linii poniżej. Nie do przeczytania!
+e500|Zmieniamy więc klucz: na <0>klucz basowy</0>. Nadaje on inne nazwy tym samym liniom, aby łatwo zapisywać niskie nuty.
+e501|Jak go rozpoznać
+e502|Klucz basowy wygląda jak duży przecinek (lub ucho) z <0>dwoma kropkami</0>. Zaczyna się na <1>4. linii</1> (zawsze licząc od dołu), a jego dwie kropki otaczają tę linię: jedna kropka nad, druga pod.
+e503|Linia F
+e504|Każda nuta umieszczona na tej <0>4. linii</0>, między dwoma kropkami, nazywa się <1>F</1>. Dlatego mówi się na niego „klucz F”. Następnie, tak jak w kluczu wiolinowym, liczysz po kolei, aby znaleźć pozostałe nuty.
+e505|Uwaga, pułapka!
+e506|To samo miejsce <0>nie ma tej samej nazwy</0> w zależności od klucza. Na przykład 1. linia nazywa się <1>E</1> w kluczu wiolinowym, ale <2>G</2> w kluczu basowym. Sprawdzaj więc <3>zawsze klucz</3>, zanim przeczytasz nutę.
+e507|Nuty do zapamiętania
+e508|Na 5 liniach, od dołu do góry: <0>G, H, D, F, A</0>.
+e657|Akordy durowe i molowe
+e658|Całe tony i półtony
+e659|Znaki chromatyczne
+e660|Gama durowa
+e661|Akordy
+e662|Znaki przykluczowe i tonacje
+e663|Dynamika i tempo
+e664|Wyczuwanie kierunku melodii
+e665|Rozpoznawanie sekundy
+e666|Sekunda czy tercja?
+e667|Rozpoznawanie kwarty
+e668|Rozpoznawanie kwinty
+e669|Kwarta czy kwinta?
+e670|Rozpoznawanie seksty
+e671|Rozpoznawanie septymy
+e672|Oktawa ze słuchu
+e673|Duro- czy molowy: słuchanie tercji
+e674|Akord durowy: stabilność
+e675|Akord molowy: obniżona tercja
+e676|Rozpoznawanie akordu zmniejszonego
+e677|Rozpoznawanie akordu zwiększonego
+e678|Słuchanie prymy
+e679|Słyszenie kadencji
+e680|Pamięć trzech nut
+e681|Pamięć czterech nut
+e682|Pamięć pięciu nut
+e683|Zaawansowana strategia słuchania
+e684|Stopnie gamy
+e685|Tonika
+e686|Dominanta i subdominanta
+e687|Akordy diatoniczne
+e688|Gama molowa naturalna
+e689|Gama molowa harmoniczna
+e690|Gama molowa melodyczna
+e691|Tonacje z krzyżykami
+e692|Tonacje z bemolami
+e693|Koło kwintowe
+e694|Synkopa i kontratakt
+e695|Przedtakt
+e696|Artykulacja
+e697|Akcenty i ataki
+e698|Formy muzyczne: fraza i okres
+e699|Metodyczne czytanie nut
+e700|Samodzielność w czytaniu nut
+e701|Ścieżka z przewodnikiem, dzięki której Twoje dziecko nauczy się czytać nuty, słuchać i grać na pianinie – we własnym tempie, 5 minut dziennie.
+e702|Darmowy kurs nauki nut online przez zabawę | Solfito
+e703|<0>C</0> znajduje się tuż po lewej stronie 2 czarnych klawiszy.
+e704|W kluczu wiolinowym nuta na 2. linii to <0>G</0>.
+e705|2 kropki klucza basowego otaczają linię <0>F</0>.
+e706|Półnuta trwa <0>2 miary</0>, a cała nuta <1>4 miary</1>.
+e707|Przejście z linii na następne pole to przejście do kolejnej nuty.
+e708|5 minut dziennie wystarczy, by robić szybkie postępy.
+e761|Prezent aktywowany!
+e762|Dostęp do {} jest aktywny do <0>{}</0>.
+e763|Bez subskrypcji: nic nie zostanie pobrane po zakończeniu.
+e764|Nie można teraz zweryfikować kodu. Spróbuj ponownie za chwilę.
+e765|🎄 Wesołych Świąt! 🎁
+e767|Twój kod na prezent
+e768|Wejdź na <0>solfito.com</0>, załóż konto, a potem Profil → „Mam kod na prezent”.<br>Bez subskrypcji: nic nie zostanie pobrane po zakończeniu.
+e769|Dziękujemy!
+e770|Płatność otrzymana. Twój kod na prezent już leci…
+e771|Oto Twój kod na prezent
+e772|{}. Osoba, która go otrzyma, wpisuje go w zakładce Profil → „Mam kod upominkowy”.
+e773|Znajdziesz go w każdej chwili w swoim profilu. Potwierdzenie płatności wyślemy Ci też e-mailem.
+e774|Płatność otrzymana. Twój kod pojawi się w Twoim profilu (w sekcji „Karty upominkowe”) w ciągu kilku minut.<br><br>
+e775|Pauza na {} mies.
+e776|Ustaw subskrypcję <0>na pauzę</0>: zero opłat, Twoje postępy są bezpieczne, sama wznowi działanie.
+e777|Albo przejdź na plan <0>roczny</0>: {} / mies. ({} / rok, −37%).
+e778|Przejdź na plan roczny
+e779|<0>💡 Wolisz przerwę zamiast rezygnacji?</0>
+e780|⏸ Przerwa na {} mies.
+e781|Konto Premium działa do <0>{}</0> (już opłacone).
+e782|Potem pauza do <0>{}</0>: <1>zero opłat</1>, Premium wstrzymane, Twoje postępy są zachowane.
+e783|<0>{}</0> Twoja subskrypcja wznowi się automatycznie: tego dnia pobierzemy {}.
+e784|Możesz wznowić wcześniej lub zrezygnować w dowolnym momencie w swoim profilu.
+e785|Wróć
+e786|Potwierdź pauzę
+e787|Wstrzymywanie…
+e788|Subskrypcja wstrzymana
+e789|Pauza zapisana
+e790|Brak opłat podczas pauzy. Automatyczne wznowienie {}.
+e791|Wznawianie subskrypcji…
+e792|Subskrypcja wznowiona
+e793|Dziś zaczyna się nowy miesiąc: opłata zostaje pobrana teraz. Premium wróci za parę sekund.
+e794|Pauza została annulowana: Twoja subskrypcja działa normalnie.
+e795|Pauza zaplanowana
+e796|od <0>{}</0>
+e797|Wznów teraz
+e798|Anuluj pauzę
+e799|⏸ <0>{}</0>{} do <1>{}</1>. Brak opłat podczas pauzy, automatyczne wznowienie.
+e800|<0>⏸ Subskrypcja wstrzymana</0><br><1>Do {}: zero opłat, Premium pauzuje. Wznowi się automatycznie.</1>
+e801|Zarządzaj subskrypcją
+e802|<0> <1>🧰</1> <2><3>Narzędzia muzyka <4>Nowość</4>{}</3> <5>Tuner, metronom, akordy na pianinie i zeszyt ćwiczeń.</5></2></0>
+e803|Wszystko
+e804|Odblokowane utwory
+e805|Darmowe
+e806|Piosenki dla dzieci
+e807|Świąteczne
+e808|Klasyka
+e809|Ekstremalne
+e883|Bez błędów!
+e884|Niesamowite!
+e885|Zero błędów: jesteś prawdziwą gwiazdą muzyki!
+e886|Tańczę z radości, to było idealne!
+e887|Nawet Mozart bije brawo!
+e888|Twój słuch i wzrok płoną 🔥
+e889|Wau… nie mam nic do poprawienia!
+e890|Prawie idealnie, robisz szybkie postępy!
+e891|Jaka piękna seria, tak trzymaj!
+e892|Masz rytm we krwi 🎶
+e893|Jeszcze troszkę i będzie bezbłędnie!
+e894|Bravo, jakie postępy!
+e895|Udało się!
+e896|Zaliczone!
+e897|Etap zaliczony, jedziemy dalej?
+e898|Dobra robota! Następnym razem pójdzie jeszcze lepiej.
+e899|Świetnie Ci idzie, kibicuję Ci!
+e900|Każda seria wzmacnia Twoje umiejętności 💪
+e901|Nic nie szkodzi!
+e902|Próbujemy jeszcze raz?
+e903|Głowa do góry!
+e904|Na błędach się uczymy!
+e905|Spróbujemy razem jeszcze raz? Jestem z Tobą.
+e906|Przeczytaj krótką lekcję jeszcze raz i spróbuj ponownie: dasz radę.
+e907|Nawet wielcy pianiści popełniają błędy 😉
+e908|Było tak blisko, nie poddawaj się!
+e909|Dalej
+e974|Ligi
+e975|<0>(Ty)</0>
+e976|{}, pozycja {}, {} XP: zobacz kartę gracza
+e977|▲ Strefa awansu · pierwszych {} awansuje
+e978|▼ Strefa spadku
+e979|10 lig
+e980|Jesteś w najwyższej lidze!
+e981|Pierwszych {} awansuje do ligi {}.
+e982|⚡ Zdobądź co najmniej <0>30 XP</0> w tym tygodniu, aby awansować.
+e983|▲ Awansujesz
+e984|▼ Spadasz
+e985|● Zostajesz
+e986|Liga {}
+e987|<0>{}</0><1>XP w tym tygodniu</1>
+e988|<0>⏳ {}</0><1>do końca</1>
+e989|<0>{}</0><1>na tej pozycji</1>
+e990|<0>🔥 {}</0><1>dni{} serii</1>
+e991|{} <0>w rankingu Piano Challenge</0>
+e992|➕ Dodaj do znajomych
+e993|<0>{}</0><1>Liga {}</1>
+e994|<0>{}<1>{}</1></0><2>w tym tygodniu</2>
+e995|<0>{}</0><1>XP w tym tygodniu</1>
+e996|Nie można teraz wysłać zaproszenia.
+e997|Zaproszenie do znajomych wysłane!
+e998|Ukończ jeszcze {} lekcji{}, aby dołączyć do rywalizacji.
+e999|Utwórz darmowy profil, aby dołączyć do rywalizacji.
+e1000|Rozpocznij lekcję
+e1001|Mam już konto
+e1002|Odblokuj Ligi!
+e1003|Czym są Ligi?
+e1004|Ukończ lekcje. Zdobywaj XP. Zdominuj ranking.
+e1005|Zdobywaj XP w lekcjach i rywalizuj z innymi graczami w cotygodniowej lidze.
+e1006|Wczytywanie lig…
+e1007|Ta funkcja nie jest jeszcze aktywna. Wróć niedługo!
+e1008|Nie można teraz wczytać lig. Spróbuj ponownie za chwilę.
+e1009|Wkrótce
+e1010|Ligi nadchodzą
+e1011|<0>{}</0>Ligi
+e1068|Seria: {} dzień{} z rzędu
+e1069|Seria {} dni{} z rzędu. Otwórz moją serię
+e1077|Ćwiczenia i trening na dziś
+e1078|Czytaj nuty, stukaj rytm, zdobywaj XP.
+e1079|Po lekcji
+e1080|Zadania, skrzynie i monety
+e1081|Jedno zadanie dziennie, skrzynie do otwarcia, twoja seria dni.
+e1082|Po 1. ćwiczeniu
+e1083|Sklep i postacie
+e1084|Wydawaj monety: postacie, akcesoria, tła.
+e1085|Za twoje pierwsze monety
+e1086|<0>W programie rozdziału 1 · za darmo</0>
+e1087|Zobacz całą ścieżkę →
+e1088|Twoja pierwsza lekcja odblokowuje całą resztę
+e1089|Już odblokowane: pianino
+e1090|W międzyczasie graj swobodnie na prawdziwej klawiaturze z 88 klawiszami, myszką lub klawiaturą komputera.
+e1091|Graj na pianinie
+e1092|{} {} dzień{} z rzędu
+e1093|{} Rozpocznij swoją serię dzisiaj
+e1094|Dzisiejszy trening wykonany
+e1095|Brawo! Możesz powtórzyć, aby zdobyć jeszcze więcej XP.
+e1096|10 mieszanych ćwiczeń wybranych pod kątem twoich słabszych stron · 5 min
+e1097|10 ćwiczeń z nut i rytmu wybranych pod kątem twoich słabszych stron · 5 min
+e1098|⭐ <0>Premium</0>: nielimitowana bateria, słuch, teoria, piosenki, wyzwanie na czas i {} monet w każdym tygodniu. 7 dni za darmo.
+e1099|Zobacz oferty →
+e1100|Twoje cele
+e1101|Cześć {}!
+e1102|Wyzwanie na czas
+e1103|🎯 Wyzwania Premium
+e1104|Odblokowane na ścieżce
+e1105|⭐ Osiągnij więcej z Premium
+e1106|Ścieżki z przewodnikiem i ukierunkowane wyzwania, aby dokładnie wiedzieć, nad czym dalej pracować.
+e1107|Odkryj Premium
+e1108|{} · {}/{} przeczytanych lekcji
+e1109|🧭 Podążaj ścieżką
+e1110|Lekcje łączą się z ćwiczeniami krok po kroku. Te już ukończone zostają tutaj, aby móc do nich wrócić w każdej chwili.
+e1111|Otwórz ścieżkę
+e1112|Darmowe podstawy na start, a potem ścieżki Premium stworzone, by pomóc Ci wejść na wyższy poziom.
+e1113|🔊 Posłuchaj
+e1114|✅ Sprawdź
+e1115|Wypróbuj na pianinie
+e1116|Ćwicz: {}
+e1182|Wydarzenie zakończone: odbierz swoje nagrody przed 9 listopada
+e1183|<0>✓ Zdobyte</0>
+e1184|Odbierz
+e1185|<0>🔒 {} dni</0>
+e1186|{} z {} rozegranych dni
+e1187|Wczytywanie twoich postępów…
+e1188|Zaloguj się, aby zdobywać nagrody: twoje dni gry są zliczane na twoim koncie.
+e1189|Utwórz konto
+e1190|Wydarzenie Halloween
+e1191|Graj w różne dni, aby zdobyć halloweenowe przedmioty niedostępne w sklepie!
+e1192|🎃 Wydarzenie Halloween dobiegło końca.
+e1193|🎃 Brakuje ci jeszcze dni gry.
+e1194|Nie można teraz odebrać, spróbuj ponownie później.
+e1195|<0>🦇</0><1><2>Wydarzenie Halloween</2><3>Wygraj nietoperza Vampi i jego akcesoria</3></1><4>›</4>
+e1196|Nagroda halloweenowa!
+e1197|Łatwy
+e1198|C do G, wolno, 2 duchy
+e1199|Średni
+e1200|C do H, normalny rytm
+e1201|Trudny
+e1202|Powyżej i poniżej pięciolinii, szybko
+e1203|Wszystkie nuty, bardzo szybko, 2 życia, 4 duchy
+e1204|Życia
+e1205|Wpisz nazwę nuty najniższego ducha!
+e1206|Legendary pogromca duchów! 🏆
+e1207|Dobra robota!
+e1208|Graj dalej, duchy czekają!
+e1209|Twój rekord: {} duchów
+e1210|Brak XP na dziś, ale możesz dalej ćwiczć!
+e1211|Złap przynajmniej jednego ducha, aby zdobyć XP.
+e1212|· jeszcze {} gra{} z XP dzisiaj
+e1213|Polowanie na duchy · {} {}
+e1214|duch{} złapany{}
+e1215|Zmień poziom
+e1216|Polowanie na duchy
+e1217|Wybierz swój poziom. Im trudniej, tym więcej XP!
+e1218|XP za {} grę{} dzisiaj
+e1219|Wróć jutro po XP
+e1220|<0><1>Polowanie na duchy <2>Halloween</2></1><3>4 poziomy, od łatwego do ekstremalnego: wpisz nazwę nuty, zanim duchy dotkną ziemi!</3></0> <4>{}{}</4>
+e1221|<0>Grasz na pianinie po raz pierwszy?</0>
+e1222|W 1 minutę naucz się odnajdywać na klawiaturze i szukać nut.
+e1223|Odkryj pianino
+e1224|Już to umiem
+e1225|Gra swobodna
+e1226|Każdy klawisz pokazuje swoją nutę na pięciolinii. Spróbuj zagrać znaną melodię albo przełącz na tryb Piosenki, aby grać krok po kroku z podpowiedziami.
+e1227|🎵 Zobacz {} piosenek
+e1228|Przesuń klawiaturę w lewo
+e1229|Wróć na środek klawiatury
+e1230|Przesuń klawiaturę w prawo
+e1231|Pokaż więcej klawiszy (mniejsze)
+e1232|Pokaż mniej klawiszy (większe)
+e1233|Całe pianino: przeciągnij niebieską ramkę, aby się przesuwać
+e1234|Całe pianino
+e1235|Ciąg dalszy jutro
+e1236|Lekcja do przeczytania
+e1237|Ćwiczenie do zaliczenia
+e1238|Postacie na ścieżce:
+e1239|Powtórz test
+e1240|Zrób test
+e1241|<0>Test poziomujący</0><1>Pomiń działy z rozdziału 1, które już znasz.</1>
+e1242|Profil (test poziomujący):
+e1243|Test poziomujący (profil):
+e1244|Jesteś na podium!
+e1245|Udanego polowania na dynie!
+e1246|Dzięki za grę!
+e1247|🎁 Czeka na ciebie wyjątkowy przedmiot: <0>Dyniowa korona</0>!
+e1248|Koniec Ligi Halloween · {}<0>{}</0> z {}
+e1249|Zdobyte XP podczas wydarzenia: {}.
+e1250|🔒 XP w ligach jest obliczane przez serwer na podstawie zaliczonych ćwiczeń, lekcji i utworów (maks. 500 XP dziennie). Może być nieco niższe niż twoje całkowite XP.
+e1251|Dołącz do rywalizacji!
+e1252|Wydarzenie zakończone
+e1253|Koniec · zajmujesz {} miejsce na {}
+e1254|{} z {} · koniec za {}
+e1255|🏆 Pierwsza trójka wygrywa <0>Dyniową koronę</0>, a monety trafiają do osób aż do 10<1>.</1> miejsca (minimum 30 XP).
+e1256|Wydarzenie dobiegło końca. Oto ranking końcowy.
+e1257|Zbierz jak najwięcej XP do 2 listopada!
+e1258|XP zatwierdzone
+e1259|✔ Zakończone
+e1260|wynik końcowy
+e1261|do końca
+e1262|● W grze
+e1263|⚡ Zdobądź przynajmniej <0>30 XP</0>, aby otrzymać nagrodę.
+e1264|<0>{}</0><1>{} podczas wydarzenia</1>
+e1265|Ładowanie Ligi Halloween…
+e1266|Niedostępne
+e1267|Nie dołączyłeś do Ligi Halloween.
+e1268|Nie udało się teraz załadować Ligi Halloween. Spróbuj ponownie za chwilę.
+e1269|Dyniowa korona
+e1271|Dyniowa korona:
+e1272|Dobre oko!
+e1273|Świetnie ci idzie!
+e1274|Wspaniale!
+e1275|Tak trzymaj!
+e1276|Nic nie szkodzi, tak się uczysz!
+e1277|Głowa do góry, zaraz się uda!
+e1278|Już prawie!
+e1279|Błędy pomagają zapamiętywać!
+e1280|Seria uratowana na dziś!
+e1281|Dobra robota, wróć jutro!
+e1282|Zagraj dzisiaj, żeby utrzymać serię!
+e1283|Zagraj dzisiaj, żeby zacząć serię!
+e1284|Następny cel: <0>{} dni</0> · jeszcze {}
+e1285|Twoja seria
+e1286|Zobacz tydzień
+e1287|🪙 +{} za pierwsze zaliczenie
+e1288|Jeszcze {} krok{} do końca rozdziału
+e1289|Następny krok
+e1290|<0>Następny krok</0><1>{}</1> {}{}
+e1291|<0><1>{}</1> działów</0>
+e1292|Bez błędów · błąd kosztuje {} pkt
+e1293|Twój rekord
+e1341|Ostatnia szansa: zrób ćwiczenie przed północą, żeby utrzymać serię!
+e1342|Zrób dziś przynajmniej jedno ćwiczenie, żeby utrzymać serię.
+e1343|Zrób ćwiczenie, żeby zacząć serię!
+e1344|Seria
+e1345|<0>{}</0><1>{}</1><2>dni{} z rzędu</2>
+e1346|<0><1>🏆</1></0><2>Twój rekord</2><3>{} dni{}</3>
+e1347|<0>Zamrożenie serii<1>Zamrożenie chroni Twoją serię, gdy zapomnisz o ćwiczeniach.</1></0>
+e1348|<0><1>∞</1></0><2>Nielimitowana bateria i więcej</2><3>ODKRYJ</3>
+e1349|{} XP z {}
+e1350|Poziom
+e1351|Jeszcze <0>{} XP</0>, aby wejść na poziom {}. Każda dobra odpowiedź to dodatkowe XP.
+e1352|<0><1>🎯</1></0><2>Cel na dziś<3>{} / {} XP</3><4><5></5></4></2><6>{}</6>
+e1353|<0>Tytuły</0>
+e1354|<0><1>📈</1></0><2>Moje postępy</2><3>›</3>
+e1355|<0><1>PREMIUM AKTYWNE</1><2>Dzięki, że nas wspierasz!</2><3>Nielimitowana bateria, słuch, teoria, wszystkie utwory i {} darmowych monet co tydzień.</3></0>
+e1356|<0><1><2>PREMIUM</2><3>Wejdź na wyższy poziom!</3><4>Nielimitowana bateria, słuch, teoria, wszystkie utwory i {} darmowych monet co tydzień.</4></1>
+e1357|<0>ODKRYJ PREMIUM</0>
+e1358|<0>{}</0><1><2>Bateria nigdy się nie wyczerpie</2><3>Z Premium ćwiczysz tyle, ile chcesz.</3></1><4>ODKRYJ</4>
+e1359|Ćwicz tyle, ile chcesz, bez czekania.
+e1360|Interwały, akordy i dyktanda: Twój słuch szybko się rozwija.
+e1361|Dziesiątki utworów, od poziomu początkującego po ekstremalny.
+e1362|{} monet tygodniowo
+e1363|Dostajesz je w każdy poniedziałek na ozdoby dla awatara.
+e1364|Wszystkie 7 rozdziałów, teoria, wyzwania na czas i reszta.
+e1365|Co daje Ci Premium
+e1366|Wstecz
+e1367|Dalej
+e1368|Do 4 profili, każdy z własnymi postępami
+e1369|Wszystko z Premium dla każdego, bez e-maila dla dzieci
+e1370|{} monet tygodniowo dla każdego dziecka
+e1371|Słuch, teoria i wszystkie utwory
+e1372|{} darmowych monet co tydzień
+e1373|PRZEJDŹ NA RODZINNY
+e1374|POLECANE
+e1375|Rodzina
+e1376|Solo
+e1377|0 € dzisiaj, potem {} w dniu {}.
+e1378|Okres
+e1379|PORÓWNAJ PLANY
+e1380|7 dni za darmo, potem {} (Solo) lub {} (Rodzina). Nic nie płacisz, jeśli zrezygnujesz w trakcie okresu próbnego.
+e1381|{} (Solo) lub {} (Rodzina) od dzisiaj. Okres próbny przysługuje tylko raz na konto.
+e1382|Warunki sprzedaży
+e1383|Więcej opcji: szkoły, prezent, pytania
+e1387|Skrzynia z utworami
+e1388|Masz już wszystkie utwory!
+e1451|założone
+e1452|masz to, kliknij, żeby założyć
+e1453|monety, kliknij, żeby przymierzyć
+e1454|<0>W Twoim zasięgu</0>
+e1455|Przymiarka:
+e1456|Mój awatar
+e1457|🔒 Za mało ·
+e1458|<0>Brakuje Ci {} monet. Rozwiązuj ćwiczenia, żeby je zdobyć!</0>
+e1459|W przymierzalni
+e1460|Zdejmij przymierzane
+e1461|Dotknij przedmiotu, żeby go przymierzyć. To, co już masz, założy się od razu.
+e1462|Tylko rzeczy, na które Cię teraz stać
+e1463|Zbyt drogie rzeczy są wyszarzone
+e1464|{} W moim zasięgu
+e1465|Przymierzane
+e1466|Przymierzany przedmiot
+e1467|Działy w sklepie
+e1468|<0>{} <1>{}</1> monet</0><2>Kolekcja <3>{}/{}</3></2>
+e1469|Zdobywaj monety 🪙 za postępy: ćwiczenia (1 moneta za 3 dobre odpowiedzi), pierwsze ukończenie poziomu (+3), lekcje (+2), zadanie dnia (+15), trudne zadanie (skrzynia zadań, Premium), codzienny trening (+5), prezenty i trofea na ścieżce, nowe piosenki (+5).
+e1470|Jeszcze {} <0>{}</0> monet do „{}”.
+e1471|W tym dziale nie ma na razie nic w Twoim zasięgu.{}
+e1472|Pokaż wszystko
+e1473|Postacie, akcesoria i tła dla Twojego awatara. Wszystko kupisz za monety zdobyte w grze: nigdy za prawdziwe pieniądze.
+e1474|Nowe
+e1475|Możesz już mieć „{}”!
+e1476|Następny cel: „{}”
+e1477|W Twoim zasięgu jest {} przedmiotów.
+e1478|Masz {} {} monet. {}
+e1479|Jeszcze {} <0>{}</0> monet do zdobycia.
+e1480|<0>Następne cele</0>
+e1481|{} · {} monet
+e1482|Otwórz sklep
+e1483|Twój boost trwa już prawie {} minut – to maksimum.
+e1484|⚡ Boost przedłużony: jeszcze {}!
+e1485|⚡ Boost ×2 XP włączony na {} minut!
+e1486|Chroni Twoją serię, jeśli opuścisz dzień. Maksymalnie {}.
+e1487|Masz <0>{}/{}</0>
+e1488|Osiągnięto maksimum
+e1489|Przez {} minut punkty XP za ćwiczenia, powtórki, wyzwania i codzienny trening są podwojone.
+e1490|Nieaktywny
+e1491|Twoja bateria jest rozładowana!
+e1492|Naładuj ją, żeby dokończyć serię, albo przejdź na Premium, żeby nigdy nie czekać.
+e1493|<0>∞</0> Nielimitowana bateria z Premium
+e1494|Naładuj do {} · 🪙 {}
+e1495|🐞 Zgłoś błąd
+e1496|Zaloguj się, żeby zgłosić błąd – dzięki temu szybciej odpowiemy i go naprawimy.
+e1497|Chwileczkę…
+e1498|Usługa jest teraz niedostępna. Możesz też napisać na adres <0>{}</0>.
+e1499|Dzięki, otrzymaliśmy Twoje ostatnie zgłoszenie!
+e1500|Nowe zgłoszenie możesz wysłać <0>{}</0> (jedno dziennie).
+e1566|<0>W aplikacji na iPhone'a</0>: subskrypcję kupujesz w App Store (przez Apple ID), który pobiera płatność. Odnawia się ona automatycznie, chyba że zrezygnujesz co najmniej 24 godziny przed końcem obecnego okresu. Darmowy okres próbny, rezygnacja, zmiana metody płatności i prośby o zwrot odbywają się przez Apple (Ustawienia › Twoje imię › Subskrypcje lub reportaproblem.apple.com), zgodnie z warunkami App Store. Dostęp Premium pozostaje aktywny do końca opłaconego okresu.
+e1567|Bez konta
+e1568|Twoje imię (lub pseudonim)
+e1569|<0>Twoje imię</0>
+e1570|Wybierz swojego towarzysza:
+e1571|<0>🔒 Pozostała dwójka dołączy do Ciebie na <1>poziomach 3 i 6</1>.</0>
+e1572|Skąd znasz Solfito?
+e1573|Profil po sukcesie
+e1574|Miło Cię poznać{}! 🎵
+e1575|1. ćwiczenie ukończone
+e1576|Ładowanie lig
+e1577|Ładowanie Ligi Halloween
+e1578|Ładowanie rankingu
+e1579|Ładowanie
+e1580|Ładowanie wyzwań
+e1581|Ładowanie Twoich postępów
+e1582|Ładowanie Twojej subskrypcji
+e1583|Płynne czytanie
+e1584|Przejdź od powolnego rozpoznawania do natychmiastowego czytania.
+e1585|Opanowanie obu kluczy
+e1586|Punkty orientacyjne, linie dodane i zmiany klucza bez gubienia się.
+e1587|Czytaj jak muzyk
+e1588|Motywy, wyprzedzanie wzrokiem, czytanie a vista i finałowe wyzwanie.
+e1589|Budowanie poczucia rytmu
+e1590|Puls, podziały, pauzy i pierwsze trudności.
+e1591|Opanowanie taktów
+e1592|Takty, synkopy, kontratakty i zmiany odczuć.
+e1593|Zaawansowane rytmy
+e1594|Dyktando, metrum trójdzielne, przygotowanie i finałowe wyzwanie.
+e1595|Kształcenie słuchu
+e1596|Od interwałów po akordy i muzyczne wrażenia.
+e1597|Zrozumieć muzykę
+e1598|Solidne podstawy aż po analizę nut.
+e1599|Sprint czytania
+e1600|10 nut pod rząd w kluczu wiolinowym i basowym: czytaj szybko i nie trać orientacji.
+e1666|Utwory zdobyte w skrzyniach, od poziomu Średni do ⚡ Ekstremalny, stają się grywalne.
+e1667|60 sekund na przeczytanie jak największej liczby nut.
+e1668|Trudne zadania
+e1669|Wyzwanie co 3 dni, nagradzane skrzynią zadań.
+e1670|Pełny trening
+e1671|Codziennie ćwiczenia z czterech dziedzin.
+e1672|Podarowane przez twoją szkołę.
+e1673|Dzięki za zaproszenie znajomego!
+e1674|Prezent powitalny dzięki twojemu polecającemu.
+e1675|, a potem kontynuuj z 7-dniowym darmowym okresem próbnym, jeśli chcesz
+e1676|{} Korzystaj z całego Solfito{}.
+e1677|<0>⭐ Idealne już dla 2 dzieci</0>
+e1678|Do 4 profili · czyli <0>{} / tydzień</0>
+e1679|· bez zobowiązań
+e1680|4 profile, każdy z własnymi postępami
+e1681|Wszystkie Premium, zapisane online
+e1682|🪙 {} monet / tydzień dla każdego dziecka
+e1683|Bez e-maila dla dzieci
+e1684|Całe Solfito dla jednej osoby
+e1685|🪙 {} darmowych monet co tydzień
+e1686|Postępy zapisane online
+e1687|Dla dzieci, nastolatków i dorosłych
+e1688|✓ Wybrano
+e1689|Wybierz
+e1690|dla 4 profili rodzinnych
+e1691|Twój darmowy okres próbny trwa do {}.
+e1692|Twoja subskrypcja jest aktywna.
+e1693|Jesteś Premium!
+e1694|Dzięki {}! Całe Solfito jest odblokowane{}. {}
+e1695|Odkrywaj ścieżkę
+e1696|Wypróbuj Rodzinę za darmo przez 7 dni
+e1697|Wypróbuj za darmo przez 7 dni
+e1698|Przejdź na Rodzinę
+e1699|7 dni za darmo, potem {}. Brak opłat, jeśli zrezygnujesz w trakcie okresu próbnego.
+e1700|{}, od dzisiaj. Darmowy okres próbny jest oferowany tylko raz na konto.
+e1701|Ścieżka z przewodnikiem, by przejść od „znam podstawy” do „płynnie czytam, słucham i rozumiem muzykę”.
+e1702|🎁 Dodatkowo: <0>🪙 {} darmowych monet co tydzień</0>
+e1703|Co pozostaje darmowe?
+e1704|Rozdział 1 ścieżki, pierwsze poziomy czytania nut i rytmu, pianino w trybie dowolnym, 8 utworów dla początkujących, trening dnia, odznaki, awatary i sklep.
+e1705|Jak działa darmowy okres próbny?
+e1706|Masz dostęp do wszystkiego przez 7 dni. Jeśli zrezygnujesz przed końcem, nic nie płacisz.
+e1707|Czy zachowam postępy, jeśli przerwę?
+e1708|Tak. Twoje XP, odznaki i wyniki zostają. Tylko ćwiczenia Premium zostaną ponownie zablokowane.
+e1709|Czy monety można kupić?
+e1710|Nie, nigdy. Zdobywa się je grając, a Premium daje {} dodatkowych monet co tydzień, do odebrania na ekranie głównym.
+e1711|Czy mogę zmienić plan?
+e1712|Tak, w dowolnym momencie w swoim profilu.
+e1713|To ćwiczenie jest częścią Premium
+e1714|{} ekskluzywnych ćwiczeń: krzyżyki i bemole, pianino, kadencje, septymy, przewroty, koło kwintowe…
+e1771|Ćwicz słuch
+e1772|Interwały, akordy, gamy, kadencje… i {} wyjątkowych ćwiczeń, aby zostać prawdziwym muzykiem.
+e1773|{} piosenek do zagrania
+e1774|Beethoven, Mozart, kolędy, hity z TikToka… prowadzenie nuta po nucie, punkty i rekordy.
+e1775|{} konkretnych wyzwań
+e1776|Krótkie sesje, aby ćwiczyć dokładnie to, co sprawia ci trudność.
+e1777|80 lekcji z przewodnikiem
+e1778|Jasne wyjaśnienia, przykłady do posłuchania i pytanie, żeby sprawdzić, czy rozumiesz.
+e1779|Pusta bateria? Nigdy więcej z Premium
+e1780|Nielimitowana bateria: ćwiczysz tyle, ile chcesz, bez czekania.
+e1781|Brawo, rozdział 1 ukończony!
+e1782|Ciąg dalszy czeka: 6 kolejnych rozdziałów z ćwiczeniem słuchu, teorią, nowymi rytmami i dziesiątkami piosenek.
+e1783|{} dni z rzędu, brawo!
+e1784|Ćwiczysz regularnie: czas pójść o krok dalej. Z Premium otrzymasz dodatkowo {} darmowych monet co tydzień.
+e1785|Świetna seria, brawo!
+e1786|Robisz postępy! Z Premium odblokujesz piosenki, ćwiczenia słuchu i nielimitowaną baterię, aby zajść jeszcze dalej.
+e1787|<0>Kontynuuj za {} s</0>
+e1788|<0>Brak zobowiązań w planie miesięcznym. Możesz kontynuować za darmo.</0> <1><2></2></1>
+e1789|Kontynuuj za {} s
+e1792|Poproś o wycenę
+e1793|Kup online
+e1794|Wycena Solfito dla szkół
+e1795|<0>Poproś o wycenę</0>
+e1796|Na zapytanie
+e1797|<0>Jesteś nauczycielem lub prowadzisz szkołę muzyczną?</0><br><1>Kod klasy dla uczniów (Premium w cenie) i śledzenie ich postępów · {}</1>
+e1798|Brakujące dźwięki pianina:
+e1799|E-maile od Mélo
+e1800|<0>✉️ E-maile od Mélo</0><br><1>Maksymalnie jeden e-mail dziennie: przypomnienie o serii, podsumowanie poniedziałkowe. Wysyłane na adres twojego konta.</1>
+e1801|Nie można teraz zapisać. Spróbuj później.
+e1802|✉️ Nie będziesz już otrzymywać e-maili od Mélo.
+e1803|✉️ Zapamiętane: Mélo będzie do ciebie pisać, aby pomóc ci utrzymać serię.
+e1806|✉️ Gotowe: nie będziesz już otrzymywać e-maili od Mélo. Możesz je włączyć ponownie w Profil › Ustawienia.
+e1807|Ten link do wypisania się nie jest już ważny. Wyłącz e-maile w Profil › Ustawienia.
+e1809|Rok mniej
+e1810|Wybierz swój wiek
+e1811|Rok więcej
+e1812|<0>?</0> <1>Przesuń, a potem dotknij swojego wieku</1>
+e1813|Brak połączenia z internetem
+e1814|Solfito potrzebuje internetu, aby się uruchomić i zapisać twoje postępy. Sprawdź Wi-Fi lub dane mobilne.
+e1815|Nadal brak połączenia… spróbuj za chwilę.
+e1816|📴 Tryb offline: twoje postępy zostaną zapisane, gdy wróci połączenie.
+e1817|Szybkie ustawienie rytmu
+e1818|Ponowna kalibracja rytmu
+e1886|Wyślij e-mail ponownie
+e1887|Użyj innego adresu
+e1888|☁️ Zapisz swoje postępy
+e1889|Załóż darmowe konto, żeby nigdy nie stracić swoich postępów i mieć do nich dostęp na telefonie, tablecie lub innym komputerze.
+e1890|Zmień moje hasło
+e1891|Utwórz hasło
+e1892|☁️ Moje konto
+e1893|Wyloguj się
+e1894|Usuń moje konto
+e1895|<0>📩 <1>Potwierdź swój adres e-mail</1>: kliknij link wysłany na adres <2>{}</2>, aby włączyć zapisywanie postępów.</0>
+e1896|(Twoje {} XP)
+e1897|<0>💾 <1>Załóż konto, aby zapisywać swoje postępy</1>{}. To nic nie kosztuje, a dzięki temu znajdziesz je na wszystkich swoich urządzeniach.</0><2>
+e1898|Załóż konto Solfito
+e1899|Miło Cię znowu widzieć!
+e1900|Twój wiek
+e1901|<0><1>Ile masz lat?</1></0>
+e1902|<0><1>Masz mniej niż 15 lat?</1> Poproś rodzica o zaznaczenie: „Jestem rodzicem (lub opiekunem prawnym) i wyrażam zgodę na to konto”.</0>
+e1903|<0>(minimum {} znaków, litery i cyfry)</0>
+e1904|Załóż moje konto
+e1905|Twoje obecne postępy zostaną zachowane i przypisane do Twojego konta. Zapisujemy: Twój adres e-mail, imię i postępy. Masz mniej niż 15 lat? Załóż konto z rodzicem. Zakładając konto, akceptujesz
+e1906|warunki użytkowania
+e1907|i
+e1908|politykę prywatności
+e1909|Nie pamiętasz hasła?
+e1910|<0><1>Hasło</1>{}</0> {} {}
+e1911|⏳ Spróbuj ponownie za {}
+e1912|Zbyt wiele prób logowania. Możesz spróbować ponownie za {} lub użyć opcji „Nie pamiętasz hasła?”.
+e1913|Podaj swój wiek, aby kontynuować.
+e1914|Masz mniej niż 15 lat: poproś rodzica o zaznaczenie pola pod Twoim wiekiem.
+e1915|Sprawdź swój adres e-mail.
+e1916|Wpisz swoje hasło.
+e1917|Najpierw zaznacz powyższą weryfikację anty-robotową.
+e1918|Usługa kont jest niedostępna. Spróbuj później.
+e1919|Konto z tym adresem już istnieje. Zamiast tego zaloguj się.
+e1920|Niepoprawny e-mail lub hasło. Zostało jeszcze {} prób{} przed przerwą.
+e1921|Konto utworzone ☁️
+e1922|Wyślij ponownie e-mail potwierdzający
+e1923|Nie pamiętasz hasła? (ponowne wysłanie możliwe za {} s)
+e1924|Najpierw wpisz swój adres e-mail powyżej.
+e1925|Usługa kont jest niedostępna.
+e1926|📩 Jeśli istnieje konto dla <0>{}</0>, właśnie wysłaliśmy e-mail z linkiem do wybrania nowego hasła. Pamiętaj, żeby sprawdzić folder spam.
+e1928|Czy chodziło Ci o <0>{}</0>?
+e1929|Nie, mój adres jest poprawny
+e1930|Nowy e-mail został wysłany
+e1931|Prawie gotowe! Właśnie wysłaliśmy e-mail
+e1932|Potwierdź swój adres e-mail
+e1933|Otwórz swoją skrzynkę pocztową.
+e1987|Obecne hasło jest niepoprawne.
+e1988|Hasło zostało zmienione ✅ Twoje pozostałe urządzenia zostały wylogowane.
+e1989|Hasło zostało utworzone ✅
+e1990|Pokaż hasło
+e1991|Ukryj hasło
+e2000|Zainstaluj aplikację Solfito
+e2001|<0>Brawo! Kontynuuj w aplikacji</0><1>Darmowa w Google Play: pełny ekran, działa bez internetu i ma widget Twojej serii.</1>
+e2002|Zainstaluj
+e2006|Twoja seria {} dni jest super!
+e2007|Wracasz do nas, to świetnie!
+e2008|{}Załóż darmowe konto, żeby jej nie stracić: damy Ci znać e-mailem, zanim wygaśnie, a Twoje postępy będą zapisane na wszystkich urządzeniach.
+e2009|Zatrzymaj swoją serię
+e2011|Zatrzymaj swoją serię: załóż darmowe konto (zajmie Ci to 30 sekund).
+e2013|Nuty do powtórzenia
+e2014|🔒 Ta lekcja odblokuje się, gdy pójdziesz dalej Ścieżką.
+e2015|Niezupełnie.
+e2016|🔗 Link skopiowany!
+e2017|Nie udało się skopiować: zaznacz link ręcznie.
+e2018|Uczę się muzyki w Solfito, dołącz do mnie!
+e2019|📋 Podsumowanie skopiowane
+e2020|Nie udało się skopiować: zaznacz tekst ręcznie.
+e2021|🤚 Lewa ręka: melodia jest grana niżej, po stronie klucza basowego.
+e2022|Załóż konto, żeby zacząć darmowy okres próbny: Twoja subskrypcja Premium będzie do niego przypisana na wszystkich urządzeniach.
+e2023|Wszystkie Twoje postępy zostaną usunięte na tym urządzeniu ORAZ na Twoim koncie. To działanie jest nieodwracalne.
+e2024|Wszystkie Twoje postępy zostaną usunięte. To działanie jest nieodwracalne.
+e2025|Usunąć wszystkie Twoje postępy?
+e2026|Usuń wszystko
+e2027|Twoja ścieżka
+e2028|Zobacz całą ścieżkę →
+e2029|<0>Oficjalna aplikacja w App Store: pełny ekran, działa nawet bez internetu. Za darmo.</0>
+e2030|Pobierz aplikację Solfito z App Store: otwiera się na pełnym ekranie, nawet offline.
+e2031|Ups, Solfito nie może się uruchomić
+e2032|Zapis na tym urządzeniu wygląda na uszkodzony. Możesz zacząć od nowa (jeśli masz konto, Twoje postępy zostaną przywrócone po ponownym zalogowaniu).
+e2033|Zresetuj Solfito na tym urządzeniu
+e2034|Twój zapis był nieczytelny: Solfito zaczyna od nowa na tym urządzeniu.
+e2035|⚠️ Twoja przeglądarka blokuje zapisywanie: Twoje postępy przepadną po zamknięciu strony. Zezwól na przechowywanie danych dla Solfito lub wyłącz tryb prywatny.
+e2037|Masz już {} zamrożenia: to maksymalna liczba.
+e2038|Udziel 25 poprawnych odpowiedzi
+e2039|Zalicz poziom (8/10 lub więcej)
+e2040|Rozwiąż zadanie bezbłędnie
+e2041|Ukończ 3 serie ćwiczeń
+e2042|Ukończ dzisiejszy trening
+e2043|Zagraj piosenkę do końca
+e2044|Przeczytaj 2 lekcje
+e2045|Ukończ serię rytmiczną
+e2046|Ukończ 2 serie czytania nut
+e2047|Rozwiąż {n} zadań bezbłędnie
+e2102|Solfito jest zainstalowane na tym urządzeniu ✓ Działa też bez internetu.
+e2103|Dodaj Solfito do ekranu głównego: otwiera się jak aplikacja, nawet gdy jesteś offline.
+e2104|<br><0>Od
+e2105|Wieczorne przypomnienie
+e2106|<0>🔔 Wieczorne przypomnienie</0><br><1>Powiadomienie, jeśli jeszcze dzisiaj nie było ćwiczeń, żeby utrzymać serię.</1> {}
+e2107|Twoja przeglądarka nie obsługuje klawiatur MIDI: użyj Chrome lub Edge.
+e2108|🎹 {} podłączone!
+e2109|Nie wykryto klawiatury: podłącz ją przez USB, zostanie rozpoznana automatycznie.
+e2110|Odmowa dostępu do klawiatury MIDI.
+e2111|Niedostępne w tej przeglądarce (użyj Chrome lub Edge).
+e2112|Połączono: {}. Graj utwory i rozwiązuj ćwiczenia na swoich prawdziwych klawiszach.
+e2113|Podłącz klawiaturę elektroniczną przez USB, aby grać na prawdziwych klawiszach.
+e2114|Odśwież
+e2115|Połącz
+e2116|Naciśnij „Śpiewaj”, a potem przytrzymaj nutę.
+e2117|🔊 Posłuchaj nuty
+e2118|Śpiewaj „la”, „uu” lub mrucz. Każda oktawa jest dobra. Użyj słuchawek, jeśli dźwięk ze strony zakłóca mikrofon.
+e2119|Ta przeglądarka nie pozwala na użycie mikrofonu.
+e2120|Mikrofon zablokowany lub nie znaleziony. Zezwól na dostęp do mikrofonu dla Solfito w przeglądarce.
+e2121|Słucham… zaśpiewaj nutę i ją przytrzymaj.
+e2122|· trochę wyżej!
+e2123|· trochę niżej!
+e2124|Śpiewasz: {}{}
+e2125|Jeszcze nie! Posłuchaj nuty ponownie i spróbuj jeszcze raz.
+e2126|Zaśpiewaj {} (po C)
+e2127|Zaśpiewaj tę nutę: {}
+e2128|Daję Ci tylko początkowe C: znajdź nutę samodzielnie.
+e2129|Posłuchaj jej, a potem zaśpiewaj do mikrofonu.
+e2130|{}: trzeba było przytrzymać nutę przez około pół sekundy, z dokładnością do ćwierćtonu.
+e2131|Zaśpiewaj nutę
+e2132|Do mikrofonu: słuchaj, śpiewaj i patrz, jak prowadzi Cię wskazówka.
+e2133|Bez wzoru
+e2134|Nuta {} w kluczu {}
+e2135|Znajdź {} na pianinie
+e2136|Czytaj {}
+e2137|Słuchaj: {}
+e2138|Interwał harmoniczny: {}
+e2139|Nazwij interwał: {}
+e2140|Akord {} ze słuchu
+e2141|Zapisany akord {}
+e2142|Znaki przykluczowe: {}
+e2143|Słownictwo: {}
+e2144|Septyma: {}
+e2145|Kadencja {}
+e2146|Gama {}
+e2147|Rozpoznaj {} w gamie
+e2148|Stopień: {}
+e2149|Długość {}
+e2150|Wartości rytmiczne
+e2151|Metrum {}
+e2152|Śpiewaj {}
+e2153|XP zdobyte dziennie, ostatnie 14 dni
+e2154|Pokaż liczby
+e2155|Dzień
+e2202|Kilka profili to oferta Rodzinna: do 4 profili Premium zapisanych online.
+e2203|Kilka profili to oferta Rodzinna: załóż konto, a potem wybierz ofertę Rodzinną (do 4 profili Premium).
+e2204|Maksymalnie {} profili.
+e2205|, na tym urządzeniu i online
+e2206|na tym urządzeniu
+e2207|Cały postęp zostanie usunięty{}.
+e2208|ten uczeń
+e2209|Usunąć profil {}?
+e2210|Usunięcie online jest teraz niemożliwe: spróbuj ponownie z połączeniem internetowym.
+e2211|Profil rodzinny
+e2212|nieprzywrócony: miejsce na tym urządzeniu jest zajęte
+e2213|Profile rodzinne
+e2214|Profil dla każdego dziecka
+e2215|Profile na tym urządzeniu
+e2216|W ofercie Rodzinnej nawet {} dzieci może mieć własny profil: osobne postępy, awatary i medale, wszystkie Premium i zapisane online.
+e2217|Każdy członek rodziny zachowuje własne postępy, awatary i medale.
+e2218|<0>🔒</0>Dodaj profil<1>Oferta Rodzinna</1>
+e2219|<0>＋</0>Dodaj profil
+e2220|Profil bez nazwy
+e2221|Twój profil
+e2222|Aktualny profil
+e2223|Poziom {}
+e2224|Usuń ten profil
+e2225|⭐ Oferta Rodzinna: do {} profili, wszystkie Premium i zapisane online (☁️). Znajdziesz je na wszystkich swoich urządzeniach.
+e2226|Ten profil jest częścią oferty Rodzinnej.
+e2227|Wróć do mojego profilu
+e2228|Zmień na ofertę Rodzinną
+e2229|Poznaj ofertę Rodzinną
+e2230|Polecenia:
+e2231|Zaproś znajomego
+e2232|Gdy Twój znajomy założy konto w Solfito z Twojego linku, <0>oboje otrzymacie 24 h Premium w prezencie</0>.
+e2233|Zaloguj się, aby otrzymać link z zaproszeniem.
+e2234|Przygotowuję Twój link…
+e2235|Udostępnij
+e2236|Twój link z zaproszeniem
+e2237|Kopiuj
+e2238|<0>Twój znajomy otrzyma 24 h, gdy tylko potwierdzi konto. Ty otrzymasz 24 h maksymalnie raz w miesiącu, nawet jeśli zarejestruje się kilku znajomych.</0>
+e2239|Darmowe kształcenie słuchu i pianino online przez zabawę | Solfito
+e2240|🔥 <0>6</0> dni z rzędu
+e2241|<0>Zrób 5 bezbłędnych ćwiczeń</0><1><2></2></1>
+e2242|🏫 <0>Klasa 4</0> · 24 uczniów
+e2243|Witaj w Solfito! 🎵
+e2244|Jak chcesz zacząć?
+e2245|<0>Zacznij za darmo<1>Bez konta, od razu. Możesz je założyć później.</1></0>
+e2246|<0>Załóż darmowe konto<1>Twój postęp zostanie zapisany i będzie dostępny na wszystkich urządzeniach.</1></0>
+e2247|<0>Zaloguj się<1>Mam już konto w Solfito.</1></0>
+e2249|Ostatni krok: załóż konto, aby zapisać swoje postępy.
+e2250|Trening: {}
+e2251|Świetna sesja!
+e2303|nie udało się pobrać
+e2304|⏳ Ładowanie zawartości Premium…
+e2305|Brak połączenia
+e2306|Połączenie jest zbyt wolne
+e2307|Lekcje i ćwiczenia Premium ładują się z internetu. Połącz się ponownie z Wi-Fi lub transmisją danych i spróbuj jeszcze raz.
+e2308|Nie udało się załadować zawartości Premium. Sprawdź połączenie i spróbuj ponownie.
+e2309|<0>Wskazówka: otwórz raz Solfito z dostępem do internetu, a lekcje Premium będą dostępne tak długo, jak aplikacja pozostanie otwarta.</0>
+e2328|Pytanie:
+e2329|⏹ Zatrzymaj czytanie
+e2330|🔊 Posłuchaj lekcji
+e2331|Fragment {} z {}
+e2332|Czytanie zatrzymane
+e2333|Możesz też dotknąć akapitu, aby głos go przeczytał.
+e2334|„Dalej” i „Wstecz” uruchamiają głos i przełączają między fragmentami.
+e2335|⏳ Przygotowanie…
+e2336|Czytanie na głos nie jest dostępne w tej przeglądarce.
+e2337|Na tym urządzeniu nie znaleziono polskiego głosu dla niektórych fragmentów.
+e2338|Szybko
+e2339|Przewiń czytanie do przodu lub do tyłu
+e2340|Prędkość głosu
+e2341|<0>Czytanie zatrzymane</0>
+e2342|<0>„Dalej” i „Wstecz” uruchamiają głos i przełączają między fragmentami.</0>
+e2343|<0>Prędkość nauczyciela</0>
+e2347|⭐ Moja subskrypcja
+e2348|Ładowanie Twojej subskrypcji…
+e2349|Subskrypcja:
+e2350|Nie można teraz załadować Twojej subskrypcji ({}).
+e2351|Otwórz stronę Stripe
+e2352|⏹ <0>Anulowanie zapisane.</0> Premium pozostaje aktywne do <1>{}</1>. Żadne inne opłaty nie zostaną pobrane.
+e2353|🎁 <0>Bezpłatny okres próbny</0> do <1>{}</1>. Pierwsza płatność: {} w tym dniu, chyba że anulujesz wcześniej.
+e2354|Premium pozostaje aktywne do <0>{}</0>: zaktualizuj kartę lub opłać fakturę przed tą datą, aby je zachować.
+e2355|Premium jest wstrzymane: zaktualizuj kartę lub opłać fakturę, aby je przywrócić.
+e2356|<0>Zapłać teraz</0>
+e2357|⚠️ <0>Ostatnia płatność nie powiodła się.</0> {}
+e2358|✅ <0>Aktywna.</0> Następna płatność: <1>{}</1> dnia <2>{}</2>.
+e2359|Brak aktywnej subskrypcji na tym koncie.
+e2360|Karta
+e2362|Brak zapisanej metody płatności
+e2363|Opłacona
+e2364|Do zapłaty
+e2365|Anulowana
+e2366|Nieopłacona
+e2367|↩︎ Reaktywuj moją subskrypcję
+e2368|📅 Zmiana na plan <0>{}</0> zaplanowana na <1>{}</1>.
+e2369|Anuluj tę zmianę
+e2370|🔁 Zmień plan
+e2371|<0>Zobacz</0>
+e2372|(pierwsza nastąpi po zakończeniu okresu próbnego)
+e2373|Na razie brak faktur{}.
+e2374|💳 Metoda płatności
+e2375|Zmień kartę
+e2425|Ucho się budzi
+e2426|Podstawy
+e2427|Sekundy, tercje, kwarty, kwinty i seksty ze słuchu, stopnie gamy, przewroty, takt na 4.
+e2428|Akordy i gamy
+e2429|Septymy, akordy zmniejszone i zwiększone, gamy molowe, tonacje równoległe, takty na 3, na 2 i 6/8.
+e2430|Rytmy i barwy
+e2431|Tonacje z krzyżykami i bemolami, koło kwintowe, synkopy, anakruzy, kontratakty, kadencje i pamięć melodyczna.
+e2432|Styl i ekspresja
+e2433|Szybkie i mieszane czytanie nut, zaawansowane rytmy trójdzielne, artykulacja, akcenty i formy muzyczne.
+e2434|W stronę samodzielności
+e2435|Czytanie a vista i końcowe wyzwania: stań się samodzielny z nutami.
+e2436|Trening
+e2437|{} · trening
+e2438|Piosenka: {}
+e2439|Egzamin z rozdziału {}
+e2440|Wyzwanie z działu
+e2441|Powtórka
+e2442|{} gwiazdk{} na 3
+e2443|Najpierw ukończ ćwiczenia z tego działu.
+e2444|mieszane ćwiczenia
+e2445|Nie znaleziono piosenki.
+e2446|🎵 Nowa piosenka odblokowana: {}
+e2447|🎵 Etap zaliczony · Kontynuuj naukę →
+e2448|Rozdział {} ukończony!
+e2449|Zdobyłeś trofeum „{}”
+e2450|🏆 Rozdział {} „{}” ukończony! Zdobyte trofeum: +{} XP i 🪙 {}.
+e2451|Rozdział {} „{}” odblokowany{}.
+e2452|👑 Rozdział „{}” opanowany! +{} XP · 🪙 +{}
+e2453|Egzamin z rozdziału
+e2454|Piosenka do zagrania
+e2455|<0>{} pytań · {}/{} aby zaliczyć</0>
+e2456|<0>Zagraj ją do końca na pianinie</0>
+e2457|(ukończono, {} gwiazdk{} na 3)
+e2458|(zagraj, kiedy chcesz)
+e2459|<0>👑 Opanowane</0>
+e2460|<0>🏆 Ukończone</0>
+e2461|<0>Za darmo</0>
+e2462|<0>🔒 Zablokowane</0>
+e2463|<0>{}</0> <1><2>Rozdział {} · {}</2><3>{}</3><4>{}</4> <5><6></6></5> <7>{}/{} etapów · ★ {}/{} · {} działów</7></1> {}<8>{}</8>
+e2464|{}Ukończ egzamin z rozdziału {}, aby go otworzyć. W programie: {}.
+e2465|<0><1>Dział {} · {} {}</1>
+e2466|Dział ukończony · dotknij, aby przejrzeć etapy
+e2467|Dział ukończony · 🎁 skrzynia do otwarcia
+e2468|{} etap{} wykonan{} z {}
+e2469|Nadchodzące etapy ({}): {}…
+e2470|Skrzynia działu
+e2471|Otwarta
+e2472|🎁 Do otwarcia!
+e2473|Ukończ dział
+e2474|<0>Następnie z Premium</0>
