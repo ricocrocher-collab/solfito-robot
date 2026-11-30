@@ -1,4 +1,4 @@
-name: Planning vidéos (YouTube + Facebook + Instagram)
+name: Planning vidéos (YouTube + Facebook + Instagram + TikTok en brouillon)
 on:
   schedule:
     # 18 nov. (propriétaire) : lancé à 8 h, 12 h 30, 17 h 30 et 20 h 30 PILE (Paris) par Supabase (pg_cron « robot-poster », voir jeton-supabase.yml).
@@ -12,6 +12,7 @@ on:
       forcer: {description: "Numéro de la vidéo à publier tout de suite (ex. 05) ; vide = celle du jour", required: false, default: ""}
 permissions:
   contents: write
+  id-token: write   # TikTok : jeton OIDC vérifié par la fonction Supabase « tiktok »
 concurrency: {group: robot-ecrit, cancel-in-progress: false}
 jobs:
   publier:
@@ -26,6 +27,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           FORCER: ${{ inputs.forcer }}
+          TIKTOK_MODE: sandbox   # passer à production quand TikTok aura validé l'appli (+ se reconnecter sur solfito.com/outils/tiktok/)
       - if: always()
         run: |
           git config user.name "solfito-planning" && git config user.email "actions@users.noreply.github.com"
