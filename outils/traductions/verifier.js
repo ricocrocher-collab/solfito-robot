@@ -1,13 +1,13 @@
 // Détecteur de français oublié (lancé après chaque mise en ligne, voir .github/workflows/verif-traductions.yml).
 // Réutilise les robots de solfito/outils/i18n/robots/ (ecrans, boutons, joueur) : on en copie le code dans un dossier temporaire
 // en changeant seulement l'adresse du serveur local et le chemin du dépôt, puis on lit ce qu'ils notent.
-// Usage : node verifier.js [langues...]   (défaut : en es pt de it ja ko zh ar id tr pl)   Variables : SRC (dépôt solfito, défaut ../../src), PORT (8765)
+// Usage : node verifier.js [langues...]   (défaut : en es pt de it ja ko zh ar id tr pl nl)   Variables : SRC (dépôt solfito, défaut ../../src), PORT (8765)
 // Sortie : rapport.txt (vide si rien) + code de sortie 0 (rien) / 3 (textes manquants) / 1 (le robot lui-même a planté).
 const fs = require('fs'), path = require('path'), {spawn, spawnSync} = require('child_process');
 const SRC = path.resolve(process.env.SRC || path.join(__dirname, '..', '..', 'src'));
 const PORT = process.env.PORT || '8765';
-const LANGS = process.argv.slice(2).length ? process.argv.slice(2) : ['en', 'es', 'pt', 'de', 'it', 'ja', 'ko', 'zh', 'ar', 'id', 'tr', 'pl'];
-const NOMS = {en: 'anglais', es: 'espagnol', pt: 'portugais', de: 'allemand', it: 'italien', ja: 'japonais', ko: 'coréen', zh: 'chinois', ar: 'arabe', pl: 'polonais', id: 'indonésien', tr: 'turc'};
+const LANGS = process.argv.slice(2).length ? process.argv.slice(2) : ['en', 'es', 'pt', 'de', 'it', 'ja', 'ko', 'zh', 'ar', 'id', 'tr', 'pl', 'nl'];
+const NOMS = {en: 'anglais', es: 'espagnol', pt: 'portugais', de: 'allemand', it: 'italien', ja: 'japonais', ko: 'coréen', zh: 'chinois', ar: 'arabe', pl: 'polonais', id: 'indonésien', tr: 'turc', nl: 'néerlandais'};
 const PAR = +(process.env.PARALLELE || 3), LIMITE_MS = +(process.env.LIMITE_MIN || 12) * 60000;
 const ROB = path.join(SRC, 'outils', 'i18n', 'robots'), TMP = path.join(__dirname, '.tmp');
 fs.rmSync(TMP, {recursive: true, force: true}); fs.mkdirSync(TMP, {recursive: true});
@@ -25,7 +25,7 @@ function garde(t, L) {
   if (s.length < 4 || NOTE.test(s) || /^(fran[cç]ais|portugu[eê]s|english|espa[nñ]ol|deutsch|italiano)$/i.test(s)) return null;   // noms des langues (sélecteur de langue)
   if (!/[a-zàâçéèêëîïôûùüœ]{3,}/i.test(s)) return null;
   if (['ja', 'ko', 'zh', 'ar'].includes(L) && /[؀-ۿ぀-ヿ㐀-鿿가-힯]/.test(t)) return null; // phrase déjà dans la langue (mélange : trop bruyant)
-  if (!FRANC.test(t)) return null;
+  if (!FRANC.test(L === 'nl' ? t.replace(/(^|[\s(])(les|pas|bravo|mes|ton)(?=$|[\s,.!?:;)])/gi, '$1') : t)) return null;   // nl : les (leçon), pas, bravo… sont aussi néerlandais
   return t.slice(0, 110);
 }
 const lance = (f, args, cwd, ms) => new Promise(res => {
