@@ -3008,8 +3008,11 @@
   "legende": "Ouvre une case par jour ! 🎁 Le calendrier de l'Avent de Solfito : du 1er au 24 décembre, une porte et des pièces chaque jour… mais une case ratée reste fermée ! #noël #calendrierdelavent #solfège #piano #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
   "type": "noel",
   "prio": true,
-  "fait": {},
-  "source": "solfito: outils/video-hyperframes/noel-avent + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py"
+  "fait": {
+   "youtube": "2026-12-01"
+  },
+  "source": "solfito: outils/video-hyperframes/noel-avent + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py",
+  "yt_trad": "2026-12-01"
  },
  {
   "fichier": "videos/noel-2-bonnet.mp4",
