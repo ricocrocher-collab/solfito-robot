@@ -859,8 +859,14 @@
   "titre": "Rêverie de Schumann 🎹 Un moment doux",
   "legende": "Rêverie (Schumann). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Rêverie — Schumann (domaine public)"
+  "fait": {
+   "youtube": "2026-12-01"
+  },
+  "source": "Rêverie — Schumann (domaine public)",
+  "yt_trad": "2026-12-01",
+  "com": {
+   "youtube": "2026-12-01"
+  }
  },
  {
   "fichier": "videos/v2-27.mp4",
@@ -3009,12 +3015,15 @@
   "type": "noel",
   "prio": true,
   "fait": {
-   "youtube": "2026-12-01"
+   "youtube": "2026-12-01",
+   "facebook": "2026-12-01",
+   "instagram": "2026-12-01"
   },
   "source": "solfito: outils/video-hyperframes/noel-avent + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py",
   "yt_trad": "2026-12-01",
   "com": {
-   "youtube": "2026-12-01"
+   "youtube": "2026-12-01",
+   "facebook": "2026-12-01"
   }
  },
  {
