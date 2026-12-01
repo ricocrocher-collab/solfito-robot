@@ -1,14 +1,13 @@
 {
- "lance": "2026-11-25",
+ "lance": "2026-12-01",
  "ids": [
   "vivaldi-roux",
-  "cage-silence",
-  "schubert-inacheve",
-  "metronome",
-  "hautbois-la",
-  "lully-canne",
-  "haendel-water"
+  "clair-de-lune",
+  "pour-elise",
+  "tchaikovski-canons",
+  "flute-40000",
+  "cage-639",
+  "mozart-requiem"
  ],
- "recupere": true,
- "ajoutees": 6
+ "recupere": false
 }
