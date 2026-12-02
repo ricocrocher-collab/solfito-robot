@@ -3033,8 +3033,11 @@
   "legende": "Gagne le bonnet de Noël ? 🎅 En décembre, joue 12 jours différents sur Solfito et le bonnet de Noël musical est à toi, exclusif ! #noël #solfège #piano #apprendrelapiano #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
   "type": "noel",
   "prio": true,
-  "fait": {},
-  "source": "solfito: outils/video-hyperframes/noel-bonnet + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py"
+  "fait": {
+   "youtube": "2026-12-02"
+  },
+  "source": "solfito: outils/video-hyperframes/noel-bonnet + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py",
+  "yt_trad": "2026-12-02"
  },
  {
   "fichier": "videos/noel-3-quiz.mp4",
