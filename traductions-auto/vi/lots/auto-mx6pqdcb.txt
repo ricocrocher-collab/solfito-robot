@@ -1,0 +1,83 @@
+e75|Các nốt trầm cho tay trái.
+e76|Fa đến Đô
+e77|Đô đến Đô
+e78|Cả hai khóa
+e79|Khóa nhạc thay đổi theo từng nốt: bạn hãy chú ý nhé.
+e80|Trên khuông nhạc
+e81|Toàn bộ bàn phím
+e82|Đọc tiết tấu
+e83|Gõ tiết tấu theo máy đếm nhịp.
+e84|Nghe chép tiết tấu
+e85|Nghe và tìm tiết tấu vừa được chơi.
+e86|Trầm hay bổng
+e87|Nốt thứ hai bổng hơn hay trầm hơn?
+e88|Quãng rộng
+e89|Quãng trung bình
+e90|Quãng hẹp
+e91|Quãng
+e92|Nhận biết khoảng cách giữa hai nốt.
+e93|Tất cả
+e94|Trưởng và thứ
+e95|Hợp âm
+e96|Trưởng, thứ... đến lượt bạn tìm rồi đấy.
+e97|Trưởng hay thứ
+e98|+ giảm
+e99|+ tăng
+e100|Nghe chép giai điệu
+e101|Nghe giai điệu và tìm bản nhạc đúng.
+e102|Gọi tên các quãng
+e103|Đếm các nốt ở giữa, tính cả hai nốt đó.
+e104|Quãng hai đến quãng năm
+e105|Đến quãng tám
+e159|Không áp dụng thuế GTGT, điều 293 B của CGI.
+e160|Đây là nốt gì?
+e161|Chú ý: khóa {}
+e162|Gõ tiết tấu này
+e163|Nghe đếm nhịp, sau đó gõ từng nốt: nhấn nút, nhấp chuột bất cứ đâu hoặc phím cách. Không gõ vào dấu lặng. Bạn có 2 lần thử.
+e164|nốt đen chấm dôi, nốt móc đơn
+e165|nốt đen chấm dôi
+e166|dấu lặng đen chấm dôi
+e167|nốt móc đơn chấm dôi, nốt móc kép
+e168|Bạn nghe thấy tiết tấu nào?
+e169|Tiếng đếm nhịp cho biết phách.
+e170|Lựa chọn {} : {}
+e171|tiết tấu được đánh dấu
+e172|Chủ âm
+e173|Bậc III
+e174|At âm
+e175|Cảm âm
+e176|Không có dấu hóa
+e177|{} dấu thăng{}
+e178|{} dấu giáng{}
+e179|nốt tròn
+e180|nốt trắng
+e181|nốt đen
+e182|nốt móc đơn
+e183|nốt móc kép
+e184|nốt trắng chấm dôi
+e185|nốt đen chấm dôi
+e186|Trưởng
+e187|Thứ tự nhiên
+e188|Thứ hòa thanh
+e189|Ngũ cung
+e190|Hợp âm bảy át
+e191|Hợp âm nửa giảm
+e192|Hợp âm bảy giảm
+e193|Nó kết thúc, giống như một dấu chấm hết.
+e194|Nó vẫn lơ lửng, giống như một dấu phẩy.
+e195|Dịu dàng, giống như tiếng « amen ».
+e196|Nó gây bất ngờ: chúng ta cứ ngỡ là đã kết thúc.
+e197|Dấu thăng và dấu giáng
+e198|Đọc các nốt có dấu hóa: Fa♯, Si♭, Đô♯…
+e199|Các dấu thăng
+e200|Các dấu giáng
+e201|Ở khóa Fa
+e202|Tìm phím đàn
+e203|Đọc nốt nhạc, rồi chơi nốt đó trên bàn phím piano.
+e204|Khóa Son
+e205|Khóa Fa
+e206|Đọc theo nhóm
+e207|Đọc nhiều nốt cùng lúc như một người chơi nhạc thực thụ.
+e208|Bước nhảy lớn
+e286|Chơi rất tốt!
+e287|Khá lắm, cố gắng thêm chút nữa nhé!
