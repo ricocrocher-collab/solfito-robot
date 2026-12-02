@@ -2968,8 +2968,14 @@
   "titre": "Le piano préféré de Chopin ? Une marque française",
   "legende": "Le piano préféré de Chopin ?\nChopin jouait surtout sur des pianos Pleyel, jusqu'à son dernier concert parisien (1848).\n#musique #anecdote #solfito #chopin #piano",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Frédéric Chopin », « Salle Pleyel »"
+  "fait": {
+   "youtube": "2026-12-02"
+  },
+  "source": "Wikipédia « Frédéric Chopin », « Salle Pleyel »",
+  "yt_trad": "2026-12-02",
+  "com": {
+   "youtube": "2026-12-02"
+  }
  },
  {
   "fichier": "videos/anecdote-011.mp4",
@@ -3034,12 +3040,15 @@
   "type": "noel",
   "prio": true,
   "fait": {
-   "youtube": "2026-12-02"
+   "youtube": "2026-12-02",
+   "facebook": "2026-12-02",
+   "instagram": "2026-12-02"
   },
   "source": "solfito: outils/video-hyperframes/noel-bonnet + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py",
   "yt_trad": "2026-12-02",
   "com": {
-   "youtube": "2026-12-02"
+   "youtube": "2026-12-02",
+   "facebook": "2026-12-02"
   }
  },
  {
