@@ -3037,7 +3037,10 @@
    "youtube": "2026-12-02"
   },
   "source": "solfito: outils/video-hyperframes/noel-bonnet + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py",
-  "yt_trad": "2026-12-02"
+  "yt_trad": "2026-12-02",
+  "com": {
+   "youtube": "2026-12-02"
+  }
  },
  {
   "fichier": "videos/noel-3-quiz.mp4",
