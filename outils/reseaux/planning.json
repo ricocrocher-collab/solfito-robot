@@ -3058,8 +3058,11 @@
   "legende": "Reconnais ce chant de Noël ? 🎄 Mi, mi, mi… Ta réponse en commentaire 👇 #noël #quizmusical #piano #solfège #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
   "type": "noel",
   "prio": true,
-  "fait": {},
-  "source": "solfito: outils/video-hyperframes/noel-quiz + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py"
+  "fait": {
+   "youtube": "2026-12-03"
+  },
+  "source": "solfito: outils/video-hyperframes/noel-quiz + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py",
+  "yt_trad": "2026-12-03"
  },
  {
   "fichier": "videos/anecdote-016.mp4",
