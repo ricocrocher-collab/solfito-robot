@@ -25,7 +25,9 @@ function garde(t, L) {
   if (s.length < 4 || NOTE.test(s) || /^(fran[cç]ais|portugu[eê]s|english|espa[nñ]ol|deutsch|italiano)$/i.test(s)) return null;   // noms des langues (sélecteur de langue)
   if (!/[a-zàâçéèêëîïôûùüœ]{3,}/i.test(s)) return null;
   if (['ja', 'ko', 'zh', 'ar'].includes(L) && /[؀-ۿ぀-ヿ㐀-鿿가-힯]/.test(t)) return null; // phrase déjà dans la langue (mélange : trop bruyant)
-  if (!FRANC.test(L === 'nl' ? t.replace(/(^|[\s(])(les|pas|bravo|mes|ton)(?=$|[\s,.!?:;)])/gi, '$1') : t)) return null;   // nl : les (leçon), pas, bravo… sont aussi néerlandais
+  // 3 déc. : « des » et « du » sont aussi allemands (Training des Tages, was du lernst), « et » est turc (Devam et)
+  const PAREIL = {nl: 'les|pas|bravo|mes|ton', de: 'des|du', tr: 'et'};
+  if (!FRANC.test(PAREIL[L] ? t.replace(new RegExp('(^|[\\s(])(' + PAREIL[L] + ')(?=$|[\\s,.!?:;)])', 'gi'), '$1') : t)) return null;   // nl : les (leçon), pas, bravo… sont aussi néerlandais
   return t.slice(0, 110);
 }
 const lance = (f, args, cwd, ms) => new Promise(res => {

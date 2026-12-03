@@ -172,4 +172,6 @@ jobs:
         run: |
           git -C ../src rev-parse HEAD > deploye.txt
           git config user.name "solfito-robot" && git config user.email "actions@users.noreply.github.com"
-          git add deploye.txt && git commit -qm "Site mis en ligne : $(cat deploye.txt | cut -c1-7)" && git push -q
+          git add deploye.txt && git commit -qm "Site mis en ligne : $(cat deploye.txt | cut -c1-7)"
+          # 3 déc. : un autre robot pousse parfois en même temps → on récupère sa modif puis on réessaie (le site est déjà en ligne de toute façon)
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done; exit 1
