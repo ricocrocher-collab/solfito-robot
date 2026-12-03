@@ -878,7 +878,9 @@
    "1 temps",
    "1 temps ½"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-03"
+  },
   "verif": {
    "ok": true,
    "note": 5,
@@ -890,7 +892,11 @@
    "modele": "kaggle-qwen2.5-vl-3b + whisper",
    "doute": true
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-03",
+  "com": {
+   "youtube": "2026-12-03"
+  }
  },
  {
   "fichier": "videos/v2-28.mp4",
@@ -3059,12 +3065,15 @@
   "type": "noel",
   "prio": true,
   "fait": {
-   "youtube": "2026-12-03"
+   "youtube": "2026-12-03",
+   "facebook": "2026-12-03",
+   "instagram": "2026-12-03"
   },
   "source": "solfito: outils/video-hyperframes/noel-quiz + voix Kaggle (kaggle-voix-noel.py) + mixer-voix-noel.py",
   "yt_trad": "2026-12-03",
   "com": {
-   "youtube": "2026-12-03"
+   "youtube": "2026-12-03",
+   "facebook": "2026-12-03"
   }
  },
  {
