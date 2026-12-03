@@ -156,7 +156,7 @@ if gsc and bucket:
                 print("Google Play : essai", b, r.status_code, r.text[:160].replace("\n", " "))
                 if r.ok: bucket = b; break
             if bucket == "?": raise RuntimeError("adresse des rapports introuvable (secret PLAY_BUCKET)")
-        mois = sorted({(auj - datetime.timedelta(days=k)).strftime("%Y%m") for k in (0, 35)})
+        mois = sorted({(auj - datetime.timedelta(days=k)).strftime("%Y%m") for k in range(0, 41)})   # 3 déc. : TOUS les mois des 40 derniers jours (avant : seulement aujourd'hui et J-35 → novembre sauté le 3 déc.)
         jours = {}
         for m in mois:
             for c in lire(f"stats/installs/installs_com.solfito.app_{m}_overview.csv"):
@@ -171,7 +171,7 @@ if gsc and bucket:
         for d, v in jours.items():
             if d >= (auj - datetime.timedelta(days=40)).isoformat():
                 ligne("android", "telechargements", v.pop("n"), v, jour=d)
-        print("Google Play : OK,", len(jours), "jours")
+        print("Google Play : OK,", len(jours), "jours", "mois lus :", mois, "dernier jour :", max(jours) if jours else "-")
     except Exception as e: print("Google Play : impossible", e)
 elif gsc: print("Google Play : secret PLAY_BUCKET absent (installations Android sautées)")
 
