@@ -923,7 +923,10 @@
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
   "voix": "benjamin-26s-un-seul-coup",
-  "yt_trad": "2026-12-04"
+  "yt_trad": "2026-12-04",
+  "com": {
+   "youtube": "2026-12-04"
+  }
  },
  {
   "fichier": "videos/tuto-15.mp4",
