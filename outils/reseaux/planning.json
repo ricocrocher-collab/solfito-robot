@@ -408,12 +408,15 @@
   "legende": "Menuet en sol (Petzold / Bach). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
   "fait": {
-   "youtube": "2026-11-22"
+   "youtube": "2026-11-22",
+   "facebook": "2026-12-05",
+   "instagram": "2026-12-05"
   },
   "source": "Menuet en sol — Petzold / Bach (domaine public)",
   "yt_trad": "2026-11-22",
   "com": {
-   "youtube": "2026-11-22"
+   "youtube": "2026-11-22",
+   "facebook": "2026-12-05"
   }
  },
  {
@@ -956,7 +959,9 @@
    "↑",
    "↓"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-05"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -971,7 +976,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-05",
+  "com": {
+   "youtube": "2026-12-05"
+  }
  },
  {
   "fichier": "videos/v2-30.mp4",
