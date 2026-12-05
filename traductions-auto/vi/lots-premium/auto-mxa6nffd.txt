@@ -1,0 +1,1583 @@
+p1|giảm
+p2|Rất êm
+p3|Êm
+p4|Êm vừa
+p5|Mạnh vừa
+p6|Mạnh
+p7|Rất mạnh
+p8|Crescendo
+p9|Mạnh dần lên
+p10|Decrescendo
+p11|Nhỏ dần đi
+p12|Largo
+p13|Rất chậm và rộng rãi
+p14|Adagio
+p15|Andante
+p16|Thong thả, theo nhịp bước đi
+p17|Moderato
+p18|Allegro
+p19|Nhanh và vui tươi
+p20|Presto
+p21|Rất nhanh
+p22|Accelerando
+p23|Nhanh dần lên
+p24|Ritardando
+p25|Chậm dần lại
+p26|Trở lại nhịp độ ban đầu
+p27|Legato
+p28|Chơi các nốt liền tiếng, không ngắt quãng
+p29|Staccato
+p30|Chơi các nốt nảy, ngắt rời
+p31|Dấu mắt ngỗng
+p32|Ngân dài nốt nhạc bao lâu tùy ý
+p33|Quay lại từ đầu
+p34|Fine
+p35|Kết thúc bản nhạc
+p36|Dấu nhắc lại
+p37|Lặp lại đoạn nhạc
+p38|Dấu nhấn
+p39|Chơi nốt này mạnh hơn các nốt khác
+p40|Coda
+p41|Đoạn kết của bản nhạc
+p42|Dấu nối
+p43|Cộng trường độ của hai nốt nhạc giống nhau
+p44|Nốt thứ hai thì…
+p45|Cao hơn ⬆
+p46|Trầm hơn ⬇
+p47|cao hơn
+p48|trầm hơn
+p49|Đây là quãng gì?
+p50|Hai nốt được chơi nối tiếp nhau, rồi vang lên cùng lúc.
+p51|Hợp âm này là…
+p52|Bạn nghe thấy giai điệu nào?
+p53|bản nhạc được đánh dấu
+p54|Đây là hợp âm gì?
+p56|Giọng thứ của hóa biểu này là gì?
+p57|Giọng trưởng của hóa biểu này là gì?
+p58|“{}” có nghĩa là gì?
+p59|¼ phách
+p60|Hình nốt
+p61|Nốt này tên là gì?
+p62|Chú ý: khóa Fa
+p63|Hãy nhìn kỹ dấu hóa đứng trước nốt nhạc.
+p64|Tìm nốt này trên đàn piano
+p65|Đúng cao độ nhé: dấu chấm ● đánh dấu nốt Đô giữa.
+p66|Khóa {}.
+p67|(nốt Đô giữa)
+p68|(dưới nốt Đô giữa)
+p69|(trên nốt Đô giữa)
+p70|Đọc thật nhanh các nốt này nhé
+p71|Từ trái sang phải.
+p72|{} bằng bao nhiêu {}?
+p73|Nốt này ngân dài bao nhiêu phách?
+p74|Trong một ô nhịp mà nốt đen bằng 1 phách.
+p75|Số chỉ nhịp nào phù hợp với ô nhịp này?
+p76|Hãy đếm phách: một nốt đen = 1 phách.
+p77|Largo · rất chậm
+p78|Presto · rất nhanh
+p79|Máy đếm nhịp đang gõ ở nhịp độ nào?
+p80|{} (khoảng {} mỗi nốt đen)
+p81|Bạn nghe thấy gam nào?
+p82|Hãy lắng nghe màu sắc: tươi sáng, u tối, phương Đông…
+p83|gam
+p84|Bạn nghe thấy nốt nào sau hợp âm?
+p85|Hợp âm Đô trưởng làm chuẩn, sau đó một nốt trong gam sẽ vang lên.
+p86|Bạn nghe thấy hợp âm bảy nào?
+p87|Bạn nghe thấy quãng nào?
+p88|Hai nốt được chơi cùng lúc, hai lần.
+p89|Khúc kết nào khép lại câu nhạc này?
+p90|Ba hợp âm: mở đầu, rồi đến hai hợp âm của khúc kết.
+p91|Thể gốc
+p92|Hợp âm có thể bị đảo: hãy tìm nốt gốc bằng cách xếp chồng các quãng ba.
+p93|Hợp âm này đang ở thể nào?
+p94|Hợp âm {} {}.
+p95|Giọng {} song song của {} là gì?
+p96|Giọng thứ song song thấp hơn một quãng ba thứ, và có cùng hóa biểu.
+p97|Giọng trưởng song song cao hơn một quãng ba thứ, và có cùng hóa biểu.
+p98|Bậc thứ {} của một gam tên là gì?
+p99|{} của {} là gì?
+p100|Đó là bậc {} của gam.
+p101|{} {} ở hóa biểu là gì?
+p102|Thứ tự các dấu thăng: Fa Đô Son Rê La Mi Si.
+p103|Thứ tự các dấu giáng: Si Mi La Rê Son Đô Fa.
+p104|Hóa biểu của {} có bao nhiêu dấu hóa?
+p105|không có dấu hóa nào
+p106|Giọng trưởng nào có {} ở hóa biểu?
+p107|Bí quyết để đọc nhanh là gì?
+p108|Không ai nhớ thuộc lòng vị trí của từng nốt nhạc đâu. Những người đọc nhạc giỏi làm đơn giản hơn: họ bắt đầu từ một nốt mà họ biết <0>chắc chắn</0>, rồi đếm lên hoặc xuống một hai bậc xung quanh. Nốt chắc chắn này được gọi là một <1>điểm mốc</1>.
+p109|Cũng giống như trong thành phố vậy: bạn không biết hết mọi con đường, nhưng bạn biết nhà ga ở đâu. Từ nhà ga, bạn sẽ tìm ra đường đi của mình.
+p110|Ba điểm mốc ở khóa Son
+p111|Nốt <0>Son</0>, trên dòng kẻ thứ 2: đó là nơi khóa Son cuộn tròn.
+p112|Nốt <0>Đô giữa</0>, trên dòng kẻ phụ nhỏ bên dưới khuông nhạc.
+p113|Nốt <0>Đô cao</0>, ở khe thứ 3 (khe thứ 3 tính từ dưới lên).
+p114|Ba điểm mốc ở khóa Fa
+p115|Nốt <0>Fa</0>, trên dòng kẻ thứ 4, nằm giữa hai dấu chấm của khóa Fa.
+p116|Nốt <0>Son trầm</0>, trên dòng kẻ thứ 1 (dòng kẻ dưới cùng).
+p117|Nốt <0>Đô giữa</0>, trên dòng kẻ phụ nhỏ bên trên khuông nhạc.
+p118|Phương pháp 3 bước
+p119|Tìm điểm mốc gần nốt nhạc đó nhất.
+p120|Đếm các bậc: mỗi dòng kẻ và mỗi khe là một nốt nhạc.
+p121|Đọc to tên nốt, rồi kiểm tra lại bằng cách nghe ví dụ.
+p122|<0>Mẹo:</0> theo thời gian, các nốt nằm cạnh điểm mốc cũng sẽ trở thành điểm mốc mới. Bạn sẽ càng đếm ít đi và đọc càng ngày càng nhanh hơn.
+p123|<0>Bẫy nhỏ:</0> đếm "từ dòng kẻ sang dòng kẻ" sẽ làm nhảy cóc mất một nốt. Chúng ta luôn đi theo thứ tự: dòng kẻ, khe, dòng kẻ, khe…
+p124|<0>Ghi nhớ:</0> ở khóa Son, nốt Son nằm trên dòng kẻ thứ 2; ở khóa Fa, nốt Fa nằm trên dòng kẻ thứ 4. Hãy bắt đầu từ điểm mốc gần nhất rồi đếm các bậc.
+p125|Trước tiên hãy tìm nốt Son, rồi đếm các bậc xung quanh.
+p126|Khóa Fa: nốt Fa (dòng kẻ thứ 4), nốt Son trầm (dòng kẻ thứ 1), nốt Đô giữa, rồi đếm xung quanh.
+p127|Ở khóa Son, nốt nhạc nào nằm trên dòng kẻ thứ 2, nơi khóa cuộn tròn?
+p128|Khóa Son "chỉ vào" nốt Son trên dòng kẻ thứ 2: đây chính là điểm mốc đầu tiên của bạn.
+p129|Trên dòng kẻ, hay giữa hai dòng kẻ?
+p130|Một nốt nhạc chỉ có hai vị trí có thể trên khuông nhạc:
+p131|<0>trên một dòng kẻ</0>: dòng kẻ đi qua giữa nốt tròn, giống như xiên que thịt;
+p132|<0>ở trong một khe</0>: nốt tròn nằm gọn trong khoảng cách giữa hai dòng kẻ.
+p133|Quan sát chi tiết này đầu tiên sẽ giúp bạn tránh được một nửa số lỗi đọc nốt. Mắt nhìn vào là bạn đã biết ngay phải tìm trong "nhóm" nào.
+p134|Hai nhóm nốt của khóa Son
+p135|Các <0>dòng kẻ</0>, từ dưới lên trên: <1>Mi, Son, Si, Rê, Fa</1>.
+p136|Các <0>khe</0>, từ dưới lên trên: <1>Fa, La, Đô, Mi</1>.
+p137|Thay vì phải tìm giữa 7 cái tên, bạn chỉ cần chọn giữa 4 hoặc 5 nốt thôi. Dễ hơn rất nhiều!
+p138|Một quy tắc không bao giờ đổi
+p139|Hai nốt liền nhau, như Mi và Fa, luôn có <0>một nốt trên dòng kẻ, nốt kia ở trong khe</0>. Và hai nốt nằm trên hai dòng kẻ liền kề sẽ cách nhau một quãng ba: có một nốt ở giữa chúng.
+p140|<0>Mẹo:</0> các nốt ở khe của khóa Son tạo thành cụm từ "FA-LA-ĐÔ-MI". Cực kỳ dễ nhớ!
+p141|<0>Đến lượt bạn:</0> trong ví dụ, hãy chỉ nói "dòng kẻ" hoặc "khe" cho từng nốt. Sau đó mới gọi tên các nốt nhé.
+p142|<0>Ghi nhớ:</0> ở khóa Son, các dòng kẻ là Mi, Son, Si, Rê, Fa và các khe là Fa, La, Đô, Mi, luôn tính từ dưới lên trên.
+p143|Chỉ cần quan sát vị trí: dòng kẻ, khe, dòng kẻ, khe…
+p144|Tất cả đều trên dòng kẻ: Mi, Son, Si, Rê, Fa.
+p145|Tất cả đều ở trong khe: Fa, La, Đô, Mi.
+p146|Ở khóa Son, những nốt nào nằm trong các khe?
+p147|Fa, La, Đô, Mi
+p148|Mi, Son, Si, Rê
+p149|Đô, Rê, Mi, Fa
+p150|Bốn khe tạo thành Fa, La, Đô, Mi, từ dưới lên trên.
+p151|Các nốt đi liền nhau
+p152|Các nốt <0>liền bậc</0> là những nốt đi liền nhau mà không bỏ qua nốt nào: Đô, Rê, Mi, hoặc Son, Fa, Mi. Trên khuông nhạc, chúng đi từ một dòng kẻ sang ngay khe bên cạnh, giống như bạn bước từng bậc cầu thang vậy.
+p153|Tin vui là: phần lớn giai điệu đều chuyển động theo cách này. Nếu bạn đọc được chúng, bạn đã đọc được phần lớn các bài hát rồi đấy.
+p154|Phương pháp: nhìn theo hướng đi thay vì từng nốt
+p155|Hãy đọc kỹ nốt <0>đầu tiên</0>, dùng điểm mốc nếu cần.
+p156|Với các nốt tiếp theo, bạn chỉ cần nhìn <0>hướng đi</0>: nốt đang đi lên hay đi xuống một bậc?
+p157|Đọc tên nốt theo hướng đó: Đô, Rê, Mi… khi đi lên, Mi, Rê, Đô… khi đi xuống.
+p158|Bạn không cần phải "giải mã" từng nốt nữa: bạn chỉ việc lần theo con đường, giống như đi trên một lối mòn.
+p159|<0>Mẹo:</0> đọc theo hướng đi thay vì từng nốt giúp tiết kiệm rất nhiều thời gian. Đó chính là bí quyết của những người đọc nhạc nhanh.
+p160|<0>Bẫy nhỏ:</0> sau một đoạn đi lên dài, đôi khi chúng ta quên đi lùi lại theo thứ tự ngược. Sau nốt Son, khi đi xuống sẽ là Fa, Mi… chứ không phải La, Si đâu nhé.
+p161|<0>Ghi nhớ:</0> các nốt liền bậc di chuyển từng bước một. Đọc nốt đầu tiên rồi đi theo hướng: Mi, Fa, Son, La khi bước lên ba bậc.
+p162|Bắt đầu từ tên nốt đầu tiên và tiến thêm một bậc ở mỗi nốt.
+p163|Đi xuống rồi lại đi lên, từng bước từng bước.
+p164|Một giai điệu bắt đầu từ nốt Mi và đi lên ba bậc liền kề. Giai điệu sẽ đến nốt nào?
+p165|Mi → Fa → Son → La: ba bậc đi lên.
+p166|Một bước nhảy nhỏ: quãng ba
+p167|Khi một giai điệu nhảy cóc <0>chỉ một nốt</0>, bước nhảy này được gọi là một <1>quãng ba</1>. Ví dụ Đô-Mi (bỏ qua Rê), Rê-Fa (bỏ qua Mi), hoặc Mi-Son (bỏ qua Fa).
+p168|Tại sao lại gọi là "quãng ba"? Vì bạn đếm được tất cả ba nốt, tính cả hai nốt đầu cuối: Đô, Rê, Mi.
+p169|Nhận biết ngay trong nháy mắt
+p170|Trên khuông nhạc, quãng ba rất dễ nhận biết:
+p171|từ <0>dòng kẻ</0> đến dòng kẻ ngay phía trên (hoặc phía dưới);
+p172|hoặc từ <0>khe</0> đến khe ngay phía trên (hoặc phía dưới).
+p173|Hai nốt vì vậy thuộc cùng một "nhóm": cả hai đều trên dòng kẻ, hoặc cả hai đều ở trong khe.
+p174|Các hợp âm, như Đô-Mi-Son, được tạo thành từ các quãng ba xếp chồng lên nhau. Bạn sẽ bắt gặp mẫu này ở khắp nơi: trong giai điệu, phần đệm và các hợp âm rải.
+p175|<0>Mẹo:</0> để tìm quãng ba, hãy nhảy cóc một tên nốt trong đầu: Đô (Rê) Mi, Rê (Mi) Fa, Mi (Fa) Son.
+p176|<0>Đến lượt bạn:</0> trong ví dụ, hãy tìm các nốt đều nằm trên dòng kẻ. Mỗi bước nhảy là một quãng ba.
+p177|<0>Ghi nhớ:</0> một quãng ba nhảy cóc qua một nốt (Rê, rồi đến Fa). Trên khuông nhạc, quãng ba đi từ dòng kẻ này sang dòng kẻ khác, hoặc từ khe này sang khe khác.
+p178|Từ dòng sang dòng hoặc từ khe sang khe: hãy nghĩ ngay đến "quãng ba".
+p179|Đô, Mi, Son, Si: toàn là quãng ba, hết dòng này sang dòng khác.
+p180|Nốt nào nằm ở quãng ba phía trên nốt Rê?
+p181|Rê (Mi) Fa: chúng ta nhảy cóc một nốt.
+p182|Những bước nhảy lớn hơn
+p183|Sau quãng ba là hai bước nhảy rộng hơn, rất phổ biến trong âm nhạc:
+p184|<0>quãng tư</0>: từ Đô đến Fa, chúng ta đếm được 4 nốt (Đô, Rê, Mi, Fa);
+p185|<0>quãng năm</0>: từ Đô đến Son, chúng ta đếm được 5 nốt (Đô, Rê, Mi, Fa, Son).
+p186|Tên gọi luôn bắt nguồn từ số lượng nốt, tính cả hai nốt đầu cuối.
+p187|Nhận biết chúng trên khuông nhạc
+p188|<0>Quãng tư</0>: một nốt nằm trên dòng kẻ và nốt kia nằm trong khe (hoặc ngược lại), với <1>chỉ một dòng kẻ</1> ở giữa. Ví dụ: từ dòng kẻ thứ 1 đến khe thứ 2.
+p189|<0>Quãng năm</0>: cả hai nốt thuộc cùng một nhóm, và có <1>nguyên một dòng kẻ hoặc một khe</1> ở giữa chúng. Ví dụ: từ dòng kẻ thứ 1 đến dòng kẻ thứ 3.
+p190|Nghe bằng tai
+p191|Quãng năm nghe rất ổn định, hơi "rỗng" một chút, giống như một tiếng gọi. Đó là bước nhảy ở đầu bài <0>Ah ! vous dirai-je maman</0>: Đô, Đô, <1>Son</1>, Son.
+p192|Quãng tư nghe căng hơn, giống như một câu hỏi. Hãy lắng nghe cả hai trong ví dụ bên dưới nhé.
+p193|<0>Mẹo:</0> nếu chưa chắc, hãy đếm các nốt tính cả hai nốt đầu cuối: Đô-Rê-Mi-Fa = 4 nốt = quãng tư; Đô-Rê-Mi-Fa-Son = 5 nốt = quãng năm.
+p194|<0>Ghi nhớ:</0> quãng tư = 4 nốt (Đô-Fa), quãng năm = 5 nốt (Đô-Son). Luôn đếm cả hai nốt đầu cuối.
+p195|Hãy chuẩn bị cho bước nhảy trước khi chạm tới nốt tiếp theo.
+p196|Từ Đô đến Son đếm được bao nhiêu nốt, tính cả hai nốt này?
+p197|5: đó là một quãng năm
+p198|4: đó là một quãng bốn
+p199|3: đó là một quãng ba
+p200|Đô, Rê, Mi, Fa, Son: 5 nốt nhạc, tức là một quãng năm.
+p201|Khi khuông nhạc không còn đủ chỗ
+p202|Khuông nhạc chỉ có 5 dòng kẻ. Để viết các nốt trầm hơn hoặc cao hơn, người ta thêm các <0>dòng kẻ nhỏ</0> ngay tại nốt đó, ở phía trên hoặc phía dưới. Đó chính là các <1>dòng kẻ phụ</1>.
+p203|Tin vui là: chúng mình đọc chúng y như trên khuông nhạc. Dòng kẻ, khe, dòng kẻ… Khuông nhạc cứ thế nối tiếp, như một chiếc cầu thang dẫn ra ngoài nhà.
+p204|Dưới khuông nhạc (khóa Son)
+p205|<0>Rê</0>: ngay dưới dòng kẻ thứ 1;
+p206|<0>Đô</0>: trên dòng kẻ phụ thứ 1 (đó là nốt Đô giữa của đàn piano);
+p207|<0>Si</0>: ngay dưới dòng kẻ phụ này;
+p208|<0>La</0>: trên dòng kẻ phụ thứ 2.
+p209|<0>Son</0>: ngay trên dòng kẻ thứ 5;
+p210|<0>La</0>: trên dòng kẻ phụ thứ 1;
+p211|<0>Si</0>: ngay trên dòng kẻ phụ này;
+p212|<0>Đô</0>: trên dòng kẻ phụ thứ 2.
+p213|<0>Mẹo nhỏ:</0> bạn chỉ cần nhớ các nốt <1>nằm trên</1> các dòng kẻ phụ thôi. Ở dưới: Đô rồi đến La. Ở trên: La rồi đến Đô. Thật đối xứng, y như soi gương vậy!
+p214|<0>Cạm bẫy:</0> đếm các dòng kẻ phụ quá nhanh. Bạn hãy đặt ngón tay lên từng dòng một nhé.
+p215|<0>Ghi nhớ:</0> ở khóa Son, dòng kẻ phụ ngay dưới khuông nhạc mang nốt Đô giữa. Các dòng kẻ phụ được đọc y như trên khuông nhạc.
+p216|Đừng đổi quy luật nhé: khuông nhạc vẫn tiếp tục vượt ra ngoài năm dòng kẻ.
+p217|Ở dưới: Đô (1 dòng) và La (2 dòng). Ở trên: La (1 dòng) và Đô (2 dòng).
+p218|Ở khóa Son, nốt nào nằm trên dòng kẻ phụ ngay dưới khuông nhạc?
+p219|Đó là nốt Đô giữa của đàn piano.
+p220|Ý tưởng tương tự ở khóa Fa
+p221|Ở khóa Fa cũng vậy, người ta thêm các dòng kẻ nhỏ ở phía trên và phía dưới khuông nhạc. Chúng cũng được đọc theo cùng một cách: dòng kẻ, khe, dòng kẻ…
+p222|Nhắc lại: ở khóa Fa, 5 dòng kẻ từ dưới lên trên là <0>Son, Si, Rê, Fa, La</0>. Các dòng kẻ phụ chỉ đơn giản là đi tiếp con đường này.
+p223|<0>Đô</0> trên dòng kẻ phụ thứ 1: đó là nốt <1>Đô giữa</1>;
+p224|<0>Mi</0> trên dòng kẻ phụ thứ 2.
+p225|Ở phía dưới khuông nhạc
+p226|<0>Mi</0> trên dòng kẻ phụ thứ 1;
+p227|<0>Đô</0> trên dòng kẻ phụ thứ 2, một nốt Đô rất trầm.
+p228|Cùng một nốt Đô, hai cách viết
+p229|Nốt Đô giữa mang <0>cùng một âm thanh</0> ở cả hai khóa. Ở khóa Fa, nốt này được viết ở phía trên khuông nhạc; còn ở khóa Son, ở phía dưới. Đó chính là "chiếc cầu nối" giữa tay trái và tay phải.
+p230|<0>Mẹo nhỏ:</0> để đọc một dòng kẻ phụ, bạn hãy xuất phát từ dòng kẻ cuối cùng của khuông nhạc và tiếp tục con đường của các quãng ba: sau La (dòng thứ 5) là Đô, rồi đến Mi.
+p231|<0>Ghi nhớ:</0> ở khóa Fa, dòng kẻ phụ thứ 1 phía trên khuông nhạc mang nốt Đô giữa, giống hệt nốt ở dưới khuông nhạc khóa Son.
+p232|Trước tiên, hãy tìm lại nốt Fa mốc chuẩn của khóa Fa.
+p233|Ở trên: Đô rồi đến Mi. Ở dưới: Mi rồi đến Đô.
+p234|Ở khóa Fa, nốt nào nằm trên dòng kẻ phụ thứ 1 phía trên khuông nhạc?
+p235|Đô (nốt Đô giữa)
+p236|Đó chính là nốt Đô giữa giống như dưới khuông nhạc khóa Son.
+p237|Một nốt nhạc kết nối cả hai tay
+p238|Trên bản nhạc piano có hai khuông nhạc: <0>khóa Son</0> ở trên (thường dành cho tay phải) và <1>khóa Fa</1> ở dưới (dành cho tay trái). Ở giữa hai khuông nhạc, có một nốt đóng vai trò kết nối: nốt <2>Đô giữa</2>.
+p239|Trên bàn phím, đó là nốt Đô nằm ở khoảng chính giữa, ngay trước mặt bạn khi bạn ngồi ngay ngắn.
+p240|Nốt này được viết ở đâu?
+p241|Ở <0>khóa Son</0>, nốt này nằm ở <1>dưới</1> khuông nhạc, trên một dòng kẻ phụ.
+p242|Ở <0>khóa Fa</0>, nốt này nằm ở <1>trên</1> khuông nhạc, trên một dòng kẻ phụ.
+p243|Hai cách viết khác nhau, nhưng lại là <0>cùng một âm thanh</0>: cùng một phím đàn piano.
+p244|Một cánh cửa giữa hai căn phòng
+p245|Hãy tưởng tượng nốt Đô giữa như một cánh cửa nối hai căn phòng. Mọi nốt ở phía trên thường được đọc ở khóa Son, mọi nốt ở phía dưới thường được đọc ở khóa Fa. Khi một giai điệu chuyển từ khuông nhạc này sang khuông nhạc kia, nó sẽ đi qua cánh cửa này.
+p246|<0>Đến lượt bạn:</0> hãy nghe hai ví dụ. Cả hai khuông nhạc đều chơi chính xác cùng những âm thanh quanh nốt Đô giữa.
+p247|<0>Ghi nhớ:</0> nốt Đô giữa được viết ở phía trên khuông nhạc trong khóa Fa và ở phía dưới trong khóa Son. Đó là cùng một âm thanh.
+p248|Hãy tưởng tượng nốt Đô giữa ở khoảng giữa hai khuông nhạc.
+p249|Khóa Son: La, Si, Đô, Rê, Mi quanh nốt Đô giữa.
+p250|Khóa Fa: cùng những âm thanh đó, được viết ở phía trên khuông nhạc.
+p251|Nốt Đô giữa được viết ở đâu trong khóa Fa?
+p252|Trên một dòng kẻ phụ phía trên khuông nhạc
+p253|Trên dòng kẻ thứ 4
+p254|Dưới khuông nhạc
+p255|Ở phía trên trong khóa Fa, ở phía dưới trong khóa Son.
+p256|Khóa nhạc có thể đổi giữa chừng
+p257|Trên một bản nhạc thực tế, khóa nhạc có thể <0>thay đổi ở giữa một dòng</0>. Khi đó, một khóa nhạc nhỏ sẽ xuất hiện trên khuông nhạc, và kể từ đó, mọi nốt nhạc đều được đọc theo khóa mới này.
+p258|Tại sao ư? Để tránh phải viết các nốt có quá nhiều dòng kẻ phụ khó đọc.
+p259|Cách để bạn không bị nhầm lẫn
+p260|Trước khi chơi, hãy lướt mắt nhìn dòng nhạc để nhận ra các <0>chuyển đổi khóa nhạc</0>.
+p261|Mỗi lần đổi khóa, hãy tìm lại điểm mốc: nốt <0>Son</0> trên dòng kẻ thứ 2 ở khóa Son, nốt <1>Fa</1> trên dòng kẻ thứ 4 ở khóa Fa.
+p262|Đừng bao giờ đọc một nốt "theo thói quen": cùng một vị trí nhưng lại không cùng tên ở hai khóa khác nhau.
+p263|Cùng vị trí, khác tên gọi
+p264|Giống như một ngôi nhà được đổi số tầng: tầng 2 vẫn ở nguyên chỗ đó, nhưng không còn mang tên cũ nữa. Hãy luôn nhìn khóa nhạc trước khi đọc nhé.
+p265|<0>Cạm bẫy:</0> nốt nằm trên dòng kẻ thứ 2 có tên là <1>Son</1> ở khóa Son… nhưng lại là <2>Si</2> ở khóa Fa.
+p266|<0>Ghi nhớ:</0> khóa nhạc trước, nốt nhạc sau. Ở khóa Fa, dòng kẻ thứ 2 là Si; ở khóa Son, đó là Son.
+p267|Khóa nhạc trước, nốt nhạc sau.
+p268|Khóa Fa: các dòng kẻ thứ 2, thứ 3 và thứ 4 = Si, Rê, Fa.
+p269|Khóa Son: cùng những dòng kẻ đó = Son, Si, Rê.
+p270|Nốt nào nằm trên dòng kẻ thứ 2 ở khóa Fa?
+p271|Các dòng kẻ của khóa Fa: Son, Si, Rê, Fa, La. Dòng thứ 2 là Si.
+p272|Đếm từng dòng kẻ từ dưới lên cũng được, nhưng sẽ chậm. Để đọc nhanh hơn, bạn hãy ghi nhớ các dòng kẻ và các khe <0>theo từng nhóm nhỏ</0>, như một danh sách mua sắm mà bạn thuộc lòng.
+p273|Bốn nhóm cần biết
+p274|Khóa Son, các dòng kẻ: <0>Mi, Son, Si, Rê, Fa</0>.
+p275|Khóa Son, các khe: <0>Fa, La, Đô, Mi</0>.
+p276|Khóa Fa, các dòng kẻ: <0>Son, Si, Rê, Fa, La</0>.
+p277|Khóa Fa, các khe: <0>La, Đô, Mi, Son</0>.
+p278|Trong mỗi nhóm, ta cách một nốt mỗi lần: đó là các quãng ba.
+p279|Hai câu hỏi nhanh
+p280|Khi thấy một nốt nhạc, bạn hãy tự hỏi hai câu này:
+p281|"Dòng kẻ hay khe?"
+p282|"Thứ mấy, tính từ dưới lên?"
+p283|Bạn chỉ cần chọn giữa 4 hoặc 5 tên gọi, thay vì phải đếm tất cả.
+p284|<0>Mẹo nhỏ:</0> hãy nghĩ ra một câu ngắn cho mỗi nhóm. Ví dụ, với <1>Mi Son Si Rê Fa</1>: "<2>M</2>ẹ <3>S</3>ang <4>S</4>ông <5>R</5>ước <6>F</6>a".
+p285|<0>Ghi nhớ:</0> ở khóa Fa, các dòng kẻ từ dưới lên trên là Son, Si, Rê, Fa, La. Bạn hãy học thuộc từng nhóm để đọc nốt mà không cần đếm nhé.
+p286|Hãy thử gọi tên nốt nhạc trước khi đếm các vị trí.
+p287|Khóa Fa, năm dòng kẻ: Son, Si, Rê, Fa, La.
+p288|Khóa Fa, các khe: La, Đô, Mi, Son.
+p289|Những nốt nào nằm trên các dòng kẻ của khóa Fa, từ dưới lên trên?
+p290|Son, Si, Rê, Fa, La
+p291|Mi, Son, Si, Rê, Fa
+p292|La, Đô, Mi, Son, Si
+p293|Son Si Rê Fa La: năm nốt cách nhau bằng các quãng ba.
+p294|Gam nhạc giống như một chiếc cầu thang
+p295|Một <0>gam</0> là một chuỗi các nốt nhạc nối tiếp nhau, từng bậc từng bậc, trên trọn vẹn một quãng tám. Gam nổi tiếng nhất là gam Đô: <1>Đô, Rê, Mi, Fa, Son, La, Si, Đô</1>.
+p296|Trên khuông nhạc, gam tạo thành một đường <0>chéo</0> rất đều đặn: dòng kẻ, khe, dòng kẻ, khe… như một chiếc cầu thang nhìn từ một bên.
+p297|Đọc cả một đoạn nhạc chỉ trong một cái nhìn
+p298|Khi nhận ra hình đường chéo này, bạn không cần phải đọc từng nốt đâu. Chỉ cần đọc:
+p299|nốt <0>đầu tiên</0>;
+p300|nốt <0>cuối cùng</0>;
+p301|rồi điền tiếp đường đi ở giữa theo thứ tự.
+p302|Giống như khi đọc từ "xin chào" vậy: bạn không cần đánh vần từng chữ cái, mà nhận ra ngay hình dáng của từ.
+p303|Cùng một tên ở đầu và cuối
+p304|Một gam gồm có <0>tám nốt nhạc</0>. Nốt cuối cùng mang cùng tên với nốt đầu tiên, cao hơn một quãng tám (hoặc thấp hơn nếu gam đi xuống).
+p305|<0>Mẹo nhỏ:</0> tám nốt của một gam trải dài đúng một quãng tám. Nếu gam bắt đầu bằng nốt Son, nó sẽ kết thúc bằng nốt Son.
+p306|<0>Đến lượt bạn:</0> hãy nghe gam đi xuống trong ví dụ. Nhận biết thời điểm nốt quay lại dòng kẻ Mi nhé.
+p307|<0>Ghi nhớ:</0> một gam đi lên hoặc đi xuống từng bậc một qua một quãng tám: gam bắt đầu và kết thúc bằng cùng một tên nốt nhạc.
+p308|Hãy nhìn vào chuyển động tổng thể thay vì từng nốt nhạc riêng lẻ.
+p309|Gam Đô đi xuống: một đường chéo đều đặn.
+p310|Một gam bắt đầu từ nốt Son và đi lên một quãng tám. Gam kết thúc ở nốt nào?
+p311|Cao hơn một quãng tám, ta gặp lại cùng một tên nốt: Son.
+p312|Âm nhạc rất thích lặp lại
+p313|Các giai điệu có rất nhiều chỗ <0>lặp lại</0>. Đây là tin rất vui: những gì bạn đã đọc một lần thì không cần phải đọc lại nữa.
+p314|Có hai kiểu lặp lại:
+p315|<0>nốt lặp lại</0>: cùng một nốt được chơi liên tiếp nhiều lần ở cùng cao độ;
+p316|<0>mô-típ lặp lại</0>: một nhóm nốt nhỏ lặp lại, đôi khi cao hơn hoặc thấp hơn một chút. Ta gọi đó là một <1>bước chuyển</1> (hay chuỗi mô phỏng).
+p317|Tận dụng điều đó như thế nào
+p318|<0>Nốt lặp lại</0>: cùng vị trí trên khuông nhạc nên cùng tên. Không cần phải đọc lại!
+p319|<0>Mô-típ lặp lại</0>: chỉ cần đọc <1>nốt đầu tiên</1> của mô-típ mới. Phần còn lại đi theo cùng một hình dáng.
+p320|Ví dụ: nếu mô-típ Đô-Rê-Mi lặp lại cao hơn một bậc, mỗi nốt sẽ tăng lên một bậc: ta đọc là Rê-Mi-Fa.
+p321|Trong những bài hát bạn đã biết
+p322|<0>Frère Jacques</0> lặp lại mỗi câu hai lần: "Frère Jacques, frère Jacques…". Đọc xong câu đầu tiên rồi thì câu thứ hai được "miễn phí" luôn!
+p323|<0>Mẹo nhỏ:</0> trước khi chơi, hãy khoanh tròn trong đầu các mô-típ lặp lại. Bạn sẽ thấy bản nhạc ngắn hơn nhiều so với vẻ ngoài của nó đấy.
+p324|<0>Ghi nhớ:</0> cùng vị trí = cùng nốt nhạc. Một mô-típ lặp lại cao hơn một bậc sẽ được đọc bằng cách nâng mỗi nốt lên một bậc.
+p325|Cùng vị trí = cùng nốt nhạc.
+p326|Mô-típ Đô-Rê-Mi-Đô tăng lên một bậc mỗi lần.
+p327|Một mô-típ Đô-Rê-Mi được lặp lại cao hơn một bậc. Ta đọc là gì?
+p328|Rê-Mi-Fa
+p329|Đô-Rê-Mi
+p330|Mỗi nốt tăng lên một bậc: Rê, Mi, Fa.
+p331|Các ký hiệu nhỏ trước nốt nhạc
+p332|Đôi khi, một ký hiệu nhỏ được vẽ ngay <0>trước</0> một nốt nhạc, trên cùng dòng kẻ hoặc trong cùng khe. Đó là một <1>dấu hóa</1>: nó làm thay đổi cao độ của nốt một chút.
+p333|<0>Dấu thăng ♯</0> nâng nốt nhạc lên nửa cung. Fa♯ chính là phím đen ngay bên phải phím Fa.
+p334|<0>Dấu giáng ♭</0> hạ nốt nhạc xuống nửa cung. Si♭ chính là phím đen ngay bên trái phím Si.
+p335|<0>Dấu bình ♮</0> hủy bỏ dấu hóa: nốt nhạc trở lại bình thường.
+p336|Nửa cung là bước đi ngắn nhất có thể trên đàn piano: từ một phím sang phím ngay cạnh nó, dù là phím đen hay phím trắng.
+p337|Tác dụng kéo dài bao lâu?
+p338|Một dấu hóa được viết trong ô nhịp sẽ có hiệu lực <0>cho đến hết ô nhịp đó</0>, đối với nốt đó.
+p339|Các dấu hóa đặt ở ngay đầu dòng nhạc, sau khóa nhạc, được gọi là <0>hóa biểu</0>: chúng có hiệu lực cho <1>cả bài nhạc</1>.
+p340|<0>Bẫy nhỏ:</0> đọc là "Fa" mà quên mất dấu thăng. Hãy luôn đọc to tên đầy đủ: "Fa thăng".
+p341|<0>Ghi nhớ:</0> dấu thăng nâng lên nửa cung, dấu giáng hạ xuống nửa cung, dấu bình hủy bỏ dấu hóa. Luôn đọc nốt nhạc cùng với dấu hóa của nó nhé.
+p342|Hãy đọc "tên nốt + dấu hóa" như một thông tin duy nhất.
+p343|Fa rồi đến Fa♯ (cao hơn), Si rồi đến Si♭ (trầm hơn).
+p344|Dấu giáng trước một nốt nhạc có tác dụng gì?
+p345|Hạ nốt nhạc xuống nửa cung
+p346|Nâng nốt nhạc lên nửa cung
+p347|Làm nốt nhạc dài hơn
+p348|Dấu giáng hạ xuống nửa cung; dấu thăng nâng lên nửa cung.
+p349|Đọc cả từ, không đánh vần từng chữ
+p350|Khi mới tập đọc, bạn đánh vần từng chữ cái một: x-i-n-c-h-à-o. Giờ đây, bạn nhận ra cả từ chỉ trong chớp mắt. Trong âm nhạc cũng vậy: một người đọc nhạc giỏi sẽ đọc các nốt theo <0>từng nhóm nhỏ</0> gồm 3 hoặc 4 nốt.
+p351|Nhận biết <0>phần đầu của nhóm</0>: thường là nốt rơi vào phách đầu tiên.
+p352|Nhận biết <0>hình dáng</0> của nhóm: một gam (từng bậc một), các quãng ba, một nốt lặp lại, hoặc một hợp âm rải.
+p353|Đọc tên cả nhóm cùng một lúc: "Đô-Mi-Son", "Son-Fa-Mi".
+p354|Hợp âm rải, những nhóm nốt rất phổ biến
+p355|<0>Hợp âm rải</0> là các nốt của một hợp âm được chơi nối tiếp nhau. Chúng xếp theo các quãng ba, nên tất cả đều nằm trên dòng kẻ hoặc tất cả đều nằm trong khe. Các nhóm phổ biến nhất:
+p356|<0>Đô-Mi-Son</0> (hợp âm Đô);
+p357|<0>Fa-La-Đô</0> (hợp âm Fa);
+p358|<0>Son-Si-Rê</0> (hợp âm Son).
+p359|<0>Mẹo nhỏ:</0> ngay khi thấy ba nốt "xếp bậc thang" trên các dòng kẻ liền nhau, hãy nghĩ ngay đến hợp âm rải: bạn đã biết nhóm này rồi đấy.
+p360|<0>Đến lượt bạn:</0> hãy thử bài tập "Đọc theo nhóm" trên Lộ trình nhé.
+p361|<0>Ghi nhớ:</0> hãy đọc theo nhóm 3 hoặc 4 nốt. Fa-La-Đô là một hợp âm rải: hai quãng ba chồng lên nhau, chính là hợp âm Fa.
+p362|Hãy tìm hai hoặc ba mô-típ thay vì bảy nốt nhạc riêng lẻ.
+p363|Ba nhóm theo quãng ba: Đô-Mi-Son, Fa-La-Đô, Son-Si-Rê.
+p364|Nhóm nào tạo thành một hợp âm rải (các quãng ba chồng lên nhau)?
+p365|Fa - La - Đô
+p366|Fa - Son - La
+p367|Fa-La-Đô: hai quãng ba, đó là hợp âm Fa.
+p368|Mắt luôn đi trước ngón tay
+p369|Để chơi đàn không bị ngập ngừng, mắt bạn phải luôn <0>đi trước một chút</0> so với ngón tay. Trong khi đang chơi một nốt, bạn đã đọc nốt tiếp theo rồi.
+p370|Cũng giống như khi đi bộ trên đường: bạn không nhìn xuống chân mình, mà nhìn về phía trước vài mét.
+p371|Tiến bộ từng bước một
+p372|Lúc đầu, hãy nhắm tới việc <0>đi trước một nốt</0>.
+p373|Sau đó là <0>trước một phách</0>.
+p374|Rồi dần dần là <0>trước cả một ô nhịp</0>.
+p375|Đừng vội chơi nhanh ngay từ đầu. Khả năng nhìn trước được hình thành từ từ, và một ngày nào đó, nó sẽ trở nên tự nhiên.
+p376|Một nhịp độ bạn có thể duy trì
+p377|Bí quyết thực sự là chọn tốc độ đủ chậm để bạn không bao giờ phải dừng lại. Đọc nốt chậm mà liền mạch nghe hay hơn nhiều so với đọc nhanh mà cứ vấp liên tục.
+p378|<0>Mẹo nhỏ:</0> hãy dùng một tấm thẻ che nốt bạn đang chơi lại. Bạn sẽ buộc phải nhìn xa hơn về phía trước!
+p379|<0>Bẫy nhỏ:</0> đi chậm lại ở mỗi đoạn khó. Thay vào đó, hãy chọn ngay từ đầu một nhịp độ chậm mà bạn có thể duy trì đến hết bài.
+p380|<0>Ghi nhớ:</0> trong khi bạn đang chơi một nốt, mắt bạn đã dõi theo các nốt tiếp theo rồi.
+p381|Hãy thử đoán trước nốt tiếp theo trước khi đọc tên nốt đó.
+p382|Trong khi chơi nốt Son đầu tiên, mắt bạn đã đọc nốt La và nốt Đô rồi.
+p383|Trong khi bạn đang chơi một nốt, mắt bạn nên nhìn vào đâu?
+p384|Đã nhìn vào các nốt tiếp theo
+p385|Nhìn vào ngón tay
+p386|Nhìn vào nốt đang chơi
+p387|Đọc trước giúp bạn chơi đàn liền mạch mà không bị ngắt quãng.
+p388|Khóa nhạc dành cho âm trầm
+p389|<0>Khóa Fa</0> dùng để ghi các âm trầm, thường do tay trái chơi trên đàn piano. Khóa này đọc tương tự khóa Son, nhưng có các mốc ghi nhớ riêng.
+p390|Ba mốc ghi nhớ cần biết
+p391|Nốt <0>Fa</0> nằm trên dòng kẻ thứ 4: đây là dòng kẻ nằm giữa hai dấu chấm của khóa. Đó cũng là lý do vì sao khóa này được gọi là "khóa Fa".
+p392|Nốt <0>Son trầm</0> nằm trên dòng kẻ thứ 1, dòng kẻ dưới cùng.
+p393|Nốt <0>Đô giữa</0> nằm trên một dòng kẻ phụ phía trên khuông nhạc, và một nốt <1>Đô</1> khác thấp hơn một quãng tám, nằm ở khe thứ 2.
+p394|Nốt Fa là điểm tựa của bạn: khi phân vân, hãy luôn bắt đầu lại từ nốt Fa và đếm từng bậc nhé.
+p395|So sánh với khóa Son
+p396|Ở cùng một vị trí, một nốt ở khóa Fa có tên <0>cao hơn hai bậc</0> so với chính vị trí đó ở khóa Son. Ví dụ: dòng kẻ thứ 1 là <1>Mi</1> ở khóa Son, nhưng lại là <2>Son</2> ở khóa Fa (Mi, Fa, Son: hai bậc).
+p397|<0>Mẹo nhỏ:</0> hai dấu chấm của khóa Fa "kẹp giữa" nốt Fa. Nhìn vào đó là bạn sẽ luôn biết nốt Fa ở đâu.
+p398|<0>Ghi nhớ:</0> ở khóa Fa, nốt Fa nằm trên dòng kẻ thứ 4, giữa hai dấu chấm. Đây là điểm mốc đầu tiên của bạn.
+p399|Fa là điểm tựa của bạn; hãy xây dựng các nốt khác quanh điểm tựa này.
+p400|Fa (dòng thứ 4), Đô (khe thứ 2), Son (dòng thứ 1), Đô giữa.
+p401|Nốt nào nằm giữa hai dấu chấm của khóa Fa?
+p402|Đó là lý do người ta gọi đây là khóa Fa.
+p403|Hai khuông nhạc cùng lúc
+p404|Trên một bản nhạc piano, bạn thường phải đọc hai khuông nhạc cùng lúc: <0>khóa Son</0> ở trên và <1>khóa Fa</1> ở dưới. Đọc kết hợp nghĩa là chuyển đổi qua lại giữa hai khóa mà không bị rối.
+p405|Trước tiên hãy nhìn xem bạn đang đọc <0>khuông nhạc nào</0>: ở trên là khóa Son; ở dưới là khóa Fa.
+p406|Hãy dùng <0>điểm mốc của khóa đó</0>: nốt Son (dòng thứ 2) ở khóa Son, nốt Fa (dòng thứ 4) ở khóa Fa.
+p407|Với các nốt ở gần giữa, hãy dựa vào <0>Đô giữa</0>, nốt nối liền hai khuông nhạc.
+p408|Cùng vị trí, khác tên gọi
+p409|Đây là khó khăn lớn nhất: cùng một vị trí nhưng tên gọi lại khác nhau tùy theo khóa. Mắt bạn phải luôn kiểm tra khóa trước khi gọi tên nốt, dù nốt đó trông "giống hệt" một nốt bạn đã biết.
+p410|<0>Cạm bẫy:</0> khe thứ 3 là nốt <1>Đô</1> ở khóa Son, nhưng lại là <2>Mi</2> ở khóa Fa. Các khe của khóa Fa lần lượt là La, Đô, Mi, Son.
+p411|<0>Ghi nhớ:</0> nhìn khóa trước, đọc nốt sau. Ở khóa Fa, khe thứ 3 là nốt Mi.
+p412|Đừng để độ cao của nốt làm bạn quên mất khóa nhạc nhé.
+p413|Khóa Fa: Mi, Son, Đô giữa.
+p414|Khóa Son: Đô giữa, Mi, Son.
+p415|Khe thứ 3 ở khóa Fa là…
+p416|Các khe của khóa Fa: La, Đô, Mi, Son. Khe thứ 3 là Mi.
+p417|Nhìn thấy bước nhảy trước khi đọc nốt
+p418|Ngay cả trước khi gọi tên các nốt, mắt bạn có thể <0>đo khoảng cách bước nhảy</0> giữa hai nốt. Nếu bạn đã biết nốt đầu tiên, bạn sẽ tìm ra nốt tiếp theo mà không cần đếm lại từ điểm mốc.
+p419|Các bước nhảy, từ nhỏ đến lớn
+p420|<0>Quãng hai</0> (một bước): từ dòng kẻ sang khe liền kề.
+p421|<0>Quãng ba</0> (nhảy cách một nốt): từ dòng này sang dòng tiếp theo, hoặc từ khe này sang khe tiếp theo.
+p422|<0>Quãng bốn</0>: một dòng kẻ và một khe, có một dòng kẻ ở giữa.
+p423|<0>Quãng năm</0>: hai nốt cùng loại (cùng ở dòng hoặc cùng ở khe), cách nhau hai dòng kẻ (hoặc hai khe).
+p424|<0>Quãng tám</0>: cùng tên nốt, cách nhau rất xa; một nốt trên dòng kẻ, một nốt nằm trong khe.
+p425|Một quy tắc kỳ diệu
+p426|Các bước nhảy "lẻ" (quãng ba, quãng năm, quãng bảy) giữ nguyên dạng: dòng-dòng hoặc khe-khe. Các bước nhảy "chẵn" (quãng hai, quãng bốn, quãng sáu, quãng tám) đổi dạng.
+p427|<0>Mẹo nhỏ:</0> hai nốt nằm trên hai dòng kẻ liền kề ư? Chắc chắn là một quãng ba. Bạn đã tìm ra nốt thứ hai mà không cần đếm rồi đấy!
+p428|<0>Ghi nhớ:</0> hai nốt trên hai dòng kẻ liền kề tạo thành một quãng ba. Hãy nhìn khoảng cách trước khi tìm tên nốt.
+p429|Hãy quan sát khoảng cách trước khi tìm tên nốt.
+p430|Hai nốt đều nằm trên các dòng kẻ liền kề. Đó là quãng gì?
+p431|Quãng ba
+p432|Quãng hai
+p433|Quãng bốn
+p434|Từ dòng này sang dòng tiếp theo: ta nhảy cách một nốt, đó là quãng ba.
+p435|Chơi một bản nhạc chưa từng thấy
+p436|<0>Đọc thị tấu</0> là chơi một bản nhạc mà bạn mới thấy lần đầu. Ban đầu nghe có vẻ đáng sợ, nhưng có một bí quyết rất đơn giản: <1>30 giây chuẩn bị</1> trước khi bắt đầu.
+p437|Bảng kiểm tra 30 giây
+p438|<0>Khóa nhạc và hóa biểu</0>: khóa gì? Có dấu thăng hay dấu giáng ở đầu dòng không?
+p439|<0>Số chỉ nhịp và nhịp độ</0>: có mấy phách trong một ô nhịp? Nhanh hay chậm?
+p440|<0>Các nốt ở hai đầu</0>: nốt đầu tiên, nốt cuối cùng, nốt cao nhất và nốt trầm nhất.
+p441|<0>Các mẫu nốt</0> lặp lại, và những đoạn trông có vẻ khó.
+p442|Sau đó mới chơi thật <0>chậm rãi và không dừng lại</0>, ngay cả khi bạn đánh sai.
+p443|Tại sao lại xem khóa nhạc và hóa biểu trước?
+p444|Vì chúng cho bạn biết cách đọc <0>tất cả</0> các nốt trong bản nhạc. Quên chúng thì cũng giống như đọc một văn bản mà không biết nó viết bằng ngôn ngữ nào vậy.
+p445|<0>Cạm bẫy:</0> dừng lại để sửa từng lỗi. Khi đọc thị tấu, việc tiếp tục quan trọng hơn là chơi thật hoàn hảo.
+p446|<0>Ghi nhớ:</0> trước một bản nhạc lạ, hãy nhìn khóa nhạc và hóa biểu trước, sau đó chơi chậm rãi mà không dừng lại.
+p447|Hãy chuẩn bị trang nhạc trong vài giây trước khi bắt đầu.
+p448|Một câu nhạc ngắn: hãy tìm nốt cao nhất (Si) và nốt kết thúc ở Son.
+p449|Nên làm gì đầu tiên trước một bản nhạc lạ?
+p450|Xem khóa nhạc và hóa biểu
+p451|Chơi càng nhanh càng tốt
+p452|Bắt đầu từ đoạn cuối
+p453|Khóa nhạc và hóa biểu cho biết cách đọc tất cả các nốt.
+p454|Tổng hợp tất cả những gì bạn đã học
+p455|Chúc mừng bạn đã đi xa đến mức này! Thử thách cuối cùng này tổng hợp mọi thứ bạn đã luyện tập: các điểm mốc, dòng kẻ phụ, hai khóa nhạc, dấu hóa và cách đọc theo cụm.
+p456|Ba quy tắc vàng của bạn
+p457|Giữ <0>nhịp độ chậm và đều đặn</0>, từ đầu đến cuối.
+p458|Hãy đọc <0>theo cụm</0>, và <1>nhìn trước</1> ngón tay của bạn.
+p459|Bất cứ khi nào ngập ngừng, hãy quay lại các <0>điểm mốc</0> của bạn: Son ở khóa Son, Fa ở khóa Fa, và nốt Đô giữa.
+p460|Rồi sau đó thì sao?
+p461|Khả năng đọc nốt cũng giống như cơ bắp: nó sẽ mạnh lên khi được luyện tập đều đặn. Không cần những buổi học dài: <0>5 phút mỗi ngày</0> tốt hơn nhiều so với hai tiếng một lần mỗi tháng.
+p462|<0>Mẹo nhỏ:</0> bài luyện tập hàng ngày của Solfito rất hoàn hảo cho việc này: ngắn gọn, đa dạng và được điều chỉnh theo những nốt bạn hay nhầm.
+p463|<0>Đến lượt bạn:</0> hãy cố gắng không phạm lỗi nào ở thử thách tính giờ và bài "Cả bàn phím" trong phần Cả hai khóa.
+p464|<0>Ghi nhớ:</0> để đọc nốt tiến bộ hơn, mỗi ngày một chút sẽ tốt hơn nhiều là học dồn một lần.
+p465|Khóa nhạc → điểm mốc → chuyển động → nhìn trước.
+p466|Từ Đô giữa đến La cao, có một dòng kẻ phụ ở trên.
+p467|Thói quen nào tốt nhất để tiến bộ khi đọc nốt?
+p468|Mỗi ngày một chút
+p469|Hai tiếng một lần mỗi tháng
+p470|Luôn đọc lại từ nốt Đô
+p471|Luyện tập đều đặn giúp ghi nhớ các điểm mốc tốt hơn nhiều so với những buổi học dài thưa thớt.
+p472|Trước hết là nhịp đập
+p473|Trước khi chơi bất kỳ tiết tấu nào, bạn cần tạo một <0>phách</0> đều. Đó là nhịp đập đều đặn, giống như tiếng tích tắc của đồng hồ hay nhịp tim của bạn. Nó không bao giờ dừng lại và không thay đổi tốc độ.
+p474|Để cảm nhận được, ta hãy đếm to "1, 2, 3, 4", luôn luôn cùng một tốc độ.
+p475|Hãy dậm chân hoặc đếm cả một ô nhịp <0>lấy đà</0>, chưa cần chơi.
+p476|Hãy giữ nhịp đếm này <0>trong khi</0> bạn chơi. Tiếng đếm vẫn tiếp tục ngay cả khi gặp một nốt dài.
+p477|Xếp từng nốt vào nhịp đếm: một <0>nốt đen</0> dài 1 phách, một <1>nốt trắng</1> dài 2 phách, một <2>nốt tròn</2> dài 4 phách.
+p478|Nếu không có phách, các nốt sẽ vang lên lộn xộn và âm nhạc trở nên khập khiễng, giống như bước đi mà bị vấp ngã vậy. Có phách rồi, ngay cả một tiết tấu đơn giản cũng nghe thật chuẩn xác và khiến bạn muốn lắc lư.
+p479|<0>Mẹo nhỏ:</0> tiếng đếm nhịp của máy đếm nhịp trong Solfito làm đúng việc này: nó cho bạn phách trước khi bắt đầu. Hãy lắng nghe thật kỹ nhé!
+p480|<0>Cạm bẫy:</0> đánh vội ở các nốt ngắn và rút ngắn các nốt dài. Còn nhịp đếm thì không bao giờ thay đổi.
+p481|<0>Ghi nhớ:</0> hãy giữ phách đều trước khi chơi. Ở nhịp 4/4, nốt đen dài 1 phách, nốt trắng dài 2 phách, nốt tròn dài 4 phách.
+p482|Hãy đếm 1-2-3-4 trước khi bắt đầu.
+p483|Bốn nốt đen, rồi một nốt trắng ngân dài "1-2" và hai nốt đen.
+p484|Một nốt trắng kéo dài bao nhiêu phách trong ô nhịp 4/4?
+p485|Chia đôi một phách
+p486|Một <0>nốt móc đơn</0> dài <1>nửa phách</1>. Vì vậy cần <2>hai nốt móc đơn</2> để lấp đầy một phách, tức là bằng độ dài của một nốt đen.
+p487|Ta rất dễ nhận ra các nốt móc đơn: hai nốt đen được nối với nhau bằng một thanh ngang ở trên, giống như hai bạn nhỏ đang nắm tay nhau.
+p488|Đếm với từ "và"
+p489|Để đếm các nửa phách, ta thêm từ "<0>và</0>" vào giữa các phách:
+p490|Một <0>nốt đen</0> được đánh vào số "1", và ngân dài qua từ "và".
+p491|<0>Hai nốt móc đơn</0> được đánh vào "1" và vào "và": mỗi âm tiết là một nốt.
+p492|Bằng cả cơ thể
+p493|Tiết tấu được cảm nhận tốt nhất bằng cơ thể. Chân giữ phách, tay đập nốt móc đơn: <0>hai lần vỗ tay cho một nhịp dậm chân</0>.
+p494|<0>Mẹo nhỏ:</0> hãy bắt đầu thật chậm. Khi đã đều rồi, hãy tăng tốc từ từ.
+p495|<0>Đến lượt bạn:</0> hãy đếm to ví dụ trước khi nghe, rồi kiểm tra lại bằng nút Nghe.
+p496|<0>Ghi nhớ:</0> một nốt móc đơn dài nửa phách; cần hai nốt móc đơn cho một nốt đen. Ta đếm "1 và 2 và".
+p497|Mỗi chữ "và" rơi vào đúng nửa phách.
+p498|Cần bao nhiêu nốt móc đơn để bằng một nốt đen?
+p499|Một nốt móc đơn có giá trị nửa phách: cần hai nốt để được một phách.
+p500|Dấu chấm nhỏ kỳ diệu
+p501|Một <0>dấu chấm</0> đặt ngay sau nốt nhạc sẽ kéo dài nốt đó: nó cộng thêm <1>nửa giá trị của nốt</1>.
+p502|Một nốt đen có giá trị 1 phách. Một nửa của 1 là ½. Vậy một <0>nốt đen có chấm dôi</0> có giá trị 1 + ½ = <1>1 phách rưỡi</1>.
+p503|Bộ đôi dài-ngắn
+p504|Nốt đen có chấm dôi thường được theo sau bởi một nốt móc đơn. Cả hai cùng nhau lấp đầy đúng <0>hai phách</0>: 1 ½ + ½ = 2.
+p505|Ta đếm: "<0>1</0> (và) 2 <1>và</1>". Nốt đen có chấm dôi bắt đầu ở phách 1 và ngân đến giữa phách 2; nốt móc đơn rơi vào chữ "và" của phách 2.
+p506|Nó tạo ra một tiết tấu <0>dài-ngắn</0>, nhún nhảy, rất hay gặp trong các bài hát.
+p507|Bạn đã biết tiết tấu này rồi
+p508|Đó chính là tiết tấu đoạn đầu bài <0>Chúc mừng sinh nhật</0>: "<1>Mừng</1> ngày…". Một âm dài, rồi một âm ngắn.
+p509|<0>Mẹo:</0> hãy vừa hát "Mừng ngày" vừa gõ phách: bạn sẽ cảm nhận được nốt móc đơn rơi vào đâu.
+p510|<0>Cạm bẫy:</0> chơi nốt móc đơn quá sớm, như hai nốt móc đơn bằng nhau. Hãy giữ chắc nốt đen có chấm dôi đến giữa phách 2.
+p511|<0>Cần nhớ:</0> dấu chấm thêm nửa giá trị của nốt. Một nốt đen có chấm dôi kéo dài 1 phách rưỡi.
+p512|Nốt dài kéo dài 1 phách rưỡi, nốt móc đơn kết thúc phách thứ hai.
+p513|Dài-ngắn, rồi hai nốt đen; dài-ngắn, rồi một nốt trắng.
+p514|Một nốt đen có chấm dôi ngân dài bao lâu?
+p515|1 phách + một nửa (½) = 1 phách rưỡi.
+p516|Dấu lặng cũng phải đếm chứ
+p517|Trong âm nhạc, <0>dấu lặng</0> không phải là lúc dừng lại để thở: nó có độ dài rất chính xác, giống hệt một nốt nhạc. Đơn giản là trong dấu lặng, ta không chơi đàn. Nhưng <1>phách vẫn tiếp tục</1>!
+p518|Nó giống như khoảng lấy hơi trong một câu nói: là một phần của câu chuyện.
+p519|Ba dấu lặng cần biết
+p520|<0>Dấu lặng đen</0>: dấu lặng tương đương nốt đen, tức là <1>1 phách</1>. Trông nó giống một tia sét nhỏ.
+p521|<0>Dấu lặng trắng</0>: dấu lặng tương đương nốt trắng, <1>2 phách</1>. Đó là một hình chữ nhật nhỏ <2>nằm trên</2> dòng kẻ thứ 3, trông như chiếc mũ.
+p522|<0>Dấu lặng tròn</0>: dấu lặng tương đương nốt tròn, <1>cả ô nhịp</1>. Đó là một hình chữ nhật <2>treo dưới</2> dòng kẻ thứ 4.
+p523|<0>Mẹo:</0> trong lúc gặp dấu lặng, hãy thì thầm số phách trong miệng, hoặc khẽ mở bàn tay ra. Như vậy bạn sẽ không bị lạc nhịp.
+p524|<0>Cạm bẫy:</0> rút ngắn dấu lặng để "đuổi kịp". Một dấu lặng quá ngắn sẽ làm lệch hết phần sau.
+p525|<0>Cần nhớ:</0> dấu lặng được đếm y như nốt nhạc. Dấu lặng đen kéo dài 1 phách, giống như nốt đen.
+p526|Dấu lặng được đếm chính xác như nốt nhạc mà nó thay thế.
+p527|Chơi ở phách 1 và 3, rồi ở phách 2 và 4: các dấu lặng đen giữ đúng chỗ.
+p528|Dấu lặng đen kéo dài bao nhiêu phách?
+p529|1 phách, giống như nốt đen
+p530|Dấu lặng đen là dấu lặng tương ứng với nốt đen.
+p531|Ô nhịp, một chiếc hộp cần lấp đầy
+p532|Hãy tưởng tượng một ô nhịp giống như một <0>chiếc hộp</0> có sức chứa cố định. Ở số nhịp <1>4/4</1>, chiếc hộp chứa được <2>4 phách</2>, và mỗi phách bằng một nốt đen.
+p533|Hai con số nói lên điều gì?
+p534|Số ở <0>trên</0> cho biết có <1>bao nhiêu</1> phách trong ô nhịp: ở đây là 4.
+p535|Số ở <0>dưới</0> cho biết <1>hình nốt nào</1> có giá trị một phách: 4 nghĩa là nốt đen.
+p536|Có nhiều cách để lấp đầy chiếc hộp
+p537|Mọi cách kết hợp đều được, miễn là tổng cộng đúng 4 phách:
+p538|Giống như đổi tiền lẻ vậy: bạn có thể đổi 4 euro thành bốn đồng 1 euro, hoặc hai đồng 2 euro.
+p539|<0>Đến lượt bạn:</0> hãy nghĩ ra ba ô nhịp 4/4 khác nhau và kiểm tra xem mỗi ô có đúng 4 phách không nhé.
+p540|<0>Cần nhớ:</0> ở nhịp 4/4, mỗi ô nhịp có 4 phách nốt đen. Nốt trắng + nốt đen + nốt đen = 2 + 1 + 1 = 4.
+p541|Cộng các trường độ lại: mỗi ô nhịp phải lấp đầy 4 phách.
+p542|2 + 2, rồi 1 + 1 + 2, rồi một nốt tròn: luôn luôn là 4 phách.
+p543|Cách kết hợp nào sau đây lấp đầy một ô nhịp 4/4?
+p544|Nhịp điệu của điệu valse
+p545|Một ô nhịp <0>3/4</0> chứa <1>3 phách</1>, mỗi phách bằng một nốt đen. Đây là nhịp điệu của điệu <2>valse</2>: một phách mạnh, theo sau là hai phách nhẹ hơn.
+p546|Hãy vừa nhún nhảy vừa đếm: "<0>MỘT</0> hai ba, <1>MỘT</1> hai ba". Cùng xoay tròn nào…
+p547|Các cách để lấp đầy ô nhịp 3 phách
+p548|một <0>nốt trắng có chấm dôi</0>: 2 + 1 = 3, chỉ một nốt duy nhất ngân suốt cả ô nhịp.
+p549|Nốt trắng có chấm dôi tuân theo quy tắc dấu chấm: nốt trắng được 2 phách, dấu chấm thêm một nửa, tức là thêm 1 phách nữa.
+p550|Hai con số
+p551|Số <0>3</0> ở trên cho biết số phách. Số <1>4</1> ở dưới cho biết mỗi phách là một nốt đen.
+p552|<0>Mẹo:</0> hãy nghiêng người sang một bên ở phách đầu tiên của mỗi ô nhịp. Cơ thể bạn sẽ cảm nhận được nhịp 3/4 ngay lập tức.
+p553|<0>Cạm bẫy:</0> quen miệng đếm đến 4. Trong điệu valse, không có số 4 đâu nhé!
+p554|<0>Cần nhớ:</0> một ô nhịp 3/4 chứa 3 nốt đen: "MỘT hai ba", như điệu valse.
+p555|Ba phách đều đặn, có điểm nhấn ở phách đầu tiên.
+p556|"MỘT hai ba": phách đầu tiên của mỗi ô nhịp được máy đếm nhịp nhấn mạnh.
+p557|Một ô nhịp 3/4 chứa bao nhiêu nốt đen?
+p558|Số ở trên (3) cho biết số phách; số 4 ở dưới cho biết mỗi phách là một nốt đen.
+p559|Nhịp điệu của khúc hành quân
+p560|Nhịp <0>2/4</0> là nhịp ngắn nhất: chỉ có <1>2 phách</1> nốt đen. Ta đếm "<2>MỘT</2> hai, <3>MỘT</3> hai".
+p561|Đây là nhịp điệu của những <0>bản hành quân</0> và nhiều điệu nhảy sôi động như polka hay cancan. Nó khiến bạn muốn bước đều tiến lên!
+p562|Các cách để lấp đầy ô nhịp
+p563|một <0>nốt trắng</0>: 2 phách, một mình nốt này lấp đầy cả ô nhịp;
+p564|hai nốt móc đơn + một nốt đen: ½ + ½ + 1.
+p565|Số <0>2</0> ở trên cho biết có 2 phách; số <1>4</1> ở dưới cho biết mỗi phách là một nốt đen.
+p566|Một nốt tròn (4 phách) không thể vừa ô nhịp 2/4: nó quá dài so với chiếc hộp!
+p567|<0>Mẹo:</0> hãy dậm chân tại chỗ: trái, phải, trái, phải… Mỗi bước chân là một phách, và chân trái đánh dấu điểm bắt đầu của mỗi ô nhịp.
+p568|<0>Cần nhớ:</0> ở nhịp 2/4, có 2 phách mỗi ô nhịp. Chỉ một nốt trắng đã lấp đầy cả ô nhịp rồi.
+p569|Đếm 1-2, 1-2 đừng để mất vòng nhịp nhé.
+p570|Ba ô nhịp 2 phách: các nốt đen, nốt móc đơn, rồi một nốt trắng lấp đầy cả ô nhịp.
+p571|Hình nốt nào một mình lấp đầy cả ô nhịp 2/4?
+p572|Nốt trắng
+p573|Nốt tròn
+p574|Nốt đen
+p575|Một nốt trắng có giá trị 2 phách: ô nhịp đã đầy.
+p576|Một ô nhịp đung đưa
+p577|Ở nhịp <0>6/8</0>, ta đếm <1>6 nốt móc đơn</1> mỗi ô nhịp. Nhưng chú ý: ta không cảm nhận chúng như 6 phách bằng nhau đâu. Ta gom chúng thành từng nhóm ba nốt, tạo thành <2>2 phách lớn</2>:
+p578|"<0>MỘT</0> hai ba, <1>BỐN</1> năm sáu".
+p579|Người ta gọi nhịp này là nhịp <0>chia ba</0>: mỗi phách được chia làm ba phần, thay vì hai.
+p580|Những mẫu tiết tấu hay gặp nhất
+p581|Một phách trọn vẹn: một <0>nốt đen có chấm dôi</0> (= 3 nốt móc đơn).
+p582|Ba nốt móc đơn nối đuôi nhau: "một-hai-ba".
+p583|Một nốt đen theo sau bởi một nốt móc đơn: tiết tấu <0>dài-ngắn</0>, nhún nhảy.
+p584|Lắng nghe sự khác biệt
+p585|Nhịp 6/8 "đung đưa" nhẹ nhàng. Hãy nghĩ đến một bài hát ru, hoặc một con thuyền bồng bềnh trên sóng nước. Rất nhiều bài hát ru và khúc ca thủy thủ được viết ở nhịp 6/8.
+p586|<0>Mẹo:</0> hãy đung đưa ra trước rồi ra sau theo từng phách lớn: mỗi nốt đen có chấm dôi là một lần đung đưa.
+p587|<0>Cạm bẫy:</0> đếm 6 phách đều và chậm chạp. Điều quan trọng là bạn cảm nhận được <1>2 phách lớn</1> trong mỗi ô nhịp.
+p588|<0>Cần nhớ:</0> ở nhịp 6/8, có 2 phách lớn; mỗi phách là một nốt đen có chấm dôi, tức là 3 nốt móc đơn.
+p589|Hai điểm nhấn lớn: 1 và 4.
+p590|Hai phách lớn mỗi ô nhịp: nốt đen có chấm dôi, nốt đen có chấm dôi; rồi ba nốt móc đơn, nốt đen-nốt móc đơn.
+p591|Ở nhịp 6/8, có bao nhiêu nốt móc đơn trong một phách?
+p592|Mỗi phách là một nốt đen có chấm dôi, tức là 3 nốt móc đơn.
+p593|Chia nhỏ trong đầu để chơi cho chuẩn
+p594|<0>Chia nhỏ phách</0> là nghĩ về các giá trị nốt nhỏ bên trong mỗi phách, ngay cả khi bạn đang chơi những nốt dài. Đó là bí quyết để có tiết tấu thật chính xác.
+p595|Nó giống như việc vừa bước đi vừa đếm nửa bước: "trái-và-phải-và". Bước đi của bạn sẽ đều tăm tắp.
+p596|Cách làm
+p597|Đếm theo nốt móc đơn: "1 và 2 và 3 và 4 và".
+p598|Đặt từng nốt nhạc vào đúng âm tiết.
+p599|Với nốt đen, bạn chỉ chơi ở tiếng đếm số, nhưng <0>hãy tiếp tục nhẩm</0> từ "và" trong đầu nhé.
+p600|Vì sao cách này hiệu quả
+p601|Khi nhẩm từ "và", bạn sẽ biết chính xác lúc nào nốt tiếp theo vang lên. Nốt dài sẽ không còn bị ngắn quá, và các nốt móc đơn cũng không bị vội nữa.
+p602|<0>Mẹo nhỏ:</0> hãy chỉnh máy đếm nhịp chậm lại một chút và lắng nghe các nốt móc đơn nằm "xen giữa" những tiếng gõ.
+p603|<0>Ghi nhớ:</0> để đếm nốt móc đơn ở nhịp 4/4, chúng ta đếm "1 và 2 và 3 và 4 và". Từ "và" đánh dấu nốt móc đơn thứ 2 của mỗi phách.
+p604|Hãy tiếp tục đếm từng nhịp gõ nhỏ ngay cả dưới những nốt dài.
+p605|Đầu tiên là tám nốt móc đơn đều đặn, rồi xen kẽ nốt đen và nốt móc đơn: các từ "và" vẫn giữ nguyên vị trí.
+p606|Để đếm các nốt móc đơn ở nhịp 4/4, chúng ta đếm…
+p607|Từ "và" đánh dấu nốt móc đơn thứ hai của mỗi phách.
+p608|Khi mọi thứ kết hợp với nhau
+p609|Trong các bản nhạc thực tế, đủ loại hình nốt xuất hiện xen lẫn trong cùng một ô nhịp: nốt đen, nốt móc đơn, nốt có chấm dôi, dấu lặng… Đừng lo: bạn chỉ cần chia nhỏ ra thôi.
+p610|Chia ô nhịp theo <0>từng phách</0>.
+p611|Với mỗi phách, hãy nhận diện mẫu tiết tấu: một nốt đen, hai nốt móc đơn, một dấu lặng…
+p612|Nhận diện những hình nốt <0>kéo dài sang</0> phách tiếp theo, như nốt trắng (2 phách) hay nốt đen có chấm dôi (1 phách rưỡi).
+p613|Tính số phách
+p614|Ở nhịp 4/4, mỗi ô nhịp luôn phải đủ 4 phách. Nếu bạn đọc thấy nốt đen + hai nốt móc đơn, bạn đã có 1 + 1 = 2 phách. Vậy là còn thiếu 2 phách: ví dụ như một nốt trắng.
+p615|Phép cộng đơn giản này giúp bạn kiểm tra lại bài đọc và bắt nhịp lại nếu lỡ bị lạc.
+p616|<0>Mẹo nhỏ:</0> hãy vạch một nét nhỏ phía trên mỗi phách trong bản nhạc của bạn. Cả người mới học lẫn nghệ sĩ chuyên nghiệp đều làm vậy đấy!
+p617|<0>Ghi nhớ:</0> hãy chia ô nhịp theo từng phách và cộng lại. Nốt đen + hai nốt móc đơn = 2 phách: còn thiếu 2 phách nữa.
+p618|Chia mỗi ô nhịp thành hai nhóm, mỗi nhóm hai phách.
+p619|Nốt đen, hai nốt móc đơn, nốt đen có chấm dôi - nốt móc đơn; rồi các nốt móc đơn, dấu lặng đen, nốt trắng.
+p620|Trong một ô nhịp 4/4: nốt đen + hai nốt móc đơn + … Còn thiếu gì để điền đủ ô nhịp?
+p621|2 phách (một nốt trắng)
+p622|1 + 1 = 2 phách đã có: còn thiếu 2 phách nữa.
+p623|Không phải phách nào cũng như nhau
+p624|Trong một ô nhịp, <0>phách 1</0> rất đặc biệt: đó là <1>phách mạnh</1>. Nó nghe vang và nhấn rõ hơn một cách tự nhiên, giống như bước chân đầu tiên của một điệu nhảy. Các phách còn lại thì nhẹ hơn.
+p625|Dáng dấp của từng ô nhịp
+p626|<0>3/4</0>: MẠNH, nhẹ, nhẹ (điệu valse).
+p627|<0>2/4</0>: MẠNH, nhẹ (điệu hành khúc).
+p628|Trong mọi ô nhịp, dù dài hay ngắn, phách đầu tiên luôn là phách mạnh nhất.
+p629|Điểm tựa để bắt nhịp lại
+p630|Cảm nhận phách mạnh sẽ giúp bạn không bao giờ bị lạc. Nếu chẳng may mất nhịp giữa chừng, đừng hoảng: hãy chờ tiếng "1" tiếp theo rồi bắt đầu lại cùng nó. Giống như việc bước lại cho đúng nhịp khi đi trong hàng ngũ vậy.
+p631|<0>Mẹo nhỏ:</0> máy đếm nhịp của Solfito phát tiếng gõ cao hơn ở mỗi phách đầu tiên. Hãy lắng nghe nhé: nó chỉ cho bạn biết phách mạnh ở đâu đấy.
+p632|<0>Ghi nhớ:</0> trong mọi ô nhịp, phách 1 luôn là phách mạnh. Ở nhịp 3/4: MẠNH, nhẹ, nhẹ.
+p633|Phách đầu tiên là điểm tựa để bạn bắt nhịp lại.
+p634|Hãy lắng nghe tiếng gõ rõ hơn ở đầu mỗi ô nhịp.
+p635|Phách mạnh trong một ô nhịp 3/4 là phách nào?
+p636|Phách 1
+p637|Phách 2
+p638|Phách 3
+p639|Trong mọi ô nhịp, phách đầu tiên luôn là phách mạnh.
+p640|Lấy đà
+p641|Một số bản nhạc không bắt đầu ngay ở phách mạnh đầu tiên: chúng bắt đầu bằng một hoặc hai nốt <0>ngay trước đó</0>. Những nốt lấy đà này gọi là <1>nhịp lấy đà</1>.
+p642|Cũng giống như một vận động viên chạy lấy đà trước khi nhảy: nhịp lấy đà chuẩn bị cho điểm rơi vào phách mạnh.
+p643|Bạn đã từng nghe qua rồi đấy
+p644|<0>Joyeux anniversaire</0>: "Joy-eux" vang lên trước phách mạnh, vốn rơi vào "<1>an</1>-ni-ver-saire".
+p645|<0>La Marseillaise</0>: "Al-lons en-" vang lên trước phách mạnh, vốn rơi vào "<1>fants</1>".
+p646|Vì vậy, ô nhịp đầu tiên sẽ bị thiếu phách. Thông thường, ô nhịp cuối cùng của bản nhạc sẽ bù lại số phách còn thiếu đó.
+p647|Cách chơi
+p648|Hãy đếm cả ô nhịp trong đầu: "1, 2, 3…".
+p649|Bắt đầu chơi đúng vào phách quy định, thường là phách cuối cùng của ô nhịp.
+p650|Phách mạnh sẽ đến ngay sau đó: đó chính là nơi giai điệu "đáp xuống".
+p651|<0>Bẫy thường gặp:</0> chơi nhịp lấy đà ngay vào phách đầu tiên. Như vậy toàn bộ bản nhạc sẽ bị lệch nhịp.
+p652|<0>Ghi nhớ:</0> nhịp lấy đà là những nốt nhạc được chơi trước phách mạnh đầu tiên, để tạo đà.
+p653|Nhóm nốt mở đầu ngắn này chuẩn bị cho điểm rơi vào phách mạnh.
+p654|Nốt ở phách 4 "phóng" sang ô nhịp tiếp theo: đó chính là tác dụng của nhịp lấy đà.
+p655|Nhịp lấy đà là gì?
+p656|Các nốt nhạc được chơi trước phách mạnh đầu tiên
+p657|Một dấu lặng kéo dài cả ô nhịp
+p658|Một nốt nhạc được ngân rất dài
+p659|Nhịp lấy đà "tạo đà" trước khi vào phách mạnh.
+p660|Nốt nhạc vang lên "lệch phách"
+p661|Bình thường, những nốt quan trọng sẽ rơi vào phách mạnh. Trong hiện tượng <0>đảo phách</0>, điều ngược lại xảy ra: nốt nhạc bắt đầu ở một phách <1>nhẹ</1> và ngân qua phách <2>mạnh</2> tiếp theo.
+p662|Kết quả là: bạn nghe thấy nốt nhạc vang lên ở một vị trí bất ngờ. Trọng âm dường như bị trượt đi, giúp âm nhạc trở nên sống động và đậm chất "swing" hơn.
+p663|Một ví dụ ở nhịp 4/4
+p664|Một nốt trắng bắt đầu từ phách 2 sẽ ngân dài 2 phách: nó kéo dài qua cả phách 3. Vì vậy, ở phách 3, bạn sẽ không nghe thấy <0>nốt mới nào</0>: nốt trắng vẫn tiếp tục ngân.
+p665|Đếm "1, <0>2</0>, (3), 4": đàn ở phách 2 và giữ ngân suốt phách 3.
+p666|Để cảm nhận đảo phách
+p667|Đảo phách khiến nhịp điệu hơi "vấp" một chút, nhưng là cố ý và rất có phong cách. Ta gặp đảo phách rất nhiều trong nhạc jazz, pop và nhạc Latin.
+p668|<0>Mẹo nhỏ:</0> hãy đếm to thành tiếng và nhấn giọng vào phách mà bạn <1>không</1> đàn nốt: bạn sẽ cảm nhận được sự lệch nhịp.
+p669|<0>Bẫy thường gặp:</0> chơi lại nốt nhạc ở phách mạnh. Trong đảo phách, ta giữ ngân chứ không đàn lại.
+p670|<0>Ghi nhớ:</0> đảo phách là khi nốt nhạc được bắt đầu ở phách nhẹ và giữ ngân qua phách mạnh tiếp theo.
+p671|Tiếng gõ nhịp vẫn đều đặn dù các nốt đàn rơi vào vị trí lệch phách.
+p672|Nốt trắng bắt đầu từ phách 2 và ngân qua phách 3: đó là hiện tượng đảo phách.
+p673|Trong đảo phách, nốt nhạc được đánh…
+p674|Ở phách nhẹ và giữ ngân qua phách mạnh
+p675|Luôn ở phách 1
+p676|Hai lần liên tiếp
+p677|Bắt đầu ở phách nhẹ, ngân qua phách mạnh: trọng âm đã bị dịch chuyển.
+p678|Chơi xen giữa các phách
+p679|<0>Nghịch phách</0> là chơi <1>xen giữa</1> các phách, hoặc ở các phách nhẹ, trong khi phách mạnh lại im lặng. Nốt nhạc vang lên ngay bên cạnh phách đếm, tạo cảm giác rộn ràng muốn nhún nhảy.
+p680|Đây là nền tảng của nhạc reggae, ska và rất nhiều điệu nhảy sôi động.
+p681|Hai kiểu nghịch phách
+p682|<0>Nghịch phách ở nốt móc đơn</0>: im lặng ở tiếng "1", đánh nốt ở tiếng "và". Bạn luôn chơi ở các tiếng "và".
+p683|<0>Nghịch phách ở phách</0>: nghỉ ở phách 1 và 3, đánh nốt ở phách 2 và 4.
+p684|Nghịch phách hay đảo phách?
+p685|Cả hai đều làm dịch chuyển trọng âm, nhưng theo cách khác nhau. Với đảo phách, nốt nhạc được <0>giữ ngân</0> qua phách mạnh. Còn với nghịch phách, phách mạnh lại <1>im lặng</1>: nốt nhạc vang lên ngay sau đó.
+p686|<0>Mẹo nhỏ:</0> hãy giẫm chân theo phách và chỉ vỗ tay khi nhấc chân lên. Bạn đang chơi nghịch phách chuẩn chỉnh rồi đấy!
+p687|<0>Ghi nhớ:</0> với nghịch phách, ta chơi xen giữa các phách hoặc ở các phách nhẹ; phách mạnh sẽ im lặng.
+p688|Âm thanh vang lên ở nơi bạn không ngờ tới thay vì ở phách mạnh.
+p689|Nghỉ ở phách 1 và 3, đánh nốt ở phách 2 và 4: các phách nhẹ được làm nổi bật.
+p690|Trong nghịch phách, ta chơi vào lúc nào?
+p691|Xen giữa các phách hoặc ở các phách nhẹ
+p692|Chỉ chơi ở phách 1
+p693|Ở tất cả các phách mạnh
+p694|Nghịch phách tránh phách mạnh, để phách mạnh im lặng.
+p695|Tiết tấu lặp đi lặp lại
+p696|Một <0>ostinato</0> là một mẫu tiết tấu ngắn được lặp đi lặp lại liên tục, như nhịp trống rộn rã hay tiếng tích tắc của cỗ máy. Từ này bắt nguồn từ tiếng Ý nghĩa là "bướng bỉnh": nó cứ lặp lại mãi không thôi!
+p697|Chơi một ostinato trong thời gian dài mà không nhanh lên hay chậm lại là một bài tập tuyệt vời để giữ nhịp thật đều đặn.
+p698|Học mẫu tiết tấu chậm rãi trên một ô nhịp duy nhất.
+p699|Chơi liền mạch 4 lần liên tiếp mà không dừng lại giữa các lần lặp nhé.
+p700|Hãy lắng nghe xem phần cuối của một vòng lặp có rơi đúng vào phách "1" của vòng tiếp theo không.
+p701|Một vòng lặp liền mạch
+p702|Khó nhất là đoạn chuyển từ vòng lặp này sang vòng lặp khác. Không được có khoảng hẫng hay chút ngập ngừng nào: đoạn cuối của vòng này phải nối thẳng vào đoạn đầu của vòng tiếp theo.
+p703|<0>Cạm bẫy:</0> khựng lại một nhịp giữa hai vòng lặp. Phải lặp lại ngay lập tức, đúng vào phách.
+p704|<0>Ghi nhớ:</0> một mẫu tiết tấu được lặp đi lặp lại liên tục gọi là ostinato.
+p705|Cùng một ô nhịp, cùng một phách, lặp lại nhiều lần.
+p706|Cùng một mẫu hai lần: ô nhịp thứ hai bắt đầu lại đúng vào phách mạnh.
+p707|Mẫu tiết tấu lặp đi lặp lại liên tục được gọi là gì?
+p708|Ostinato
+p709|Nốt lấy đà
+p710|Đảo phách
+p711|Ostinato bắt nguồn từ tiếng Ý có nghĩa là "kiên trì, bướng bỉnh": nó cứ lặp lại mãi không thôi.
+p712|Những đáp án trông na ná nhau
+p713|Trong bài tập <0>nghe chép tiết tấu</0>, bạn sẽ nghe một tiết tấu và chọn cách viết đúng trong số nhiều lựa chọn. Các đáp án thường trông rất giống nhau. Dưới đây là cách tìm ra đáp án đúng như một thám tử nhé.
+p714|Phương pháp thám tử
+p715|Hãy đếm <0>số lượng nốt nhạc</0> bạn nghe được. Cách này thường loại ngay được một đáp án.
+p716|Hãy lắng nghe xem <0>các nốt dài rơi vào đâu</0>: ở đoạn đầu hay đoạn cuối?
+p717|So sánh các đáp án còn lại <0>từng phách một</0>, rồi tìm điểm duy nhất mà chúng khác nhau.
+p718|Khi có cùng số lượng nốt
+p719|Nếu hai tiết tấu có cùng số nốt, thì <0>vị trí của các nốt dài</0> sẽ tạo nên sự khác biệt. "Ngắn, ngắn, dài" và "dài, ngắn, ngắn" có cùng số nốt, nhưng nghe lại hoàn toàn khác nhau.
+p720|<0>Mẹo nhỏ:</0> trong lúc nghe, hãy đếm phách và ghi nhận trong đầu "dài" hay "ngắn" ở mỗi phách.
+p721|<0>Ghi nhớ:</0> hãy đếm số nốt trước; nếu số nốt bằng nhau, hãy so sánh vị trí của các nốt dài.
+p722|Lần nghe đầu: cấu trúc. Lần hai: chi tiết.
+p723|…hay dài, ngắn, ngắn? Hãy nghe cả hai rồi so sánh nhé.
+p724|Hai tiết tấu có cùng số lượng nốt. Tiếp theo nên so sánh điều gì?
+p725|Vị trí của các nốt dài
+p726|Cao độ của các nốt
+p727|Tên của bản nhạc
+p728|Khi số nốt bằng nhau, vị trí của các trường độ dài sẽ tạo nên sự khác biệt.
+p729|Những điều dễ bị lãng quên
+p730|Khi nghe chép nhạc, chúng mình nghe rất rõ các nốt… nhưng lại hay quên các <0>dấu lặng</0>, những khoảng trống nhỏ giữa các nốt. Thế nhưng, chúng cũng quan trọng không kém gì các nốt nhạc đâu!
+p731|Dấu lặng hay nốt dài?
+p732|Khi nghe, sự khác biệt rất tinh tế:
+p733|một <0>dấu lặng</0> tạo ra một <1>khoảng lặng</1>: bạn không nghe thấy nốt nhạc mới nào, nhưng phách vẫn tiếp tục;
+p734|một <0>nốt dài</0> tạo ra một <1>âm thanh ngân vang</1>.
+p735|Ví dụ, "nốt đen + dấu lặng đen" và "nốt trắng" đều dài 2 phách. Điểm khác biệt là: âm thanh dừng lại, hay vẫn tiếp tục ngân.
+p736|Lắng nghe tiếng gõ nốt
+p737|<0>Điểm gõ</0> chính là khoảnh khắc một nốt nhạc bắt đầu vang lên. Dấu lặng đen được nhận biết nhờ một phách <1>không có tiếng gõ nào</1>, dù phách vẫn đều đặn trôi.
+p738|<0>Mẹo nhỏ:</0> trong Solfito, tiếng trống lẫy không "ngân dài" các nốt. Vì vậy, bạn hãy tập trung vào các <1>tiếng gõ</1>. Hai tiết tấu có cùng tiếng gõ sẽ nghe y hệt nhau: đó là lý do các bài nghe chép nhạc tránh những trường hợp này.
+p739|<0>Ghi nhớ:</0> khi nghe, dấu lặng đen là một phách mà bạn không nghe thấy tiếng gõ nào, trong khi phách vẫn tiếp tục.
+p740|Hãy đếm nhịp trong khoảng lặng thay vì chỉ thụ động chờ đợi.
+p741|Tìm các khoảng lặng: ở phách 2, rồi ở phách 1 và phách 4.
+p742|Khi nghe, dấu lặng đen được nhận biết…
+p743|Nhờ một phách không có tiếng gõ nào, trong khi phách vẫn tiếp tục
+p744|Nhờ một nốt to hơn
+p745|Nhờ một nốt cao hơn
+p746|Dấu lặng là một phách mà bạn không nghe thấy tiếng gõ nào.
+p747|Thế giới của nhịp phân ba
+p748|Trong nhịp <0>6/8</0>, mỗi phách được chia thành <1>ba nốt móc đơn</1>. Điều đó tạo cho tiết tấu một độ đu đưa rất đặc biệt, gọi là nhịp <2>phân ba</2>.
+p749|Bốn mẫu tiết tấu cần biết
+p750|<0>Nốt đen chấm dôi</0>: một nốt duy nhất ngân dài suốt cả phách (3 nốt móc đơn).
+p751|<0>Ba nốt móc đơn</0>: "một-hai-ba".
+p752|<0>Nốt đen + nốt móc đơn</0>: dài-ngắn, giống như chú ngựa đang <1>phi nước kiệu</1>. Nốt đen bằng 2 nốt móc đơn, nốt móc đơn bằng 1: tổng cộng là 3 nốt móc đơn, tức là trọn một phách.
+p753|<0>Dấu lặng đen chấm dôi</0>: trọn một phách im lặng.
+p754|Tiếng ngựa phi, nét đặc trưng của nhịp 6/8
+p755|Tiết tấu "nốt đen + nốt móc đơn" là dấu ấn đặc trưng của nhịp 6/8. Bạn sẽ gặp nó trong các điệu gigue Ireland, các khúc ca thủy thủ và những bài đồng dao như <0>À la claire fontaine</0>. Ta-đa, ta-đa, ta-đa…
+p756|<0>Cạm bẫy:</0> chơi đen-móc đơn như hai nốt móc đơn đều nhau. Nốt đen dài <1>gấp đôi</1> nốt móc đơn đấy nhé.
+p757|<0>Ghi nhớ:</0> trong nhịp 6/8, nốt đen + nốt móc đơn kéo dài một phách, tương đương 3 nốt móc đơn: đó chính là nhịp ngựa phi.
+p758|Hãy cảm nhận hai nhịp đập lớn, mỗi nhịp được chia làm ba.
+p759|Ngựa phi, ba nốt móc đơn; nốt đen chấm dôi, rồi một phách lặng.
+p760|Trong nhịp 6/8, mẫu "nốt đen + nốt móc đơn" kéo dài…
+p761|Một phách (3 nốt móc đơn)
+p762|Hai phách
+p763|Nửa phách
+p764|2 móc đơn + 1 móc đơn = 3 móc đơn, tức là một phách phân ba.
+p765|Hai mươi giây thay đổi tất cả
+p766|Đứng trước một tiết tấu mới, bạn thường rất muốn chơi ngay lập tức. Tuy nhiên, chỉ <0>20 giây chuẩn bị</0> sẽ giúp bạn tránh được rất nhiều lỗi sai đấy.
+p767|Danh sách kiểm tra
+p768|Đọc <0>số chỉ nhịp</0> của ô nhịp: có bao nhiêu phách? Phân đôi (phách chia 2) hay phân ba (phách chia 3)?
+p769|Tìm các <0>đoạn khó</0>: nốt có chấm dôi, đảo phách, dấu lặng.
+p770|"Đọc" tiết tấu bằng một âm tiết, ví dụ như "ta", đồng thời đếm phách.
+p771|Chỉ sau đó mới chơi đúng theo nhịp độ nhé.
+p772|Tại sao phải xem số chỉ nhịp trước?
+p773|Bởi vì số chỉ nhịp cho biết cần đếm bao nhiêu phách và chia các phách ra sao. Không có nó, giống như đi du lịch mà chẳng biết mình đang đi đâu vậy.
+p774|<0>Mẹo nhỏ:</0> hãy lấy bút chì khoanh tròn các đoạn khó. Bạn sẽ nhận ra chúng chỉ trong nháy mắt và có thể tập riêng từng đoạn.
+p775|<0>Ghi nhớ:</0> khi gặp một tiết tấu mới, hãy đọc số chỉ nhịp trước tiên.
+p776|Hãy phân tích ô nhịp trước khi gõ nốt đầu tiên.
+p777|Đoạn khó: nốt đen chấm dôi - móc đơn ở giữa ô nhịp đầu tiên.
+p778|Nên làm gì đầu tiên khi gặp một tiết tấu mới?
+p779|Đọc số chỉ nhịp
+p780|Chơi nhanh nhất có thể
+p781|Chỉ nhìn vào ô nhịp cuối cùng
+p782|Số chỉ nhịp cho biết cần đếm bao nhiêu phách và chia chúng như thế nào.
+p783|Tổng hợp toàn bộ tiết tấu
+p784|Hoan hô bạn đã đi được tới đây! Thử thách cuối cùng này tổng hợp tất cả kiến thức về tiết tấu: phách, nốt móc đơn, nốt có chấm dôi, dấu lặng và các số chỉ nhịp khác nhau.
+p785|Luôn đếm <0>một ô nhịp trống</0> trước khi bắt đầu.
+p786|Hãy giữ đều phách <0>trong suốt</0> các dấu lặng và nốt dài.
+p787|Nếu bị lỡ nhịp, đừng dừng lại: <0>hãy bắt nhịp lại vào phách mạnh tiếp theo</0>.
+p788|Âm nhạc không bao giờ dừng lại
+p789|Ngay cả các nghệ sĩ lớn cũng có lúc mắc lỗi. Điểm khác biệt là họ vẫn tiếp tục chơi. Phách mạnh tiếp theo chính là điểm hẹn của bạn: bạn đợi phách "1" tiếp theo rồi hòa mình lại cùng bản nhạc.
+p790|<0>Mẹo nhỏ:</0> để tiến bộ, bạn hãy thường xuyên chơi lại các tiết tấu đã hoàn thành, nhưng mỗi lần nhanh hơn một chút nhé.
+p791|<0>Đến lượt bạn:</0> hãy nhắm tới điểm 5/5 trong bài đọc tiết tấu ở cấp độ "Nốt đen chấm dôi", rồi đến nhịp 6/8 nhé.
+p792|<0>Ghi nhớ:</0> nếu bị lỡ nhịp, hãy bắt nhịp lại vào phách mạnh tiếp theo thay vì dừng lại.
+p793|Phách trước, chi tiết sau.
+p794|Đen chấm dôi - móc đơn, các móc đơn, nốt đen; các móc đơn, dấu lặng đen, nốt trắng.
+p795|Bạn bị lỡ nhịp ở giữa bài tiết tấu. Phải làm gì?
+p796|Bắt nhịp lại vào phách mạnh tiếp theo
+p797|Dừng lại và bắt đầu lại từ đầu
+p798|Chơi nhanh hơn để bắt kịp
+p799|Phách mạnh tiếp theo là điểm hẹn của bạn: âm nhạc không dừng lại đâu.
+p800|Trầm hay bổng?
+p801|<0>Cao độ</0> của âm thanh cho biết âm thanh đó <1>trầm</1> hay <2>bổng</2>.
+p802|Âm thanh <0>trầm</0> giống như giọng ồm ồm, tiếng trống hay tiếng mèo kêu gừ gừ.
+p803|Âm thanh <0>bổng</0> giống như tiếng huýt sáo, tiếng chim hót hay tiếng chuông nhỏ.
+p804|Chú ý: trầm không có nghĩa là "to", và bổng không có nghĩa là "nhỏ". Một âm thanh có thể trầm mà rất êm dịu, hoặc bổng mà rất to.
+p805|Trên đàn piano
+p806|Trên đàn piano thật đơn giản: càng đi về phía <0>bên phải</0>, âm thanh càng <1>bổng</1>. Càng đi về phía <2>bên trái</2>, âm thanh càng <3>trầm</3>.
+p807|Trong ví dụ, bạn sẽ nghe ba nốt Đô: từ trầm nhất đến bổng nhất. Vẫn là cùng một nốt, nhưng ngày càng cao hơn.
+p808|Cách luyện tập
+p809|Hãy hát thầm nốt đầu tiên trong đầu. Sau đó tự hỏi: để hát tới nốt thứ hai, giọng của mình cần <0>lên cao</0> hay <1>xuống thấp</1>? Nếu giọng đi lên, nốt thứ hai sẽ bổng hơn.
+p810|<0>Ghi nhớ:</0> âm trầm thì "thấp" như giọng ồm ồm, âm bổng thì "cao" như tiếng huýt sáo. Trên đàn piano, âm thanh cao dần về phía bên phải.
+p811|Ba nốt Đô, từ trầm nhất đến bổng nhất.
+p812|Khoảng cách giữa hai nốt nhạc
+p813|Một <0>quãng</0> là khoảng cách giữa hai nốt nhạc: một bước ngắn, một bước nhảy dài… Nhận biết các quãng bằng tai giống như đoán được độ cao của bậc thang mà không cần nhìn vậy.
+p814|Mẹo của các nhạc sĩ: những bài hát
+p815|Để ghi nhớ, các nhạc sĩ gắn mỗi quãng với đoạn mở đầu của một giai điệu quen thuộc:
+p816|<0>quãng bốn</0> đi lên mở đầu bài <1>La Marseillaise</1>: "Al-lons";
+p817|<0>quãng năm</0> là bước nhảy ở đoạn đầu bài <1>Ah ! vous dirai-je maman</1>: Đô, Đô, <2>Son</2>, Son;
+p818|<0>quãng tám</0> nghe như cùng một nốt nhưng bổng hơn. Ta có cảm giác như nghe lại cùng một nốt vậy.
+p819|Quãng nhỏ và quãng lớn
+p820|Quãng càng nhỏ, các nốt càng "cọ xát" vào nhau. Quãng càng lớn, chúng càng có vẻ xa nhau, giống như hai người gọi nhau từ hai đầu khu vườn.
+p821|Trong ví dụ, hãy lắng nghe một quãng ba, một quãng năm và một quãng tám, mỗi quãng được chơi với hai nốt vang lên cùng lúc.
+p822|<0>Ghi nhớ:</0> quãng là khoảng cách giữa hai nốt nhạc. Quãng năm chính là đoạn mở đầu của "Ah ! vous dirai-je maman".
+p823|Một quãng ba, một quãng năm và một quãng tám, chơi cùng lúc.
+p824|Hai màu sắc hợp âm
+p825|Một <0>hợp âm</0> là nhiều nốt nhạc được chơi cùng một lúc. Hai nhóm hợp âm phổ biến nhất đều có "màu sắc" riêng:
+p826|một hợp âm <0>trưởng</0> thường nghe <1>tươi sáng</1> và vững vàng, như bầu trời xanh;
+p827|một hợp âm <0>thứ</0> có vẻ <1>trầm tối hơn</1>, man mác một chút, như một ngày mưa.
+p828|Chỉ một nốt thay đổi
+p829|Sự khác biệt giữa hai hợp âm chỉ nằm ở một nốt duy nhất: nốt ở giữa, gọi là <0>quãng ba</0>. Trong hợp âm thứ, nốt này thấp hơn <1>nửa cung</1>.
+p830|<0>Đô thứ</0>: Đô, Mi♭, Son. Chỉ có nốt Mi hạ xuống một nửa cung.
+p831|Chỉ khác nhau đúng một phím nhỏ… mà cả bầu không khí đã đổi khác!
+p832|Hãy nghe ví dụ: tươi sáng, rồi trầm tối hơn.
+p833|<0>Ghi nhớ:</0> trưởng = tươi sáng, thứ = trầm tối hơn. Chỉ có nốt ở giữa (quãng ba) thay đổi: nốt này thấp hơn nửa cung ở hợp âm thứ.
+p834|Tươi sáng, rồi trầm tối hơn.
+p835|Bước đi nhỏ nhất
+p836|<0>Nửa cung</0> là khoảng cách nhỏ nhất giữa hai nốt nhạc trên đàn piano. Đó là bước từ một phím sang phím <1>ngay liền kề</1>, dù là phím trắng hay phím đen.
+p837|Hai nửa cung tạo thành <0>một cung</0>.
+p838|Giữa các phím trắng
+p839|Hãy nhìn bàn phím: giữa hầu hết các phím trắng đều có một phím đen. Ví dụ từ Đô sang Rê, ta đi qua phím đen: có hai nửa cung, tức là <0>một cung</0>.
+p840|Nhưng ở hai vị trí, <0>không có</0> phím đen nào giữa hai phím trắng:
+p841|giữa <0>Mi và Fa</0>;
+p842|giữa <0>Si và Đô</0>.
+p843|Ở hai vị trí này, các phím trắng nằm sát nhau: đó là <0>nửa cung</0>.
+p844|Cung và nửa cung là những viên gạch của mọi nền âm nhạc: chính chúng tạo nên các gam và hợp âm. Bạn sẽ gặp lại chúng trong những bài học tiếp theo.
+p845|<0>Ghi nhớ:</0> nửa cung = từ một phím sang phím liền kề; một cung = hai nửa cung. Mi-Fa và Si-Đô là các nửa cung.
+p846|Mi-Fa và Si-Đô: hai nửa cung tự nhiên.
+p847|Thay đổi cao độ một chút
+p848|<0>Dấu hóa</0> là một ký hiệu nhỏ làm thay đổi cao độ của một nốt nhạc. Có ba dấu hóa:
+p849|<0>dấu thăng ♯</0> tăng nốt nhạc lên nửa cung;
+p850|<0>dấu giáng ♭</0> hạ nốt nhạc xuống nửa cung;
+p851|<0>dấu bình ♮</0> hủy bỏ dấu hóa: nốt nhạc trở lại tự nhiên.
+p852|<0>Đô♯</0> (Đô thăng) là phím đen ngay bên <1>phải</1> nốt Đô.
+p853|<0>Rê♭</0> (Rê giáng) là phím đen ngay bên <1>trái</1> nốt Rê.
+p854|Bạn có nhận ra không? Đó là <0>cùng một phím</0> đấy!
+p855|Hai tên gọi cho cùng một âm thanh
+p856|Đô♯ và Rê♭ nghe hoàn toàn giống nhau. Người ta gọi chúng là các nốt <0>đồng âm</0>. Giống như một người được gọi bằng tên thật hay biệt danh: vẫn là cùng một người thôi.
+p857|Việc chọn tên nào phụ thuộc vào bản nhạc, nhưng âm thanh thì không hề thay đổi.
+p858|<0>Ghi nhớ:</0> dấu thăng tăng lên nửa cung, dấu giáng hạ xuống nửa cung. Đô♯ và Rê♭ là cùng một phím: những nốt đồng âm.
+p859|Đô, Đô♯, Rê, Rê♭: Đô♯ và Rê♭ phát ra âm thanh giống hệt nhau.
+p860|Đếm để gọi tên
+p861|Để gọi tên một quãng, ta đếm các nốt từ trầm nhất đến bổng nhất, <0>tính cả hai nốt ở hai đầu</0>.
+p862|Ví dụ: từ Đô đến Mi, ta đếm Đô, Rê, Mi. Tổng cộng là <0>3 nốt</0>: đó là <1>quãng ba</1>.
+p863|Tên gọi các quãng
+p864|2 nốt: <0>quãng hai</0> (Đô-Rê)
+p865|6 nốt: <0>quãng sáu</0> (Đô-La)
+p866|7 nốt: <0>quãng bảy</0> (Đô-Si)
+p867|Một quãng ba luôn đi từ <0>dòng kẻ sang dòng kẻ</0> hoặc từ <1>khe sang khe</1> ngay liền kề. Một dấu hiệu nhận biết trực quan tuyệt vời!
+p868|<0>Mẹo nhỏ:</0> lỗi phổ biến nhất là quên đếm nốt đầu tiên. Hãy đặt ngón tay lên nốt đó và nói "một".
+p869|<0>Ghi nhớ:</0> ta đếm cả hai nốt của quãng. Đô-Rê-Mi = 3 nốt = quãng ba.
+p870|Một chiếc thang nốt nhạc
+p871|Một <0>gam</0> là một chuỗi nốt nhạc nối tiếp nhau, từng bậc từng bậc, trong phạm vi một quãng tám. Nhưng không phải bậc nào cũng có độ cao như nhau: có bậc rộng một cung, có bậc chỉ nửa cung.
+p872|Công thức của gam trưởng
+p873|Một gam trưởng <0>luôn luôn</0> tuân theo cùng một công thức khoảng cách:
+p874|<0>cung, cung, nửa cung, cung, cung, cung, nửa cung</0>
+p875|Chính công thức này tạo nên âm thanh vui tươi, quen thuộc của "Đô, Rê, Mi, Fa, Son, La, Si, Đô".
+p876|Vì sao Đô lại dễ đến thế
+p877|Khi bắt đầu từ nốt Đô, công thức này rơi trúng hoàn toàn vào các phím trắng: Đô Rê Mi Fa Son La Si Đô. Hai nửa cung rơi chính xác vào Mi-Fa và Si-Đô, những nơi không có phím đen.
+p878|Nếu bắt đầu từ một nốt khác, bạn cần thêm dấu thăng hoặc dấu giáng để đúng công thức. Ví dụ, gam Son trưởng cần có nốt Fa♯.
+p879|<0>Ghi nhớ:</0> gam trưởng luôn theo công thức cung, cung, nửa cung, cung, cung, cung, nửa cung. Bắt đầu từ Đô, đó chính là các phím trắng.
+p880|Gam Đô trưởng.
+p881|Những nốt nhạc cùng vang lên
+p882|Một <0>hợp âm</0> là nhiều nốt nhạc được chơi <1>cùng một lúc</1>. Hợp âm đơn giản nhất gọi là <2>hợp âm ba</2>: ba nốt xếp chồng lên nhau.
+p883|Cách tạo hợp âm
+p884|Ta bắt đầu từ một nốt, gọi là <0>nốt gốc</0>, rồi cứ cách một nốt lại chọn một nốt:
+p885|Đô (bỏ qua Rê) <0>Mi</0> (bỏ qua Fa) <1>Son</1>.
+p886|Ba nốt này được gọi là: nốt gốc (Đô), quãng ba (Mi) và quãng năm (Son).
+p887|Trên khuông nhạc, rất dễ nhận ra: ba nốt xếp chồng lên nhau như người tuyết, tất cả đều nằm trên dòng kẻ hoặc tất cả đều nằm trong khe.
+p888|Các hợp âm của gam Đô
+p889|Khi xây dựng một hợp âm trên mỗi nốt của gam Đô trưởng, chỉ dùng các phím trắng, ta có:
+p890|Đô, Fa và Son: <0>trưởng</0> (tươi sáng);
+p891|Rê, Mi và La: <0>thứ</0> (trầm tối hơn);
+p892|Si: <0>giảm</0> (căng thẳng).
+p893|Đô trưởng, Fa trưởng và Son trưởng là ba hợp âm "trụ cột": với chúng, bạn có thể đệm cho hàng trăm bài hát!
+p894|<0>Ghi nhớ:</0> một hợp âm ba xếp chồng ba nốt bằng cách bỏ cách một nốt mỗi lần: nốt gốc, quãng ba, quãng năm.
+p895|Đô trưởng, Fa trưởng và Son trưởng: ba hợp âm trụ cột.
+p896|Các ký hiệu ở đầu dòng
+p897|Ở đầu mỗi khuông nhạc, ngay sau khóa nhạc, đôi khi bạn thấy các dấu thăng hoặc dấu giáng. Đó là <0>hóa biểu</0>. Những dấu hóa này áp dụng cho <1>toàn bộ bản nhạc</1>, mà không cần phải viết lại trước mỗi nốt.
+p898|Hóa biểu cũng cho biết <0>giọng</0> của bản nhạc, tức là gam chính của bài.
+p899|Luôn theo cùng một thứ tự
+p900|Các <0>dấu thăng</0> luôn xuất hiện theo thứ tự này: <1>Fa Đô Son Rê La Mi Si</1>.
+p901|Các <0>dấu giáng</0> thì theo thứ tự ngược lại: <1>Si Mi La Rê Son Đô Fa</1>.
+p902|Tìm giọng của bản nhạc
+p903|Với các <0>dấu thăng</0>: giọng trưởng nằm cao hơn <1>dấu thăng cuối cùng nửa cung</1>. Chỉ có một dấu thăng Fa♯: cao hơn nửa cung là Son. Bản nhạc ở giọng <2>Son trưởng</2>.
+p904|Với các <0>dấu giáng</0>: giọng của bài chính là <1>dấu giáng áp chót</1>. Si♭ và Mi♭: dấu áp chót là Si♭, vậy là giọng <2>Si♭ trưởng</2>. (Nếu chỉ có một dấu giáng, đó là Fa trưởng, bạn hãy học thuộc nhé.)
+p905|<0>Ghi nhớ:</0> hóa biểu có hiệu lực cho cả bản nhạc. Một dấu thăng (Fa♯) = Son trưởng.
+p906|Một dấu thăng (Fa♯): Son trưởng.
+p907|Nhẹ hay mạnh: sắc thái
+p908|Các <0>sắc thái</0> biểu thị <1>âm lượng</1> của âm thanh. Chúng được viết bằng các chữ cái bắt nguồn từ tiếng Ý:
+p909|<0>p</0> (piano): nhẹ; <1>pp</1>: rất nhẹ;
+p910|<0>f</0> (forte): mạnh; <1>ff</1>: rất mạnh.
+p911|<0>Crescendo</0> nghĩa là "mạnh dần lên", từng chút một. <1>Decrescendo</1> thì ngược lại.
+p912|Thực ra, đàn piano có tên như vậy là vì: đây là nhạc cụ phím đầu tiên có thể chơi <0>piano</0> và <1>forte</1>, tức là nhẹ và mạnh!
+p913|Chậm hay nhanh: nhịp độ
+p914|<0>Nhịp độ</0> chính là tốc độ của bản nhạc. Từ này cũng được viết bằng tiếng Ý:
+p915|<0>Andante</0>: thong thả, như bước đi dạo;
+p916|<0>Allegro</0>: nhanh và vui tươi;
+p917|<0>Presto</0>: rất nhanh.
+p918|<0>Ghi nhớ:</0> p = nhẹ, f = mạnh; Adagio = chậm, Allegro = nhanh.
+p919|Đi lên hay đi xuống?
+p920|Khi nghe một giai điệu, điều đầu tiên đôi tai bạn cảm nhận được chính là <0>hướng đi</0> của nó. Không cần biết tên các nốt nhạc: bạn chỉ cần nhận ra giai điệu đang đi lên, đi xuống, hay giữ nguyên tại chỗ.
+p921|<0>Đi lên</0>: âm thanh trở nên cao hơn, nhẹ hơn, như một chú chim đang bay vút lên trời.
+p922|<0>Đi xuống</0>: âm thanh trở nên trầm hơn, dày hơn, như một quả bóng đang lăn xuống cầu thang.
+p923|<0>Giữ nguyên</0>: cùng một nốt nhạc được lặp lại ở cùng một cao độ.
+p924|Đường nét của giai điệu
+p925|Bằng cách theo dõi hướng đi của từng nốt nhạc, bạn sẽ thấy được <0>đường nét</0> của giai điệu: hình dáng lên và xuống của nó, giống như sườn núi vậy.
+p926|Đường nét này giúp ích rất nhiều để nhận biết và nhớ lại một giai điệu.
+p927|<0>Mẹo nhỏ:</0> khi nghe, bạn hãy dùng tay vẽ giai điệu trong không khí: tay đưa lên khi âm thanh đi lên, tay hạ xuống khi âm thanh đi xuống.
+p928|<0>Đến lượt bạn:</0> hãy nghe ví dụ và nói ở mỗi nốt: "lên", "xuống" hoặc "giữ nguyên".
+p929|<0>Ghi nhớ:</0> giai điệu đi từ trầm lên bổng là đi lên; từ bổng xuống trầm là đi xuống.
+p930|Hãy lắng nghe đường nét: đi lên, đi xuống, rồi lại đi lên tiếp.
+p931|Xuống, xuống, giữ nguyên, xuống, rồi lại lên hai lần.
+p932|Một giai điệu bắt đầu từ âm trầm và kết thúc ở âm bổng. Hướng đi chung của nó là…
+p933|Đi lên
+p934|Đi xuống
+p935|Đứng yên
+p936|Từ trầm lên bổng, giai điệu đang đi lên.
+p937|<0>Quãng hai</0> là bước đi nhỏ nhất của một giai điệu: hai nốt liền kề nhau, ví dụ như Đô-Rê. Khi hát một gam, chúng ta tiến từng bước quãng hai một.
+p938|Hai độ rộng của quãng hai
+p939|<0>Quãng hai trưởng</0> rộng <1>1 cung</1>: Đô-Rê, Fa-Son. Đó là một bước đi rõ ràng, dứt khoát.
+p940|<0>Quãng hai thứ</0> rộng <1>½ cung</1>: Mi-Fa, Si-Đô. Đó là một bước đi rất nhỏ, hơi căng một chút, như hai nốt nhạc đang cọ xát vào nhau.
+p941|Trên đàn piano, Mi-Fa và Si-Đô là hai vị trí mà hai phím trắng liền sát nhau, không có phím đen ở giữa. Đó là hai nửa cung tự nhiên.
+p942|Những mốc quen thuộc
+p943|Quãng hai trưởng chính là đoạn mở đầu của một gam: bạn hãy hát "Đô-Rê".
+p944|Quãng hai thứ gợi nhớ đến điệu nhạc trong bộ phim <0>Hàm cá mập</0>: hai nốt trầm cọ xát vào nhau, ngày càng nhanh hơn…
+p945|<0>Mẹo nhỏ:</0> nếu hai nốt nghe như "dính liền" vào nhau, đó là một quãng hai thứ.
+p946|<0>Ghi nhớ:</0> giữa Mi và Fa là một quãng hai thứ (½ cung); giữa Đô và Rê là một quãng hai trưởng (1 cung).
+p947|Lần nghe thứ nhất: quãng hai thứ. Lần thứ hai: quãng hai trưởng.
+p948|Đô-Rê (quãng hai trưởng), rồi đến Mi-Fa (quãng hai thứ, khít hơn).
+p949|Giữa Mi và Fa là…
+p950|Một quãng hai thứ (½ cung)
+p951|Một quãng hai trưởng (1 cung)
+p952|Mi-Fa và Si-Đô là hai nửa cung tự nhiên của gam.
+p953|Hai quãng nghe khá giống nhau
+p954|<0>Quãng hai</0> và <1>quãng ba</1> là hai quãng ngắn rất dễ nhầm lẫn. Dù vậy, bạn sẽ nghe ra sự khác biệt rất rõ khi biết mình cần chú ý điều gì.
+p955|<0>Quãng hai</0>: hai nốt dính liền nhau. Bạn "lướt" từ nốt thứ nhất sang nốt thứ hai.
+p956|<0>Quãng ba</0>: đây là một bước nhảy nhỏ. Bạn cảm thấy thiếu một nốt ở giữa.
+p957|Nốt nhạc còn thiếu
+p958|Giữa Đô và Mi có một nốt Rê. Giữa Đô và Rê thì không có gì cả. Toàn bộ bí quyết là đây: quãng ba <0>nhảy cóc</0> qua một nốt, còn quãng hai thì không bỏ qua nốt nào.
+p959|Điều này giống như bước cách một bậc cầu thang, so với việc bước từng bậc một.
+p960|Quãng ba ở khắp mọi nơi
+p961|Quãng ba là quãng của chuông cửa và các bài đồng dao. Tiếng "cúc cu" của chim cúc cu là một quãng ba đi xuống: Son-Mi.
+p962|<0>Mẹo nhỏ:</0> hãy hát thầm trong đầu một nốt ở giữa hai nốt đó. Nếu nốt ấy "vừa vặn" ở giữa, đó là quãng ba. Nếu không thể chèn thêm nốt nào, đó là quãng hai.
+p963|<0>Đến lượt bạn:</0> hãy hát "cúc cu" nào: bạn vừa hát một quãng ba đấy!
+p964|<0>Ghi nhớ:</0> trong một quãng ba, ta có thể hát một nốt ở giữa hai nốt. Đô-Mi: nốt Rê nằm vừa vặn ở giữa.
+p965|Ba ví dụ để so sánh: quãng hai, quãng ba, quãng ba.
+p966|Đô-Rê (quãng hai) rồi Đô-Mi (quãng ba): bạn có nghe thấy nốt Rê bị thiếu không?
+p967|Làm sao để phân biệt quãng ba với quãng hai?
+p968|Ta có thể hát một nốt ở giữa hai nốt
+p969|Hai nốt giống hệt nhau
+p970|Quãng đó luôn đi xuống
+p971|Quãng ba nhảy qua một nốt: bạn có thể chèn nốt Rê vào giữa Đô và Mi.
+p972|Một quãng như tiếng gọi
+p973|<0>Quãng bốn đúng</0> rộng 5 nửa cung: ví dụ như Đô-Fa hoặc Son-Đô. Khi đi lên, nó nghe như một <1>tiếng gọi</1>, một khởi đầu tràn đầy năng lượng, giống như tiếng kèn trumpet loan báo tin mừng vậy.
+p974|Những giai điệu bắt đầu bằng một quãng bốn
+p975|<0>La Marseillaise</0>: "Allons en-<1>fants</1>". Chữ "Allons en-" ở nốt Rê, và "fants" nhảy vọt lên nốt Son: một quãng bốn mở đầu cho bài quốc ca.
+p976|Khúc <0>Hành khúc đám cưới</0> của Wagner, thường vang lên trong lễ cưới: "Here comes the bride".
+p977|<0>Ce n'est qu'un au revoir</0>, bài hát lúc chia tay.
+p978|Phương pháp nhớ qua bài hát
+p979|Các nhạc sĩ không học các quãng bằng cách tính toán. Họ liên tưởng chúng với đoạn mở đầu của những bài hát mà họ thuộc làu. Khi nghe thấy một bước nhảy, bạn hãy hát thầm trong đầu đoạn đầu bài hát: nếu thấy khớp, bạn đã tìm ra rồi đấy!
+p980|<0>Mẹo nhỏ:</0> hãy gắn mỗi quãng với một giai điệu mà <1>chính bạn</1> biết rất rõ. Đó là cách học hiệu quả nhất.
+p981|<0>Ghi nhớ:</0> quãng bốn đi lên là đoạn mở đầu của La Marseillaise: "Allons en-fants".
+p982|Cùng một quãng, lúc đầu đi lên rồi sau đó đi xuống.
+p983|Son-Đô rồi Đô-Fa: hai quãng bốn đi lên, giống như một tiếng gọi.
+p984|Giai điệu nào bắt đầu bằng một quãng bốn đi lên?
+p985|La Marseillaise ("Allons en-fants")
+p986|"Allons en-" ở nốt Rê, rồi "fants" ở nốt Son: một quãng bốn mở đầu bài quốc ca.
+p987|Một quãng vững chãi
+p988|<0>Quãng năm đúng</0> rộng 7 nửa cung: ví dụ như Đô-Son. Sau quãng tám, đây là quãng <1>vững vàng</1> nhất. Nó nghe có vẻ "rỗng", rộng mở và chắc chắn, tựa như một không gian rộng lớn.
+p989|Hai cách lắng nghe
+p990|<0>Từng nốt một</0> (giai điệu): đó là đoạn mở đầu của bài <1>Ah ! vous dirai-je maman</1>. Đô, Đô, <2>Son</2>, Son: quãng năm xuất hiện ngay từ nốt thứ 3.
+p991|<0>Hai nốt vang lên cùng lúc</0> (hòa âm): đó là "quãng năm dây buông" của kèn túi và âm nhạc thời Trung Cổ, ngân vang râm ran bên dưới giai điệu.
+p992|Bộ khung của một hợp âm
+p993|Quãng năm chính là phần đáy và phần đỉnh của một hợp âm: Đô-Mi-Son mà không có nốt Mi. Chính vì thế mà nó nghe rất vững chãi: nó là bộ khung của hợp âm, khi chưa mang màu sắc trưởng hay thứ.
+p994|<0>Mẹo nhỏ:</0> hãy hát "Ah vous di-rai" bắt đầu từ nốt đầu tiên bạn nghe thấy. Nếu âm tiết thứ 3 rơi đúng vào nốt thứ hai, đó chính là một quãng năm.
+p995|<0>Ghi nhớ:</0> quãng năm chính là phần mở đầu của "Ah ! vous dirai-je maman": Đô, Đô, Son.
+p996|Đô-Son: quãng năm. Sau đó hãy nghe Son-Đô.
+p997|Hai quãng năm được chơi cùng lúc: Đô-Son, rồi Rê-La. Một âm thanh rỗng và vững vàng.
+p998|Bài đồng dao nào bắt đầu bằng một quãng năm?
+p999|Đô-Đô-Son-Son: quãng năm xuất hiện ngay từ nốt thứ 3.
+p1000|Hai người hàng xóm cần phân biệt
+p1001|Quãng bốn (5 nửa cung) và quãng năm (7 nửa cung) không cách nhau quá xa. Nhưng tính chất của chúng lại hoàn toàn khác nhau:
+p1002|<0>quãng bốn</0> nghe như một <1>khởi đầu</1>: nó thôi thúc đi tiếp, giống như một câu hỏi;
+p1003|<0>quãng năm</0> nghe <1>rộng rãi</1> và vững vàng hơn, gần giống như một điểm đến.
+p1004|Thử nghiệm với hai bài hát
+p1005|Khi nghe nốt đầu tiên, bạn hãy hát thầm trong đầu:
+p1006|“Allons en-<0>fants</0>” (quốc ca Pháp): đó là một <1>quãng bốn</1>;
+p1007|“Ah vous <0>di</0>-rai” (bài hát thiếu nhi): đó là một <1>quãng năm</1>.
+p1008|Bài hát nào “khớp” với nốt thứ hai sẽ cho bạn câu trả lời.
+p1009|<0>Mẹo nhỏ:</0> quãng năm rộng hơn một chút. Nếu bạn phân vân, hãy tự hỏi xem bước nhảy nghe “rộng và vững vàng” (quãng năm) hay “ngắn hơn và vút lên” (quãng bốn).
+p1010|<0>Cạm bẫy:</0> quãng bốn đi lên và quãng năm đi xuống có thể rơi vào cùng một nốt, ví dụ từ Đô lên Fa, hoặc từ Đô xuống Fa trầm. Hãy lắng nghe <1>độ rộng của bước nhảy</1>, chứ không chỉ nốt kết thúc nhé.
+p1011|<0>Ghi nhớ:</0> quãng bốn đúng = 5 nửa cung, quãng năm đúng = 7 nửa cung.
+p1012|Hai bước nhảy: 4 rồi đến 5 theo tên các nốt nhạc.
+p1013|Đô-Fa (quãng bốn) rồi Đô-Son (quãng năm): quãng năm rộng hơn một chút.
+p1014|Có bao nhiêu nửa cung trong một quãng năm đúng?
+p1015|Bước nhảy dài đầy cảm xúc
+p1016|<0>Quãng sáu</0> là một bước nhảy lớn, rất giàu cảm xúc. Người ta thường thấy nó ở đầu các bản tình ca và các giai điệu nổi tiếng, vì nó tạo cảm giác bay bổng và dạt dào cảm xúc.
+p1017|Hai loại quãng sáu
+p1018|<0>Quãng sáu trưởng</0> (9 nửa cung): Đô-La. Quãng này tươi sáng, tràn đầy hy vọng. Đô, Rê, Mi, Fa, Son, La: 6 nốt nhạc, vì thế mà có tên gọi này.
+p1019|<0>Quãng sáu thứ</0> (8 nửa cung): Mi-Đô. Quãng này êm dịu hơn, hơi thoáng buồn.
+p1020|Quãng ba đảo ngược
+p1021|Đây là một mẹo rất hay: quãng sáu chính là quãng ba “đảo ngược”. Lấy Đô-Mi, một quãng ba. Nâng nốt Đô lên một quãng tám: bạn sẽ có Mi-Đô, một quãng sáu!
+p1022|Quãng ba trưởng khi đảo ngược sẽ thành quãng sáu thứ, còn quãng ba thứ đảo ngược sẽ thành quãng sáu trưởng.
+p1023|<0>Mẹo nhỏ:</0> quãng sáu trưởng đi lên chính là bước đệm mở đầu của rất nhiều bản tình ca. Bạn hãy thử tìm một bài mà mình biết nhé!
+p1024|<0>Ghi nhớ:</0> từ Đô lên La, ta nghe thấy một quãng sáu trưởng (9 nửa cung).
+p1025|Hãy so sánh quãng sáu thứ và quãng sáu trưởng.
+p1026|Đô-La (quãng sáu trưởng), rồi Mi-Đô (quãng sáu thứ).
+p1027|Từ Đô lên La, ta nghe thấy quãng nào?
+p1028|Quãng sáu trưởng
+p1029|Quãng năm
+p1030|Quãng bảy
+p1031|Đô-Rê-Mi-Fa-Son-La: 6 nốt nhạc, quãng sáu trưởng (9 nửa cung).
+p1032|Gần chạm quãng tám
+p1033|<0>Quãng bảy</0> gần như là một quãng tám… nhưng chưa tới. Và chính cái “chưa tới” ấy khiến nó trở nên <1>căng thẳng</1>. Nó làm ta muốn tiến thêm một chút nữa để chạm tới quãng tám.
+p1034|Giống như một câu nói dừng lại ngay trước từ cuối cùng: ta cứ ngóng chờ đoạn tiếp theo!
+p1035|Hai loại quãng bảy
+p1036|<0>Quãng bảy trưởng</0> (11 nửa cung): Đô-Si. Nó rất căng thẳng, chỉ cách quãng tám đúng một nửa cung: hai nốt nhạc nghe như “cọ xát” vào nhau.
+p1037|<0>Quãng bảy thứ</0> (10 nửa cung): Đô-Si♭. Quãng này êm dịu hơn và mang màu sắc đặc trưng của nhạc blues và jazz.
+p1038|Bạn hãy hát thầm quãng tám trong đầu, phía trên nốt đầu tiên. Nếu nốt bạn nghe thấy nằm <0>ngay sát dưới</0> quãng tám đó, thì đó là quãng bảy trưởng. Thấp hơn một chút nữa là quãng bảy thứ.
+p1039|<0>Mẹo nhỏ:</0> sau một quãng bảy trưởng, tai bạn sẽ rất muốn nghe nốt quãng tám tiếp theo. Cảm giác háo hức này chính là một dấu hiệu tuyệt vời.
+p1040|<0>Ghi nhớ:</0> quãng bảy trưởng nghe rất căng thẳng, nằm ngay sát dưới quãng tám.
+p1041|Hai quãng bảy, sau đó bạn có thể hình dung ra quãng tám.
+p1042|Đô-Si (quãng bảy trưởng), rồi Đô-Si♭ (quãng bảy thứ).
+p1043|Quãng bảy trưởng nghe…
+p1044|Rất căng thẳng, ngay sát dưới quãng tám
+p1045|Hoàn toàn ổn định
+p1046|Giống như hai nốt giống hệt nhau
+p1047|Chỉ cách quãng tám nửa cung, quãng này nghe như “cọ xát” và đòi hỏi được giải tỏa về quãng tám.
+p1048|Cùng một nốt, nhưng cao hơn
+p1049|<0>Quãng tám</0> kết nối hai nốt nhạc mang <1>cùng một tên gọi</1>: một nốt Đô trầm và một nốt Đô cao, một nốt La và nốt La tiếp theo. Một nốt có cao độ cao gấp đôi nốt kia.
+p1050|Chúng giống nhau đến mức tai bạn gần như nghe chúng thành một nốt duy nhất. Đó cũng là lý do vì sao chúng có cùng tên gọi!
+p1051|Một quãng tám, tám nốt nhạc
+p1052|Từ Đô đến Đô, ta đếm Đô, Rê, Mi, Fa, Son, La, Si, Đô: 8 nốt nhạc. Vì thế có tên gọi là “octave” (“octo” nghĩa là tám trong tiếng Latinh, giống như bạch tuộc có tám xúc tu).
+p1053|Bạn nghe thấy mỗi ngày
+p1054|Khi một người nam và một người nữ cùng hát “chung” một giai điệu, họ không thực sự hát cùng nốt: giọng nữ thường cao hơn một quãng tám. Vậy mà ta vẫn có cảm giác họ đang hát đồng thanh.
+p1055|<0>Mẹo nhỏ:</0> nếu hai nốt vang lên cùng lúc nghe như hòa làm một, đó chắc chắn là một quãng tám.
+p1056|<0>Ghi nhớ:</0> hai nốt cách nhau một quãng tám có cùng tên: Đô-Đô, La-La.
+p1057|Đô-Đô rồi Rê-Rê: cùng tên, khác quãng tám.
+p1058|Đô, rồi Đô cao, sau đó là cả hai cùng vang lên: chúng hòa quyện vào nhau.
+p1059|Hai nốt cách nhau một quãng tám sẽ có…
+p1060|Cùng tên gọi
+p1061|Tên gọi liền kề
+p1062|Luôn mang tên Đô
+p1063|Đô-Đô, La-La… quãng tám kết nối hai nốt có cùng tên.
+p1064|Nốt nhạc tạo nên màu sắc
+p1065|Hợp âm <0>trưởng</0> nghe tươi sáng, còn hợp âm <1>thứ</1> nghe trầm lắng hơn. Toàn bộ sự khác biệt này nằm ở một nốt duy nhất: <2>quãng ba</2>, nốt ở giữa của hợp âm.
+p1066|Hai quãng ba
+p1067|<0>Quãng ba trưởng</0> gồm <1>4 nửa cung</1>: Đô-Mi. Màu sắc của nó tươi sáng và vui tươi.
+p1068|<0>Quãng ba thứ</0> gồm <1>3 nửa cung</1>: Đô-Mi♭. Màu sắc của nó trầm tối, hơi buồn.
+p1069|Chỉ chênh lệch một nửa cung… mà toàn bộ bầu không khí thay đổi, như một áng mây che khuất mặt trời.
+p1070|Cảm nhận bằng tai trước khi tính toán
+p1071|Trước tiên hãy nghe riêng hai quãng ba trong ví dụ, sau đó nghe cách chúng tạo màu cho toàn bộ hợp âm. Chỉ cần luyện tập một chút, bạn sẽ nhận ra màu sắc ấy trong chớp mắt.
+p1072|<0>Mẹo nhỏ:</0> đừng cố đếm các nửa cung. Bạn chỉ cần tự hỏi: nghe vui hay nghe buồn hơn?
+p1073|<0>Ghi nhớ:</0> quãng ba thứ = 3 nửa cung (trầm tối); quãng ba trưởng = 4 nửa cung (tươi sáng).
+p1074|Hãy lắng nghe màu sắc tổng thể trước khi tìm nốt ở giữa.
+p1075|Có bao nhiêu nửa cung trong một quãng ba thứ?
+p1076|Hợp âm của ánh nắng
+p1077|Một <0>hợp âm trưởng</0> gồm ba nốt xếp chồng lên nhau: đầu tiên là một <1>quãng ba trưởng</1> (4 nửa cung), rồi đến một <2>quãng ba thứ</2> (3 nửa cung) ở phía trên.
+p1078|<0>Fa trưởng</0>: Fa, La, Đô.
+p1079|<0>Son trưởng</0>: Son, Si, Rê.
+p1080|Màu sắc của hợp âm
+p1081|Hợp âm trưởng nghe <0>vững vàng</0>, <1>tươi sáng</1> và <2>trọn vẹn</2>. Khi nghe thấy, ta có cảm giác mọi thứ đều đã về đúng chỗ, âm nhạc thật “êm xuôi”.
+p1082|Đó là lý do hợp âm này xuất hiện ở đoạn kết của hầu hết các bản nhạc, và trong gần như mọi bài hát vui tươi.
+p1083|Cùng màu sắc, khác cao độ
+p1084|Dù hợp âm được xây dựng từ Đô, Fa hay Son, nó vẫn giữ nguyên một màu sắc. Chỉ có cao độ thay đổi, giống như một bài hát được cất lên ở tông cao hơn hay trầm hơn.
+p1085|<0>Đến lượt bạn:</0> hãy nghe ba hợp âm trưởng trong ví dụ nhé. Cùng mang màu sắc tươi sáng, nhưng ở ba cao độ khác nhau.
+p1086|<0>Ghi nhớ:</0> hợp âm trưởng = quãng ba trưởng + quãng ba thứ. Son trưởng = Son, Si, Rê.
+p1087|Đô trưởng, Fa trưởng, Son trưởng: cùng một màu sắc tươi sáng.
+p1088|Những nốt nào tạo nên hợp âm Son trưởng?
+p1089|Son - Si - Rê
+p1090|Son - Si♭ - Rê
+p1091|Son - La - Si
+p1092|Son-Si (quãng ba trưởng) rồi đến Si-Rê (quãng ba thứ).
+p1093|Hợp âm của cơn mưa
+p1094|<0>Hợp âm thứ</0> sử dụng các thành phần y như hợp âm trưởng, nhưng <1>theo thứ tự ngược lại</1>: đầu tiên là một <2>quãng ba thứ</2> (3 nửa cung) ở dưới, rồi đến một <3>quãng ba trưởng</3> (4 nửa cung) ở trên.
+p1095|<0>La thứ</0>: La, Đô, Mi.
+p1096|<0>Rê thứ</0>: Rê, Fa, La.
+p1097|Hợp âm thứ nghe <0>trầm lắng</0> hơn, <1>êm dịu</1> hơn, đôi khi <2>hoài niệm</2>. Nó không nhất thiết phải buồn: nó có thể huyền bí, dịu dàng hoặc mơ màng.
+p1098|Chỉ một nốt nhạc thay đổi
+p1099|So với hợp âm trưởng trên cùng nốt nhạc, chỉ có nốt ở giữa thay đổi: nốt đó đi xuống nửa cung. Hãy so sánh Đô-Mi-Son (trưởng) và Đô-Mi♭-Son (thứ): chỉ một nửa cung thôi đã thay đổi toàn bộ tính chất.
+p1100|<0>Mẹo nhỏ:</0> hãy tập trung vào nốt ở giữa khi nghe ví dụ. Nốt này chính là nốt "tắt đèn" đấy.
+p1101|<0>Ghi nhớ:</0> hợp âm thứ = quãng ba thứ + quãng ba trưởng. La thứ = La, Đô, Mi.
+p1102|Hãy so sánh hai hợp âm bằng cách tập trung vào nốt ở giữa.
+p1103|La thứ, Rê thứ, Mi thứ: cùng một màu sắc trầm tối.
+p1104|Những nốt nhạc nào tạo thành hợp âm La thứ?
+p1105|La - Đô - Mi
+p1106|La - Đô♯ - Mi
+p1107|La - Si - Đô
+p1108|La-Đô (quãng ba thứ) rồi Đô-Mi (quãng ba trưởng).
+p1109|Hợp âm của sự hồi hộp
+p1110|<0>Hợp âm giảm</0> xếp chồng <1>hai quãng ba thứ</1> lên nhau. Ví dụ, <2>Si giảm</2>: Si, Rê, Fa (Si-Rê là một quãng ba thứ, Rê-Fa cũng vậy).
+p1111|Quãng năm của hợp âm này (Si-Fa) nhỏ hơn bình thường: nó bị "giảm", nên hợp âm có tên gọi như vậy.
+p1112|Hợp âm này nghe <0>căng thẳng</0>, <1>không ổn định</1>, hơi <2>đáng sợ</2>. Trong phim, nó thường đi kèm với những khoảnh khắc hồi hộp: tiếng cửa kêu cót két, nhân vật phản diện đang đến gần…
+p1113|Một hợp âm muốn chuyển động
+p1114|Hợp âm giảm hầu như không bao giờ được dùng để kết thúc một bản nhạc. Nó tạo ra một <0>sự căng thẳng</0> cần được giải tỏa, thường chuyển sang hợp âm cao hơn nó nửa cung: Si giảm → Đô trưởng. Hãy nghe ví dụ: sự căng thẳng, rồi đến sự nhẹ nhõm.
+p1115|<0>Mẹo nhỏ:</0> nếu một hợp âm cho bạn cảm giác nó "phải" đi tiếp đến đâu đó, hãy nghĩ ngay đến hợp âm giảm.
+p1116|<0>Ghi nhớ:</0> một hợp âm giảm được tạo thành từ hai quãng ba thứ: Si, Rê, Fa.
+p1117|Hãy so sánh một hợp âm ba giảm và một hợp âm ba trưởng.
+p1118|Si giảm (căng thẳng), rồi giải tỏa về Đô trưởng.
+p1119|Một hợp âm giảm được tạo thành từ…
+p1120|Hai quãng ba thứ
+p1121|Hai quãng ba trưởng
+p1122|Một quãng ba trưởng rồi đến một quãng ba thứ
+p1123|Si-Rê (thứ) + Rê-Fa (thứ): Si giảm.
+p1124|Hợp âm mộng mơ
+p1125|<0>Hợp âm tăng</0> xếp chồng <1>hai quãng ba trưởng</1>. Ví dụ, <2>Đô tăng</2>: Đô, Mi, Son♯ (Đô-Mi là một quãng ba trưởng, Mi-Son♯ cũng vậy).
+p1126|Quãng năm của nó (Đô-Son♯) rộng hơn bình thường: nó được "tăng".
+p1127|Hợp âm này nghe <0>lạ lẫm</0>, <1>bồng bềnh</1>, <2>huyền bí</2>, như thể mặt đất đang rung chuyển nhẹ. Chúng ta thường nghe thấy nó trong âm nhạc thần tiên, phép thuật, hoặc dùng để chuyển mượt mà từ hợp âm này sang hợp âm khác.
+p1128|So sánh với hợp âm trưởng
+p1129|Đô trưởng là Đô-Mi-Son. Đô tăng là Đô-Mi-Son♯: chỉ có nốt ở trên cùng thăng lên nửa cung. Hãy nghe ví dụ: hợp âm vững vàng đột nhiên trở nên bồng bềnh.
+p1130|<0>Cạm bẫy:</0> nhầm lẫn nó với hợp âm giảm. Hợp âm giảm thì <1>căng thẳng và u tối</1>; hợp âm tăng thì <2>rộng mở và tươi sáng</2>, nhưng không ổn định.
+p1131|<0>Ghi nhớ:</0> một hợp âm tăng được tạo thành từ hai quãng ba trưởng: Đô tăng = Đô, Mi, Son♯.
+p1132|So sánh hợp âm trưởng và tăng: nốt cuối cùng đi lên nửa cung.
+p1133|Đô trưởng, rồi đến Đô tăng: chỉ có nốt Son tăng lên thành Son♯.
+p1134|Những nốt nhạc nào tạo thành hợp âm Đô tăng?
+p1135|Nốt nhạc đặt tên
+p1136|Trong một hợp âm, có một nốt quan trọng hơn các nốt khác: <0>nốt gốc</0>. Chính nốt này đặt tên cho hợp âm. Trong Đô-Mi-Son, nốt gốc là <1>Đô</1>: đó là hợp âm Đô.
+p1137|Khi hợp âm bị đảo
+p1138|Các nốt trong một hợp âm không phải lúc nào cũng được xếp theo thứ tự. Bạn có thể chơi Mi-Son-Đô thay vì Đô-Mi-Son: đó vẫn là hợp âm Đô, chỉ là được <0>đảo</0>. Lúc này nốt gốc không còn ở dưới cùng nữa.
+p1139|Để tìm lại nốt gốc, hãy xếp các nốt theo quãng ba: Mi-Son-Đô trở thành Đô-Mi-Son. Nốt ở dưới cùng của chồng nốt này, nốt Đô, chính là nốt gốc.
+p1140|Lắng nghe hợp âm.
+p1141|Hát nốt <0>trầm</0> nhất, rồi hát nốt <1>vững vàng</1> nhất.
+p1142|Nếu hợp âm nghe thật "vững chãi" trên nốt trầm của nó, thì nốt đó chính là nốt gốc.
+p1143|<0>Mẹo nhỏ:</0> trong một hợp âm đảo, có một "khoảng trống" quãng tư. Nốt gốc là nốt nằm ngay trên khoảng trống đó: trong Mi-Son-Đô, khoảng trống là Son-Đô, vậy nốt gốc là Đô.
+p1144|<0>Ghi nhớ:</0> nốt gốc của Mi-Son-Đô là Đô: đây là hợp âm Đô đảo.
+p1145|Hai hợp âm ba dịch giọng: hãy tìm điểm tựa của chúng.
+p1146|Đô-Mi-Son rồi đến nốt gốc Đô của nó; khi đảo (Mi-Son-Đô), nốt gốc ở trên cùng.
+p1147|Nốt gốc của hợp âm Mi - Son - Đô là nốt nào?
+p1148|Đó là hợp âm Đô đảo: khi xếp theo quãng ba, ta được Đô-Mi-Son.
+p1149|Dấu câu của âm nhạc
+p1150|Một câu nhạc kết thúc giống như một câu văn: đôi khi bằng dấu chấm, đôi khi bằng dấu phẩy, đôi khi bằng dấu chấm cảm. Phần kết thúc này được gọi là <0>thể kết</0>.
+p1151|Bốn thể kết
+p1152|<0>Thể kết hoàn hảo</0> (hợp âm V rồi đến hợp âm I): đây là một <1>dấu chấm hết</1>. Ta cảm thấy bài nhạc thực sự đã kết thúc. Ở giọng Đô: Son, rồi đến Đô.
+p1153|<0>Thể kết lửng</0> (dừng lại ở hợp âm V): đây là một <1>dấu phẩy</1>. Câu nhạc vẫn còn bỏ ngỏ, ta chờ đợi phần tiếp theo.
+p1154|<0>Thể kết bổ sung</0> (hợp âm IV rồi đến hợp âm I): một kết thúc nhẹ nhàng, giống như tiếng "a-men" ở cuối các bài thánh ca.
+p1155|<0>Thể kết bất ngờ</0> (hợp âm V rồi đến hợp âm VI): một sự <1>bất ngờ</1>! Ta đang chờ kết bài, nhưng âm nhạc lại rẽ sang hướng khác.
+p1156|Các chữ số La Mã chỉ vị trí của hợp âm trong gam: I được dựng trên nốt thứ 1 (Đô), IV trên nốt thứ 4 (Fa), V trên nốt thứ 5 (Son), VI trên nốt thứ 6 (La).
+p1157|<0>Mẹo nhỏ:</0> hãy tự hỏi: "Liệu âm nhạc có thể dừng ở đây không?" Nếu có, đó là thể kết hoàn hảo hoặc bổ sung. Nếu không, đó là thể kết lửng hoặc bất ngờ.
+p1158|<0>Ghi nhớ:</0> thể kết hoàn hảo (V → I) nghe như một dấu chấm hết.
+p1159|Hai kiểu kết hợp âm: hãy lắng nghe đặc biệt cảm giác nghỉ ngơi.
+p1160|Đô, Son, Đô: thể kết hoàn hảo, mang tính kết thúc rất rõ ràng.
+p1161|Đô, Fa, Son: thể kết lửng vẫn còn bỏ ngỏ.
+p1162|Thể kết nào nghe như một dấu chấm hết?
+p1163|Thể kết hoàn hảo (V → I)
+p1164|Thể kết lửng
+p1165|Thể kết bất ngờ
+p1166|Âm át rồi đến âm chủ: kết luận mạnh mẽ nhất.
+p1167|Ghi nhớ một giai điệu ngắn
+p1168|Để ghi nhớ một giai điệu, tai của bạn cần có <0>các điểm tựa</0>, giống như các chỗ bám trên tường leo núi. Chỉ với 3 nốt nhạc, ba câu hỏi là đủ.
+p1169|Hãy nhớ <0>nốt đầu tiên</0>: hát thầm nốt đó trong đầu.
+p1170|Lắng nghe <0>hướng đi</0> của từng bước: đi lên hay đi xuống?
+p1171|Ước lượng <0>độ lớn</0> của từng bước: một bước nhỏ (các nốt liền kề) hay một bước nhảy?
+p1172|Với điểm xuất phát và đường nét giai điệu, bạn đã có đủ mọi thứ. Ví dụ: Đô, rồi nhảy nhẹ lên trên (Mi), rồi bước một bước xuống dưới (Rê).
+p1173|Không cần nhớ tên nốt
+p1174|Mới đầu, bạn chưa cần biết tên các nốt nhạc đâu. Điểm xuất phát và đường nét giai điệu là đủ để bạn nhận ra đáp án đúng.
+p1175|<0>Mẹo nhỏ:</0> hãy nhẩm hát giai điệu ngay sau khi nghe. Giọng hát của bạn sẽ "khóa chặt" trí nhớ, giống như khi ta nhẩm lại một số điện thoại vậy.
+p1176|<0>Ghi nhớ:</0> để nhớ 3 nốt: nốt đầu tiên, rồi hướng đi và độ lớn của từng bước.
+p1177|Hãy nghe giai điệu ngắn này rồi lặp lại trong đầu.
+p1178|Đô, Mi (nhảy nhẹ lên trên), Rê (bước một bước xuống dưới).
+p1179|Điều gì giúp ghi nhớ một giai điệu ngắn tốt nhất?
+p1180|Nốt đầu tiên và hướng đi của nó
+p1181|Màu sắc của các nốt nhạc
+p1182|Điểm xuất phát + đường nét giai điệu: đó là tất cả những gì bạn cần cho 3 nốt.
+p1183|Chia nhỏ để nhớ tốt hơn
+p1184|Với 4 nốt nhạc, trí nhớ bắt đầu mệt rồi đấy. Mẹo nhỏ: <0>chia giai điệu thành hai nhóm nhỏ</0> 2 nốt. Bạn nhớ nhóm đầu tiên, rồi đến nhóm thứ hai.
+p1185|Nó giống như nhớ số điện thoại vậy: ta chia nhỏ thành từng đoạn, 06 12 34…
+p1186|Những điểm tựa quý giá
+p1187|Một <0>nốt lặp lại</0>, hoặc một <1>sự trở về</1> nốt xuất phát: đó là một điểm tựa rất chắc chắn.
+p1188|Nốt <0>cao nhất</0>: nốt này thường đánh dấu <1>đỉnh</1> của câu nhạc, giống như đỉnh của một ngọn đồi.
+p1189|Một ví dụ
+p1190|Mi, Son, Fa, Mi: giai điệu đi lên đến Son (đỉnh), rồi từ từ đi xuống và trở về nốt xuất phát, Mi. Hai nhóm: "Mi-Son" rồi đến "Fa-Mi".
+p1191|<0>Đến lượt bạn:</0> trong ví dụ, nốt cao nhất nằm ở đâu?
+p1192|<0>Ghi nhớ:</0> để nhớ 4 nốt, hãy chia chúng thành hai nhóm, mỗi nhóm hai nốt.
+p1193|Chia nhỏ: 2 nốt đầu tiên, rồi 2 nốt cuối cùng.
+p1194|Mi, Son (đỉnh), Fa, và trở về Mi.
+p1195|Để nhớ 4 nốt nhạc, ta nên…
+p1196|Chia chúng thành hai nhóm, mỗi nhóm hai nốt
+p1197|Nghe chúng đúng một lần thật nhanh
+p1198|Chỉ nhớ nốt cuối cùng
+p1199|Hiểu thay vì chụp ảnh
+p1200|Đến 5 nốt nhạc, bộ nhớ "chụp ảnh" sẽ đạt đến giới hạn. Để tiến xa hơn, bạn cần <0>hiểu</0> giai điệu, giống như hiểu một câu thay vì học thuộc từng chữ cái.
+p1201|Ba câu hỏi bạn nên tự đặt ra
+p1202|Đây là một đoạn <0>gam</0> (các nốt liền kề) hay một đoạn <1>rải hợp âm</1> (các nốt của hợp âm, nhảy theo quãng ba)?
+p1203|Có <0>mẫu nốt</0> nào lặp lại không?
+p1204|Giai điệu <0>kết thúc</0> ở nốt nào? Đó có phải là nốt giống như lúc bắt đầu không?
+p1205|Nốt nhạc kết thúc
+p1206|Rất thường xuyên, một giai điệu sẽ kết thúc ở <0>nốt chủ</0>, nốt chính của gam: nốt Đô khi ở giọng Đô trưởng. Chính nốt này tạo cảm giác "đã xong rồi".
+p1207|Ví dụ: một đoạn rải hợp âm đi lên Đô-Mi-Son rồi đi xuống và kết thúc ở nốt Đô, nốt xuất phát của nó.
+p1208|<0>Mẹo nhỏ:</0> nếu bạn phân vân về nốt cuối cùng, hãy nghĩ đến nốt chủ: thường chính là nó đấy.
+p1209|<0>Cần nhớ:</0> ở giọng Đô trưởng, các giai điệu thường kết thúc ở nốt Đô, tức nốt chủ.
+p1210|Hãy tìm nốt cao nhất của giai điệu và đường trở về các nốt trầm.
+p1211|Một đoạn rải hợp âm đi lên (Đô-Mi-Son) rồi đi xuống: nó kết thúc ở nốt xuất phát.
+p1212|Các giai điệu ở giọng Đô trưởng thường kết thúc ở nốt nào?
+p1213|Đô, nốt chủ
+p1214|Nốt chủ mang lại cảm giác kết thúc.
+p1215|Chiến thuật của các nhạc sĩ
+p1216|Đây là phương pháp toàn diện cho mọi bài nghe chép nhạc. Nguyên tắc: đi <0>từ tổng quan đến chi tiết</0>, giống như khi bạn ngắm một bức tranh: đầu tiên nhìn tổng thể, sau đó mới đến từng chi tiết.
+p1217|Sau mỗi lần nghe
+p1218|<0>Lần nghe 1</0>: đặc điểm tổng quan. Trưởng hay thứ? Êm đềm hay nhanh?
+p1219|<0>Lần nghe 2</0>: đường nét giai điệu. Đi lên hay đi xuống? Nốt cao nhất ở đâu?
+p1220|<0>Lần nghe 3</0>: chi tiết. Các quãng chính xác, nốt kết thúc.
+p1221|Sau đó, hãy <0>loại trừ</0> các đáp án không thể xảy ra, rồi chọn trong số những đáp án còn lại.
+p1222|Nghe nhiều lần là điều rất bình thường
+p1223|Ngay cả các nhạc sĩ chuyên nghiệp cũng nghe một đoạn nhạc nhiều lần trước khi chép lại. Mỗi lần nghe sẽ giúp bạn nhận ra điều mới.
+p1224|<0>Mẹo nhỏ:</0> trong Solfito, nút "Nghe lại" không phải là gian lận đâu. Bạn cứ thoải mái dùng nhé!
+p1225|<0>Cần nhớ:</0> đầu tiên hãy xem đặc điểm tổng quan, sau đó đến đường nét giai điệu, rồi mới đến chi tiết.
+p1226|Lắng nghe tổng thể, rồi đi vào chi tiết dần dần.
+p1227|Nốt cao nhất ở La lúc đầu, sau đó giai điệu đi xuống và kết thúc ở Đô.
+p1228|Nên chú ý điều gì đầu tiên khi nghe?
+p1229|Đặc điểm tổng quan
+p1230|Từng quãng chính xác
+p1231|Số lượng chính xác các nốt cao
+p1232|Ta đi từ tổng quan đến chi tiết: đặc điểm, đường nét giai điệu, rồi mới đến chi tiết.
+p1233|Mỗi nốt nhạc đều có một vai trò
+p1234|Trong một gam, mỗi nốt nhạc có một <0>số thứ tự</0>, là vị trí của nó trong gam, gọi là <1>bậc</1>. Người ta viết bằng chữ số La Mã: I, II, III… Mỗi bậc cũng có một <2>tên gọi</2> mô tả vai trò của nó, giống như các cầu thủ trong một đội bóng.
+p1235|7 bậc của Đô trưởng
+p1236|I · <0>nốt chủ</0> (Đô): nốt "nhà", nơi ta nghỉ ngơi;
+p1237|II · nốt thượng chủ (Rê);
+p1238|III · nốt trung âm (Mi);
+p1239|IV · <0>nốt hạ át</0> (Fa);
+p1240|V · <0>nốt át</0> (Son): nốt tạo cảm giác muốn trở về nhà;
+p1241|VI · nốt thượng át (La);
+p1242|VII · <0>nốt dẫn</0> (Si): nằm ngay dưới nốt chủ, nó rất muốn tiến lên nốt chủ.
+p1243|Áp dụng cho mọi gam
+p1244|Các tên gọi này áp dụng cho mọi gam. Ở giọng Son trưởng, nốt chủ là Son, nốt át là Rê (bậc 5 tính từ Son), và cứ tiếp tục như vậy.
+p1245|<0>Mẹo nhỏ:</0> các bậc I, IV và V là quan trọng nhất. Hầu như mọi bài hát đơn giản chỉ sử dụng ba hợp âm được xây dựng trên các bậc này.
+p1246|<0>Cần nhớ:</0> I = nốt chủ, IV = nốt hạ át, V = nốt át. Bậc 5 được gọi là nốt át.
+p1247|Đi lên bảy bậc của Đô trưởng rồi quay lại bậc I.
+p1248|7 bậc của Đô trưởng, sau đó là nốt chủ ở quãng tám cao hơn.
+p1249|Bậc 5 của một gam được gọi là gì?
+p1250|Nốt át
+p1251|Nốt trung âm
+p1252|Nốt dẫn
+p1253|Nốt nhà
+p1254|Trong mỗi bản nhạc, có một nốt đóng vai trò là <0>ngôi nhà</0>: đó là nơi âm nhạc muốn trở về và nghỉ ngơi. Nốt này được gọi là <1>nốt chủ</1>.
+p1255|Chính nốt này cũng đặt tên cho giọng của bài nhạc: một bản nhạc ở giọng <0>Đô trưởng</0> có nốt chủ là Đô; một bản nhạc ở giọng <1>La thứ</1> có nốt chủ là La.
+p1256|Đã xong, hay chưa xong?
+p1257|Một giai điệu dừng lại ở nốt chủ nghe thật <0>trọn vẹn</0>: ta đã về đến nhà.
+p1258|Một giai điệu dừng lại ở một nốt khác nghe như <0>đang lơ lửng</0>: ta còn chờ đoạn tiếp theo.
+p1259|Nốt dẫn, ngay trước cửa nhà
+p1260|Nốt ngay dưới nốt chủ được gọi là <0>nốt dẫn</0> (Si trong Đô trưởng). Nó cách nốt chủ nửa cung, ngay trước cửa nhà. Nếu giai điệu dừng lại ở nốt dẫn, ta rất muốn nghe thấy nốt Đô: nốt dẫn "muốn" tiến lên nốt chủ.
+p1261|<0>Tới lượt bạn:</0> hãy nghe hai ví dụ này. Ví dụ nào làm bạn muốn nghe tiếp?
+p1262|<0>Cần nhớ:</0> nốt chủ là nốt nghỉ. Nốt dẫn, kém nốt chủ nửa cung, hút mạnh về phía nốt chủ.
+p1263|Nốt Đô trở lại làm điểm đích.
+p1264|Kết thúc ở Đô, nốt chủ: thế là xong.
+p1265|Dừng lại ở Si, nốt dẫn: ta đang chờ nốt Đô!
+p1266|Tại sao một giai điệu dừng lại ở nốt dẫn lại nghe có vẻ chưa trọn vẹn?
+p1267|Nốt dẫn hút mạnh về phía nốt chủ
+p1268|Nốt dẫn quá trầm
+p1269|Nốt dẫn không tồn tại trong giọng trưởng
+p1270|Nốt dẫn nằm dưới nốt chủ nửa cung: nó "muốn" tiến lên đó.
+p1271|Hai trụ cột còn lại
+p1272|Sau nốt chủ (I), hai nốt khác của gam cũng rất quan trọng. Cùng với nốt chủ, chúng tạo thành ba "trụ cột" của âm nhạc.
+p1273|<0>Nốt át</0> (V): Son trong Đô trưởng. Hợp âm của nó, Son-Si-Rê, tạo ra một sự <1>căng thẳng</1>: làm ta rất muốn trở về nốt chủ.
+p1274|<0>Nốt hạ át</0> (IV): Fa trong Đô trưởng. Hợp âm của nó, Fa-La-Đô, tạo ra sự <1>dạo xa</1> nhẹ nhàng hơn, như một chuyến dạo chơi.
+p1275|Hành trình của một câu nhạc
+p1276|Chuỗi hợp âm <0>I - IV - V - I</0> tự nó kể lại toàn bộ hành trình của một câu nhạc:
+p1277|I: khởi đầu, ở nhà;
+p1278|IV: thong thả đi xa;
+p1279|V: sự căng thẳng tăng lên, ta muốn về nhà;
+p1280|I: trở về nhà.
+p1281|Tìm nốt át
+p1282|Đếm 5 nốt bắt đầu từ nốt chủ, tính cả nốt chủ. Trong Fa trưởng: Fa, Son, La, Si♭, <0>Đô</0>. Nốt át của Fa trưởng là Đô.
+p1283|<0>Mẹo nhỏ:</0> nốt át nằm ở quãng năm phía trên nốt chủ; nốt hạ át nằm ở quãng tư phía trên.
+p1284|<0>Cần nhớ:</0> nốt át là bậc 5. Nốt át của Fa trưởng là Đô.
+p1285|I - IV - V - I trong Đô trưởng: xuất phát, dạo xa, căng thẳng, trở về.
+p1286|Nốt át của Fa trưởng là nốt nào?
+p1287|Fa-Son-La-Si♭-Đô: bậc 5 là Đô.
+p1288|Một hợp âm trên mỗi nốt
+p1289|Trên mỗi nốt của một gam, bạn có thể xây dựng một hợp âm ba nốt, bằng cách chỉ sử dụng <0>các nốt trong gam đó</0> và cách một nốt bỏ một nốt. Những hợp âm này được gọi là các hợp âm <1>diatonique</1>: những hợp âm "thuộc về" gam đó.
+p1290|Trong Đô trưởng
+p1291|II: Rê-Fa-La, <0>thứ</0>;
+p1292|IV: Fa-La-Đô, <0>trưởng</0>;
+p1293|V: Son-Si-Rê, <0>trưởng</0>;
+p1294|VI: La-Đô-Mi, <0>thứ</0>;
+p1295|VII: Si-Rê-Fa, <0>giảm</0>.
+p1296|Một công thức cho mọi gam
+p1297|Thứ tự này: trưởng, thứ, thứ, trưởng, trưởng, thứ, giảm, là <0>hoàn toàn giống nhau</0> trong mọi gam trưởng. Khi đã nhớ, bạn sẽ biết các hợp âm của mọi giọng!
+p1298|<0>Mẹo nhỏ:</0> hãy nhớ công thức “<1>M m m M M m dim</1>”.
+p1299|<0>Ghi nhớ:</0> ở giọng trưởng, các hợp âm I, IV, V là hợp âm trưởng; II, III, VI là hợp âm thứ; VII là hợp âm giảm. Trên nốt La (VI), hợp âm là hợp âm thứ.
+p1300|Ba hợp âm đầu tiên của Đô trưởng.
+p1301|Đô trưởng, Rê thứ, Mi thứ, Fa trưởng: hãy nghe màu sắc âm thanh thay đổi nhé.
+p1302|Trong Đô trưởng, hợp âm được tạo trên nốt La là…
+p1303|Thứ (La-Đô-Mi)
+p1304|Trưởng (La-Đô♯-Mi)
+p1305|Bậc VI luôn cho một hợp âm thứ.
+p1306|Cùng các nốt nhạc, nhưng theo thứ tự khác
+p1307|Một hợp âm không phải lúc nào cũng được chơi với nốt gốc ở dưới cùng. Bạn có thể thay đổi thứ tự các nốt nhạc: khi đó ta gọi đó là hợp âm <0>đảo</0>. Các nốt vẫn giữ nguyên, chỉ có cách xếp tầng là thay đổi, giống như việc bạn sắp xếp lại các tầng của một chiếc bánh kem vậy.
+p1308|Ba thể của hợp âm Đô trưởng
+p1309|<0>Thể gốc</0>: Đô-Mi-Son. Nốt gốc (Đô) nằm ở dưới cùng.
+p1310|<0>Thể đảo 1</0>: Mi-Son-Đô. Nốt quãng ba (Mi) ở dưới cùng, nốt Đô tăng lên một quãng tám.
+p1311|<0>Thể đảo 2</0>: Son-Đô-Mi. Nốt quãng năm (Son) ở dưới cùng.
+p1312|Tìm lại hợp âm ban đầu
+p1313|Trên khuông nhạc, một hợp âm đảo có một <0>khoảng cách quãng tư</0> giữa hai trong số các nốt của nó (thay vì toàn là quãng ba). Nốt nằm ngay phía trên khoảng cách này chính là nốt gốc.
+p1314|Ví dụ: trong Son-Đô-Mi, khoảng cách quãng tư là Son-Đô. Do đó nốt gốc là Đô: đây là Đô trưởng ở thể đảo 2.
+p1315|<0>Tới lượt bạn:</0> hãy luyện tập với bài tập “Đảo hợp âm”.
+p1316|<0>Ghi nhớ:</0> Son-Đô-Mi là Đô trưởng ở thể đảo 2: nốt quãng năm nằm ở bè trầm.
+p1317|Cùng một nhóm ba nốt, với một nốt được dịch chuyển lên quãng tám.
+p1318|Đô trưởng: thể gốc, thể đảo 1, thể đảo 2.
+p1319|Hợp âm Son - Đô - Mi là…
+p1320|Đô trưởng ở thể đảo 2
+p1321|Son trưởng
+p1322|Khi xếp theo các quãng ba, đó là Đô-Mi-Son, với nốt quãng năm (Son) ở bè trầm.
+p1323|Một hợp âm bốn tầng
+p1324|Hợp âm ba nốt xếp chồng hai quãng ba lên nhau. Nếu ta thêm <0>một quãng ba nữa</0> ở trên cùng, ta sẽ có một hợp âm <1>bốn nốt</1>: một <2>hợp âm bảy</2>.
+p1325|Tại sao lại gọi là “bảy”? Vì nốt được thêm vào nằm cách nốt gốc một quãng bảy: từ Son đến Fa, ta đếm được 7 nốt.
+p1326|Ba hợp âm bảy cần biết
+p1327|<0>Hợp âm bảy át</0> (V7): Son-Si-Rê-Fa trong Đô trưởng. Rất căng thẳng, nó hướng mạnh về nốt chủ, Đô.
+p1328|<0>Hợp âm bảy trưởng</0>: Đô-Mi-Son-Si. Êm dịu và mơ màng, được dùng rất nhiều trong nhạc jazz.
+p1329|<0>Hợp âm bảy thứ</0>: Rê-Fa-La-Đô. Ấm áp và thư thái.
+p1330|Cách tạo hợp âm bảy át
+p1331|Bắt đầu từ nốt át (bậc V: Son trong Đô trưởng) và xếp chồng ba quãng ba bằng các nốt trong gam: Son, Si, Rê, Fa.
+p1332|<0>Mẹo nhỏ:</0> hãy nghe ví dụ: sau Son7, chuyển về Đô nghe như một sự giải tỏa êm dịu.
+p1333|<0>Ghi nhớ:</0> hợp âm bảy át trong Đô trưởng là Son-Si-Rê-Fa.
+p1334|Bốn nốt xếp chồng theo các quãng ba.
+p1335|Son7 giải quyết về Đô, sau đó là màu sắc mơ màng của Đô7M.
+p1336|Những nốt nào tạo thành hợp âm bảy át trong Đô trưởng?
+p1337|Son - Si - Rê - Fa
+p1338|Rê - Fa - La - Đô
+p1339|Ta bắt đầu từ nốt át (Son) và xếp chồng ba quãng ba.
+p1340|Một gam trầm tối hơn
+p1341|Bên cạnh gam trưởng tươi sáng, còn có gam <0>thứ</0> trầm tối và u buồn hơn. Đơn giản nhất là gam <1>thứ tự nhiên</1>.
+p1342|Cùng các nốt nhạc, nhưng bắt đầu khác
+p1343|Tin vui là: gam thứ tự nhiên sử dụng <0>cùng các nốt nhạc</0> với một gam trưởng, nhưng bắt đầu từ nốt bậc VI của nó.
+p1344|La thứ tự nhiên chính là các nốt của Đô trưởng được chơi từ La đến La: <0>La, Si, Đô, Rê, Mi, Fa, Son, La</0>. Toàn là phím trắng, không hề có dấu hóa!
+p1345|Nó giống như cùng một căn phòng nhìn từ một cửa sổ khác: đồ đạc vẫn thế, nhưng bầu không khí đã thay đổi.
+p1346|Công thức của nó
+p1347|Tính theo cung và nửa cung: <0>cung, nửa cung, cung, cung, nửa cung, cung, cung</0>. Nửa cung nằm ngay gần đầu, giữa bậc II và bậc III (Si-Đô), tạo nên màu sắc trầm tối cho nó.
+p1348|<0>Mẹo nhỏ:</0> hãy chơi La-Si-Đô-Rê-Mi-Fa-Son-La trên các phím trắng: bạn sẽ nghe thấy ngay sự khác biệt so với Đô trưởng.
+p1349|<0>Ghi nhớ:</0> La thứ tự nhiên sử dụng cùng các nốt với Đô trưởng, không có bất kỳ dấu hóa nào.
+p1350|Gam La thứ tự nhiên.
+p1351|La thứ tự nhiên: toàn phím trắng, từ La đến La.
+p1352|Gam La thứ tự nhiên sử dụng cùng các nốt với…
+p1353|La thứ là giọng song song của Đô trưởng: không có dấu hóa.
+p1354|Một thay đổi nhỏ làm đổi thay tất cả
+p1355|Trong gam <0>thứ hòa âm</0>, ta bắt đầu từ gam thứ tự nhiên và <1>nâng nốt thứ 7 lên nửa cung</1>. Trong La thứ, nốt <2>Son</2> trở thành <3>Son♯</3>.
+p1356|La thứ tự nhiên: La, Si, Đô, Rê, Mi, Fa, Son, La.
+p1357|La thứ hòa âm: La, Si, Đô, Rê, Mi, Fa, <0>Son♯</0>, La.
+p1358|Tại sao lại như vậy?
+p1359|Để tạo ra một <0>nốt cảm</0> thực sự: một nốt nằm ngay dưới nốt chủ nửa cung, có xu hướng hút mạnh lên nốt chủ. Son♯ hút mạnh về La, khiến phần kết của gam nghe trọn vẹn hơn nhiều.
+p1360|Nó cũng tạo ra một hợp âm át trưởng (Mi-Son♯-Si) căng thẳng hơn, hướng về nốt chủ.
+p1361|Một màu sắc phương Đông
+p1362|Giữa Fa và Son♯ hiện có một khoảng cách lớn: một cung rưỡi. Bước nhảy lớn này mang lại cho gam màu sắc rất đặc biệt, mang chút giai điệu “phương Đông”. Bạn hãy lắng nghe kỹ trong ví dụ thứ hai nhé.
+p1363|<0>Cạm bẫy:</0> Son♯ không xuất hiện trong hóa biểu. Nó được viết trực tiếp ngay trước nốt nhạc mỗi lần xuất hiện.
+p1364|<0>Ghi nhớ:</0> trong La thứ hòa âm, Son trở thành Son♯: bậc VII được nâng lên để trở thành nốt cảm.
+p1365|La thứ hòa âm: nốt Son được nâng lên thành Son♯.
+p1366|Phần kết của La thứ tự nhiên: Mi, Fa, Son, La.
+p1367|Phần kết của La thứ hòa âm: Mi, Fa, Son♯, La. Lắng nghe bước nhảy lớn Fa-Son♯ nhé.
+p1368|Nốt nào có dấu hóa trong La thứ hòa âm?
+p1369|Bậc VII (Son) được nâng lên để trở thành nốt cảm.
+p1370|Một gam du dương
+p1371|Gam <0>thứ hòa âm</0> có một bước nhảy lớn giữa bậc VI và bậc VII, rất khó hát. Gam <1>thứ giai điệu</1> giải quyết vấn đề này: khi đi lên, nó nâng <2>hai</2> nốt thay vì một, đó là bậc VI và bậc VII.
+p1372|Trong La thứ, Fa trở thành <0>Fa♯</0> và Son trở thành <1>Son♯</1>. Bước nhảy lớn biến mất, nét nhạc trở nên mượt mà và dễ hát hơn.
+p1373|Nó thay đổi khi đi xuống
+p1374|Đặc điểm: khi đi xuống, truyền thống cổ điển quay trở lại <0>dạng tự nhiên</0>, không có dấu thăng. Nốt cảm không còn cần phải nâng lên nốt chủ nữa, vì chúng ta đang đi xa dần nó.
+p1375|Khi đi lên: La, Si, Đô, Rê, Mi, <0>Fa♯</0>, <1>Son♯</1>, La.
+p1376|Khi đi xuống: La, <0>Son</0>, <1>Fa</1>, Mi, Rê, Đô, Si, La.
+p1377|Ba gam thứ
+p1378|Tự nhiên (không nâng nốt nào), hòa âm (nâng bậc VII), giai điệu (nâng bậc VI và VII khi đi lên). Ba màu sắc cho cùng một họ gam.
+p1379|<0>Ghi nhớ:</0> khi đi lên, La thứ giai điệu nâng nốt Fa và Son: Fa♯ và Son♯.
+p1380|La thứ giai điệu: khi đi lên, Fa♯ và Son♯ được nâng lên.
+p1381|Chiều đi xuống trở lại dạng tự nhiên: Son và Fa không có dấu thăng.
+p1382|Khi đi lên, gam La thứ giai điệu nâng…
+p1383|Fa và Son
+p1384|Đô và Fa
+p1385|Nâng bậc VI và VII: Fa♯ và Son♯.
+p1386|Hai giọng họ hàng
+p1387|Hai giọng là <0>song song</0> khi chúng có <1>chính xác cùng một hóa biểu</1>: một giọng trưởng và một giọng thứ. Chúng dùng cùng các nốt nhạc, nhưng không cùng nốt “nhà”.
+p1388|<0>Đô trưởng</0> và <1>La thứ</1>: không có dấu hóa.
+p1389|<0>Son trưởng</0> và <1>Mi thứ</1>: một nốt Fa♯.
+p1390|<0>Fa trưởng</0> và <1>Rê thứ</1>: một nốt Si♭.
+p1391|Tìm giọng song song
+p1392|Giọng <0>thứ</0> song song thấp hơn một <1>quãng ba thứ</1> (3 nửa cung): từ Đô, bạn đi xuống La.
+p1393|Giọng <0>trưởng</0> song song cao hơn một <1>quãng ba thứ</1>: từ La, bạn đi lên Đô.
+p1394|Cách khác: giọng thứ song song bắt đầu ở <0>nốt thứ 6</0> của gam trưởng. Trong Fa trưởng: Fa, Son, La, Si♭, Đô, <1>Rê</1>. Giọng thứ song song của Fa trưởng là Rê thứ.
+p1395|<0>Mẹo nhỏ:</0> hãy nghe hai ví dụ: cùng các nốt nhạc, nhưng điểm bắt đầu khác nhau, và toàn bộ bầu không khí đã thay đổi.
+p1396|<0>Ghi nhớ:</0> hai giọng song song có cùng hóa biểu. Giọng thứ song song của Fa trưởng là Rê thứ.
+p1397|Đô trưởng và La thứ sử dụng cùng các nốt tự nhiên.
+p1398|…và La thứ: chính xác là cùng các nốt nhạc, chỉ khác điểm xuất phát.
+p1399|Giọng thứ song song của Fa trưởng là gì?
+p1400|Rê thứ
+p1401|La thứ
+p1402|Một quãng ba thứ phía dưới Fa: Rê. Cả hai đều có một nốt Si♭.
+p1403|Các dấu thăng luôn xuất hiện theo đúng một thứ tự
+p1404|Khi hóa biểu có các dấu thăng, chúng <0>luôn</0> xuất hiện theo đúng một thứ tự, không bao giờ thay đổi:
+p1405|<0>Fa, Đô, Son, Rê, La, Mi, Si</0>
+p1406|Một bản nhạc có 1 dấu thăng chắc chắn là Fa♯. Có 2 dấu thăng: Fa♯ và Đô♯. Có 3: Fa♯, Đô♯ và Son♯. Và cứ thế tiếp tục.
+p1407|Các giọng đầu tiên
+p1408|1 dấu thăng (Fa♯): <0>Son trưởng</0>;
+p1409|2 dấu thăng (Fa♯, Đô♯): <0>Rê trưởng</0>;
+p1410|3 dấu thăng (Fa♯, Đô♯, Son♯): <0>La trưởng</0>.
+p1411|Quy tắc kỳ diệu
+p1412|Để tìm giọng nhạc, hãy nhìn vào <0>dấu thăng cuối cùng</0> của hóa biểu và tăng lên nửa cung: bạn sẽ tìm được giọng trưởng đó.
+p1413|Dấu thăng cuối Fa♯ → tăng nửa cung: giọng <0>Son</0> trưởng.
+p1414|Dấu thăng cuối Đô♯ → giọng <0>Rê</0> trưởng.
+p1415|Dấu thăng cuối Son♯ → giọng <0>La</0> trưởng.
+p1416|<0>Mẹo:</0> hãy nhớ thứ tự này bằng một câu: « <1><2>F</2>a <3>Đ</3>ô <4>S</4>on <5>R</5>ê <6>L</6>a <7>M</7>i <8>S</8>i…</1> ».
+p1417|<0>Ghi nhớ:</0> nốt chủ giọng trưởng nằm trên dấu thăng cuối cùng nửa cung. Dấu thăng cuối Đô♯ = Rê trưởng.
+p1418|Ba dấu thăng: Fa♯, Đô♯, Son♯ — La trưởng.
+p1419|Son trưởng, 1 dấu thăng: nốt Fa được chơi thành Fa♯.
+p1420|Dấu thăng cuối cùng của hóa biểu là Đô♯. Đâu là giọng trưởng?
+p1421|Rê trưởng
+p1422|Nửa cung phía trên Đô♯: Rê trưởng (2 dấu thăng).
+p1423|Các dấu giáng, theo thứ tự ngược lại
+p1424|Các dấu giáng của hóa biểu cũng luôn xuất hiện theo đúng một thứ tự: đó là thứ tự của dấu thăng, nhưng <0>ngược lại</0>.
+p1425|<0>Si, Mi, La, Rê, Son, Đô, Fa</0>
+p1426|1 dấu giáng (Si♭): <0>Fa trưởng</0>. Giọng này bạn cần học thuộc lòng nhé.
+p1427|2 dấu giáng (Si♭, Mi♭): <0>Si♭ trưởng</0>;
+p1428|3 dấu giáng (Si♭, Mi♭, La♭): <0>Mi♭ trưởng</0>;
+p1429|4 dấu giáng (Si♭, Mi♭, La♭, Rê♭): <0>La♭ trưởng</0>.
+p1430|Quy tắc dấu áp chót
+p1431|Từ hai dấu giáng trở đi, chính <0>dấu giáng áp chót</0> sẽ cho biết tên của giọng trưởng.
+p1432|Si♭, <0>Mi♭</0>, La♭: dấu áp chót là Mi♭ → <1>Mi♭ trưởng</1>.
+p1433|Si♭, Mi♭, <0>La♭</0>, Rê♭: dấu áp chót là La♭ → <1>La♭ trưởng</1>.
+p1434|<0>Mẹo:</0> thứ tự các dấu giáng ghép lại nghe rất dễ nhớ: « SI-MI-LA-RÊ… ». Bạn cứ đọc to vài lần là thuộc ngay.
+p1435|<0>Ghi nhớ:</0> với các dấu giáng, dấu giáng áp chót sẽ cho biết giọng nhạc. 1 dấu giáng = Fa trưởng.
+p1436|Ba dấu giáng: Si♭, Mi♭, La♭ — Mi♭ trưởng.
+p1437|Fa trưởng, 1 dấu giáng: nốt Si được chơi thành Si♭.
+p1438|Hóa biểu có 4 dấu giáng (Si, Mi, La, Rê). Đâu là giọng trưởng?
+p1439|La♭ trưởng
+p1440|Rê♭ trưởng
+p1441|Dấu giáng áp chót là La♭: giọng La♭ trưởng.
+p1442|Tất cả các giọng trên một vòng tròn
+p1443|Vòng tròn <0>quãng 5</0> (hay vòng tròn quãng 5) sắp xếp tất cả các giọng trưởng trên một vòng tròn lớn, giống như các giờ trên mặt đồng hồ. Đô trưởng, không có dấu hóa nào, nằm ở vị trí cao nhất, lúc 12 giờ.
+p1444|Theo một chiều là các dấu thăng
+p1445|Khi đi lên <0>từng quãng 5</0> (5 nốt mỗi lần), chúng ta thêm <1>một dấu thăng</1> ở mỗi bước:
+p1446|Theo chiều ngược lại là các dấu giáng
+p1447|Khi đi xuống từng quãng 5, chúng ta thêm <0>một dấu giáng</0> ở mỗi bước:
+p1448|Những người hàng xóm hòa thuận
+p1449|Hai giọng nằm cạnh nhau trên vòng tròn chỉ khác nhau <0>đúng một nốt nhạc</0>. Vì thế, một bản nhạc chuyển từ giọng này sang giọng kia rất dễ dàng: giống như bước sang phòng bên cạnh vậy.
+p1450|<0>Đến lượt bạn:</0> hãy luyện tập với bài tập «Vòng tròn quãng 5» nhé.
+p1451|<0>Ghi nhớ:</0> về phía các dấu thăng, mỗi giọng cao hơn giọng trước một quãng 5. Sau Rê trưởng sẽ là La trưởng.
+p1452|Hãy nghe nhiều chuyển động quãng 5 liên tiếp.
+p1453|Đô, Son, Rê, La, Mi: mỗi nốt là quãng 5 của nốt trước đó (đôi khi ta đi xuống một quãng 4 để giữ nốt nằm trên khuông nhạc).
+p1454|Trên vòng tròn quãng 5, giọng nào đi sau Rê trưởng (về phía các dấu thăng)?
+p1455|La trưởng
+p1456|Một quãng 5 phía trên Rê: La (3 dấu thăng).
+p1457|Chơi nốt lệch khỏi phách mạnh
+p1458|Thông thường, các nốt quan trọng rơi vào phách mạnh. Nhưng để tạo năng lượng cho âm nhạc, bạn có thể chơi <0>lệch phách</0>: đó là vai trò của đạo nhịp (syncope) và đảo phách (contretemps). Cả hai trông khá giống nhau, nhưng không hoàn toàn giống nhau.
+p1459|Hai kiểu lệch phách
+p1460|<0>Đạo nhịp (syncope)</0>: nốt nhạc bắt đầu ở phách yếu và <1>kéo dài</1> qua phách mạnh tiếp theo. Ngay phách mạnh, ta không nghe thấy nốt mới: nốt trước đó vẫn tiếp diễn.
+p1461|<0>Đảo phách (contretemps)</0>: nốt nhạc được chơi ở phách yếu (hoặc giữa các phách), còn phách mạnh là <1>dấu lặng</1>.
+p1462|Tóm lại: với đạo nhịp, phách mạnh được <0>giữ nốt</0>; với đảo phách, phách mạnh bị <1>bỏ trống</1>.
+p1463|Xuất hiện khắp nơi trong âm nhạc hiện đại
+p1464|Những kiểu lệch phách này tạo nên cảm giác «swing» và nhịp điệu cuốn hút (groove). Chúng xuất hiện ở khắp mọi nơi: jazz, pop, rap, reggae, nhạc Latin…
+p1465|<0>Mẹo:</0> trong cả hai trường hợp, phách chính không bao giờ thay đổi. Chính việc giữ vững phách trong đầu giúp bạn cảm nhận được sự lệch phách.
+p1466|<0>Ghi nhớ:</0> đạo nhịp kéo dài nốt qua phách mạnh; đảo phách để phách mạnh im lặng.
+p1467|Hãy đếm đều đặn và chú ý các nốt đánh lệch phách.
+p1468|Ô nhịp 1: đạo nhịp (nốt trắng ở phách 2). Ô nhịp 2: các nốt ở phách yếu.
+p1469|Điểm khác biệt chính giữa đạo nhịp và đảo phách là gì?
+p1470|Đạo nhịp kéo dài nốt qua phách mạnh
+p1471|Đảo phách luôn chậm hơn
+p1472|Không có sự khác biệt nào
+p1473|Đạo nhịp: giữ nốt qua phách mạnh. Đảo phách: dấu lặng ở phách mạnh.
+p1474|Các nốt lấy đà
+p1475|<0>Nhịp lấy đà (anacrouse)</0> là vài nốt nhạc được chơi <1>trước phách mạnh đầu tiên</1> của bản nhạc. Chúng dùng để lấy đà, giống như vận động viên nhảy cầu nhún lấy đà trước khi nhảy.
+p1476|Trên bản nhạc
+p1477|Khi có nhịp lấy đà, <0>ô nhịp đầu tiên không đầy đủ</0>: nó chỉ chứa các nốt lấy đà chứ không đủ phách. Để đếm phách chuẩn xác, <1>ô nhịp cuối cùng</1> của bản nhạc sẽ bù vào cho đủ: cả hai ô nhịp gộp lại thành một ô nhịp hoàn chỉnh.
+p1478|Ví dụ quen thuộc nhất
+p1480|Hãy đếm nhẩm cả ô nhịp trong đầu, « 1, 2, 3 », rồi bắt đầu vào đúng phách, ngay trước số « 1 » tiếp theo.
+p1481|<0>Cạm bẫy:</0> đếm nhịp lấy đà như một ô nhịp hoàn chỉnh. Đó chỉ là một mảnh nhỏ của ô nhịp thôi!
+p1482|<0>Ghi nhớ:</0> với nhịp lấy đà, ô nhịp đầu tiên không đầy đủ; ô nhịp cuối cùng sẽ bù vào cho đủ.
+p1483|Nhóm nốt nhỏ đầu tiên chuẩn bị cho việc bước vào ô nhịp.
+p1484|Đoạn đầu bài «Chúc mừng sinh nhật»: hai nốt Son đầu tiên tạo thành nhịp lấy đà.
+p1485|Khi một bản nhạc bắt đầu bằng nhịp lấy đà, ô nhịp đầu tiên sẽ…
+p1486|Không đầy đủ
+p1487|Dài hơn các ô nhịp khác
+p1488|Luôn im lặng
+p1489|Nó chỉ chứa các nốt lấy đà; ô nhịp cuối cùng sẽ bù vào cho đủ.
+p1490|Cách diễn tấu các nốt nhạc
+p1491|<0>Kỹ thuật diễn tấu (articulation)</0> là <1>cách thức</1> chơi các nốt nhạc: liền tiếng hay ngắt tiếng, nhấn mạnh hay nảy nốt. Nó không làm thay đổi cao độ hay trường độ trên bản nhạc, nhưng thay đổi hoàn toàn tính chất của giai điệu.
+p1492|Nó giống như khi nói chuyện vậy: bạn có thể nói cùng một câu bằng giọng êm ái liền mạch, hoặc ngắt rõ từng từ một.
+p1493|Bốn kỹ thuật diễn tấu
+p1494|<0>Legato</0>: một đường cong (dấu nối) nằm trên các nốt nhạc. Các nốt được <1>nối liền</1>, không bị ngắt quãng.
+p1495|<0>Staccato</0>: một dấu chấm <1>phía trên hoặc phía dưới</1> nốt nhạc. Nốt nhạc được <2>đánh nảy</2>, ngắn lại, như một giọt mưa rơi.
+p1496|<0>Tenuto</0>: một gạch ngang nhỏ. Nốt nhạc được giữ đủ trường độ và hơi nhấn nhẹ.
+p1497|<0>Portato</0>: các dấu chấm bên dưới một dấu nối. Nằm ở khoảng giữa: các nốt được ngắt nhẹ ra một chút.
+p1498|Chú ý đến dấu chấm
+p1499|Dấu chấm <0>ở trên hoặc ở dưới</0> nốt nhạc là staccato (ngắn hơn). Dấu chấm <1>ở bên phải</1> nốt nhạc là nốt có chấm dôi (dài hơn). Cùng một dấu, nhưng ý nghĩa trái ngược tùy vị trí!
+p1500|<0>Đến lượt bạn:</0> hãy đánh giai điệu ví dụ trên đàn piano hai lần: đầu tiên thật liền nét (legato), sau đó thật ngắt âm (staccato). Cùng nốt nhạc, nhưng sắc thái hoàn toàn khác nhau!
+p1501|<0>Ghi nhớ:</0> dấu chấm ở trên nốt nhạc = staccato, nốt nhạc được ngắt âm ngắn lại.
+p1502|Hãy đánh liền nét (legato), rồi ngắt âm (staccato).
+p1503|Dấu chấm ở trên nốt nhạc có nghĩa là…
+p1504|Staccato: nốt ngắt âm
+p1505|Legato: nốt liền nét
+p1506|Nốt có chấm dôi: dài hơn
+p1507|Dấu chấm ở trên (hoặc ở dưới) là staccato; dấu chấm ở bên phải làm nốt nhạc dài ra.
+p1508|Nhấn mạnh nốt nhạc
+p1509|<0>Dấu nhấn (accent)</0> là nốt nhạc được chơi <1>mạnh hơn</1> các nốt xung quanh ngay khi bắt đầu. Người ta viết bằng dấu <2>></2> ở trên hoặc ở dưới nốt nhạc.
+p1510|Nó giống như việc nhấn giọng vào một từ trong câu: “Chính <0>tôi</0> làm đấy!”
+p1511|Các dấu nhấn âm
+p1512|<0>></0> (accent): tiếng đàn được nhấn mạnh.
+p1513|<0>^</0> (marcato): dấu nhấn rất rõ, mạnh hơn nữa.
+p1514|<0>sf</0> (sforzando): nhấn mạnh đột ngột, gây bất ngờ.
+p1515|Các trọng âm tự nhiên
+p1516|Dù không có dấu nào, âm nhạc cũng đã có trọng âm riêng: các <0>phách mạnh</0>, như phách đầu tiên của mỗi ô nhịp. Các dấu nhấn được viết ra thường dùng để làm nổi bật phách nhẹ, tạo sự bất ngờ cho người nghe.
+p1517|<0>Cạm bẫy:</0> nhầm lẫn giữa dấu nhấn (chơi <1>mạnh hơn</1>) và staccato (chơi <2>ngắn hơn</2>). Dấu nhấn không làm nốt nhạc ngắn lại.
+p1518|<0>Ghi nhớ:</0> dấu “>” ở trên nốt nhạc có nghĩa là: hãy chơi nốt đó mạnh hơn.
+p1519|Hãy nghe tiếng lách cách mạnh hơn ở phách 1: đó là trọng âm tự nhiên của ô nhịp.
+p1520|» ở trên nốt nhạc?
+p1521|Chơi nốt nhạc mạnh hơn (dấu nhấn)
+p1522|Chơi nốt nhạc ngắn hơn
+p1523|Chậm lại
+p1524|Đó là dấu nhấn: nốt nhạc được đánh mạnh hơn.
+p1525|Âm nhạc diễn đạt bằng câu
+p1526|Giống như văn bản, âm nhạc được sắp xếp thành các <0>câu nhạc</0>. Một câu nhạc thường kéo dài <1>2 hoặc 4 ô nhịp</1> và kết thúc bằng một kết câu, giống như dấu câu.
+p1527|Một câu hỏi, một câu trả lời
+p1528|Rất thường xuyên, hai câu nhạc đi liền với nhau, như trong một cuộc trò chuyện:
+p1529|<0>câu hỏi</0> kết thúc <1>lấp lửng</1>, thường ở âm át. Bạn sẽ muốn nghe tiếp;
+p1530|<0>câu trả lời</0> kết thúc ở <1>âm chủ</1>. Bạn cảm thấy đoạn nhạc đã trọn vẹn.
+p1531|Một câu hỏi đi kèm câu trả lời tạo thành một <0>đoạn nhạc</0>.
+p1532|Ví dụ hoàn hảo
+p1533|<0>Au clair de la lune</0> hoạt động chính xác như vậy:
+p1534|“Au clair de la lu-ne”: câu nhạc ngắn đầu tiên dừng ở nốt <0>Rê</0>, lấp lửng. Đó là câu hỏi.
+p1535|“Mon a-mi Pier-rot”: câu thứ hai hạ xuống nốt <0>Đô</0>, âm chủ. Đó là câu trả lời.
+p1536|Toàn bộ bài hát được xây dựng như vậy, với các câu hỏi và câu trả lời nối tiếp nhau.
+p1537|<0>Mẹo nhỏ:</0> hãy hát câu đầu tiên rồi dừng lại: bạn sẽ cảm thấy còn thiếu điều gì đó. Đó chính là câu hỏi đang chờ câu trả lời!
+p1538|<0>Ghi nhớ:</0> một câu hỏi kết thúc lấp lửng, thường ở âm át; câu trả lời dừng ở âm chủ.
+p1539|Hãy lắng nghe hai ý nhạc nhỏ như một câu hỏi rồi đến câu trả lời.
+p1540|Câu hỏi: “Au clair de la lu-ne” dừng ở nốt Rê, lấp lửng.
+p1541|Câu trả lời: “Mon a-mi Pier-rot” hạ xuống nốt Đô, âm chủ.
+p1542|Một câu hỏi thường kết thúc…
+p1543|Lấp lửng, ở âm át
+p1544|Ở âm chủ
+p1545|Bằng một dấu lặng cả ô nhịp
+p1546|Câu hỏi khiến tai người nghe chờ đợi; câu trả lời sẽ đọng lại kết thúc.
+p1547|Một phương pháp cho mọi bản nhạc
+p1548|Trước một bản nhạc mới, đừng vội vã lao ngay vào nốt nhạc đầu tiên. Hãy luôn làm theo <0>phương pháp 5 bước</0> này, giống như phi công kiểm tra danh sách trước khi cất cánh.
+p1549|<0>Khóa nhạc</0>: khóa Son, khóa Fa, hay cả hai? Chính khóa nhạc xác định tên của tất cả các nốt.
+p1550|<0>Hóa biểu</0>: có dấu thăng hay dấu giáng ở đầu không? Giọng của bài là gì?
+p1551|<0>Số chỉ nhịp</0>: có bao nhiêu phách trong một ô nhịp? Nhịp nhị phân hay tam phân?
+p1552|<0>Nhịp độ và sắc thái</0>: Allegro hay Adagio? piano hay forte?
+p1553|<0>Cấu trúc</0>: các đoạn nhắc lại, các câu nhạc lặp lại, các đoạn khó.
+p1554|Tại sao lại xem khóa nhạc đầu tiên?
+p1555|Vì nếu không có nó, ta không thể gọi tên bất kỳ nốt nào: cùng một vị trí nhưng nốt nhạc ở khóa Son và khóa Fa có tên khác nhau.
+p1556|<0>Mẹo nhỏ:</0> bước chuẩn bị này mất chưa tới một phút, nhưng sẽ giúp bạn tránh được hầu hết các lỗi sai.
+p1557|<0>Ghi nhớ:</0> trên bản nhạc, hãy nhìn khóa nhạc trước, sau đó là hóa biểu, số chỉ nhịp, nhịp độ và cấu trúc.
+p1558|Hóa biểu có 1 dấu thăng (Son trưởng): nốt Fa được chơi là Fa♯, và câu nhạc kết thúc ở nốt Son.
+p1559|Điều đầu tiên cần nhìn trên một bản nhạc là gì?
+p1560|Khóa nhạc
+p1561|Tiêu đề
+p1562|Nốt nhạc cuối cùng
+p1563|Khóa nhạc xác định tên của tất cả các nốt.
+p1564|Tự mình cất cánh
+p1565|<0>Tự chủ</0> là có thể tự mình khám phá một bài nhạc mới mà không cần thầy cô ở bên cạnh. Và tin vui là: giờ đây bạn đã có đầy đủ bí kíp rồi!
+p1566|Những gì bạn đã biết làm
+p1567|Đọc nốt nhạc ở cả hai khóa, cùng với các dấu hóa và hóa biểu.
+p1568|Đếm tiết tấu và cảm nhận nhịp.
+p1569|Hiểu về giọng, hợp âm và kết câu.
+p1570|Chia âm nhạc thành các câu nhạc.
+p1571|Phương pháp tập luyện của nhạc sĩ
+p1572|<0>Chuẩn bị</0> bài nhạc trong một phút (khóa nhạc, hóa biểu, số chỉ nhịp, nhịp độ).
+p1573|<0>Thị tấu</0> chậm rãi, không dừng lại.
+p1574|Luyện tập các <0>đoạn khó riêng biệt</0>, chậm rãi và nhiều lần.
+p1575|Ghép lại vào bài nhạc, rồi <0>chơi lại toàn bộ</0>.
+p1576|Tách riêng chỗ khó, rồi ghép trở lại bài: đó chính là cách tập luyện của các nghệ sĩ piano chuyên nghiệp.
+p1577|<0>Đến lượt bạn:</0> hãy chọn một bài hát trong danh mục mà bạn chưa biết, rồi áp dụng phương pháp này.
+p1578|<0>Ghi nhớ:</0> đoạn khó cần được tập riêng, chậm rãi, rồi mới ghép lại vào bài nhạc.
+p1579|Fa trưởng (1 dấu giáng): nốt Si được chơi là Si♭. Chuẩn bị, rồi thị tấu nào!
+p1580|Cách đúng đắn để tập luyện một đoạn khó là gì?
+p1581|Tập riêng đoạn đó, chậm rãi, rồi ghép lại vào bài nhạc
+p1582|Luôn chơi lại cả bài từ đầu
+p1583|Bỏ qua đoạn đó
+p1584|Tách riêng chỗ khó, rồi ghép trở lại bài: đó là phương pháp của các nhạc sĩ.
+p1479|<0>Joyeux anniversaire</0> bắt đầu bằng một nhịp lấy đà: « Joy-eux » xuất hiện ngay trước phách mạnh, rơi vào « <1>an</1>-ni-ver-saire ». Hai nốt nhạc đầu tiên (Son, Son) tạo thành nhịp lấy đà.
