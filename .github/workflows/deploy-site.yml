@@ -166,6 +166,20 @@ jobs:
           local-dir: ./src/site/app-bundle/
           server-dir: ${{ secrets.FTP_DIR || './' }}app-bundle/
           state-name: .ftp-deploy-sync-state-ota.json
+      # Cloudflare (devant Hostinger, guide : solfito/docs/CLOUDFLARE.md) : vide la copie gardée par Cloudflare pour que tout le monde
+      # ait la nouvelle version tout de suite. Ne fait RIEN tant que les secrets CLOUDFLARE_API_TOKEN et CLOUDFLARE_ZONE_ID
+      # ne sont pas ajoutés. Ne bloque jamais la mise en ligne.
+      - name: Vider le cache Cloudflare
+        if: steps.chg.outputs.faire == '1'
+        continue-on-error: true
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          if [ -z "$CF_TOKEN" ] || [ -z "$CF_ZONE" ]; then echo "Cloudflare pas encore configuré : rien à faire."; exit 0; fi
+          curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/$CF_ZONE/purge_cache" \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}' | grep -q '"success":true' && echo "Cache Cloudflare vidé."
       - name: Noter le commit envoyé
         if: steps.chg.outputs.faire == '1'
         working-directory: robot
