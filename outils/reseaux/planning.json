@@ -3004,8 +3004,11 @@
   "titre": "Qui a inventé le « récital » ? Un pianiste star",
   "legende": "Qui a inventé le « récital » ?\nFranz Liszt a popularisé le récital de piano solo (Londres, 1840).\n#musique #anecdote #solfito #liszt #piano",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Récital », « Franz Liszt » (Hanover Square Rooms, 9 juin 1840)"
+  "fait": {
+   "youtube": "2026-12-05"
+  },
+  "source": "Wikipédia « Récital », « Franz Liszt » (Hanover Square Rooms, 9 juin 1840)",
+  "yt_trad": "2026-12-05"
  },
  {
   "fichier": "videos/anecdote-013.mp4",
