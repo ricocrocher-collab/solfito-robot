@@ -1,0 +1,20 @@
+name: Nettoyer les doublons (vidéos + commentaires)
+on:
+  workflow_dispatch:
+    inputs:
+      simulation: {description: "1 = montre seulement ce qui serait supprimé ; 0 = supprime vraiment", required: false, default: "1"}
+concurrency: {group: robot-ecrit, cancel-in-progress: false}
+jobs:
+  nettoyer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: pip install -q requests
+      - run: python outils/reseaux/nettoyer_doublons.py
+        env:
+          SIMULATION: ${{ inputs.simulation }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
