@@ -24,12 +24,19 @@ if afaire("youtube") and os.environ.get("YT_REFRESH_TOKEN"):
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "youtube"))
         from publier import jeton
         h = {"Authorization": "Bearer " + jeton()}; API = "https://www.googleapis.com/youtube/v3/"
-        up = requests.get(API + "channels?part=contentDetails&mine=true", headers=h, timeout=30).json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        ch = requests.get(API + "channels?part=id,contentDetails&mine=true", headers=h, timeout=30).json()["items"][0]
+        up, moi = ch["contentDetails"]["relatedPlaylists"]["uploads"], ch["id"]
+        # 5 déc. : anti-doublon. On ne commente jamais une vidéo où la chaîne Solfito a déjà un commentaire
+        # (deux vidéos du planning au même titre, ou un lancement qui n'avait pas vu le précédent).
+        def deja_commente(vid):
+            c = requests.get(API + f"commentThreads?part=snippet&maxResults=100&videoId={vid}", headers=h, timeout=30).json().get("items", [])
+            return any(((t["snippet"]["topLevelComment"]["snippet"].get("authorChannelId") or {}).get("value")) == moi for t in c)
         items = requests.get(API + f"playlistItems?part=snippet&maxResults=50&playlistId={up}", headers=h, timeout=30).json().get("items", [])
         ids = {it["snippet"]["title"]: it["snippet"]["resourceId"]["videoId"] for it in items}
         for x in afaire("youtube"):
             vid = ids.get((x["titre"] + " #Shorts")[:100])
             if not vid: continue
+            if deja_commente(vid): print("YouTube", x["fichier"], "déjà commentée : sautée"); noter(x, "youtube"); continue
             r = requests.post(API + "commentThreads?part=snippet", headers={**h, "Content-Type": "application/json"},
                               data=json.dumps({"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": texte(x)}}}}), timeout=30)
             print("YouTube", x["fichier"], r.status_code, "" if r.ok else r.text[:200])

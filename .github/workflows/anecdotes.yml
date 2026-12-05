@@ -11,6 +11,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # 5 déc. : toujours le DERNIER main (un lancement en file d'attente gardait l'ancien planning et republiait)
       - uses: actions/checkout@v4
         with: {repository: ricocrocher-collab/solfito, token: "${{ secrets.SOLFITO_PAT }}", path: src, sparse-checkout: "outils/usine-videos\noutils/video-hyperframes/assets\noutils/voix/voicebox"}
       - run: |
