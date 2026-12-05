@@ -1,0 +1,2394 @@
+e288|Đọc lại bài học và thử lại nhé, bạn làm được mà.
+e289|Chơi lại
+e290|Về trang chủ
+e291|Quay lại Chơi
+e292|Tiếp tục hành trình →
+e293|Quay lại hành trình
+e294|nốt đúng trong
+e295|· các nốt khác sẽ quay lại sau
+e296|🔁 Đã sửa lỗi sai cũ: <0>{}/{}</0>{}
+e297|Đạt cấp độ {}!
+e298|<0>Vượt qua chặng này rồi! Đã mở khóa phần tiếp theo.</0>
+e299|<0>Đã mở khóa Cấp độ {}!</0>
+e300|Đạt {}/{} để mở khóa phần tiếp theo.
+e301|Đạt {}/{} để hoàn thành chặng này.
+e302|<0>Huy chương mới {}</0><1>{}</1><2>{}</2>
+e303|+ {} huy chương{} khác{} trong hồ sơ của bạn
+e304|Hoàn thành cấp độ
+e305|🔊 Nghe mẫu
+e306|🎧 Nghe tiết tấu khi gõ
+e307|Gõ
+e308|Nhấp vào bất kỳ đâu (hoặc phím Dấu cách)
+e309|Bạn gõ hơi sớm một chút.
+e310|Bạn gõ hơi trễ một chút.
+e311|<0><1></1>chuẩn phách</0><2><3></3>hơi chệch phách</2><4><5></5>chệch nhiều hoặc bỏ lỡ</4>
+e312|{} chuẩn phách
+e313|{} hơi chệch phách{}
+e314|{} bị bỏ lỡ{}
+e315|{} lần gõ{} thừa
+e316|Đã đạt!
+e317|Suýt nữa là hoàn hảo: hãy xem nốt màu đỏ cho lần sau nhé.
+e318|Các nốt màu cam hơi bị chệch phách: bạn hãy thử gõ chuẩn phách nhé.
+e319|Hoàn hảo, tất cả đều chuẩn phách!
+e320|Bạn đã gõ thừa nốt: chú ý các dấu lặng và nốt dài nhé. Nghe mẫu rồi thử lại nào.
+e321|Các nốt màu đỏ bị bỏ lỡ hoặc chệch phách nhiều. Hãy nghe mẫu rồi thử lại trước khi tiếp tục.
+e322|Suýt nữa rồi!
+e323|Lần thử lại này không thay đổi điểm số, nhưng hoan hô bạn.
+e324|Chưa được rồi…
+e325|Chưa được rồi: bạn còn 1 lượt thử! Lần này, bạn sẽ nghe tiết tấu cùng lúc.
+e326|Thành công ở lần thử thứ 2!
+e327|Phổ thông
+e328|Hiếm
+e329|Sử thi
+e330|Huyền thoại
+e331|Mélo
+e332|Mèo
+e333|Chó
+e334|Thỏ
+e335|Gấu con
+e336|Ếch
+e337|Cáo
+e338|Gấu trúc
+e339|Gấu túi Koala
+e340|Chim cánh cụt
+e341|Cú mèo
+e342|Hổ
+e343|Sư tử
+e344|Bạch tuộc
+e345|Kỳ lân
+e346|Rồng
+e347|Chuột
+e348|Kỳ nhông Axolotl
+e349|Robot nhạc sĩ
+e350|Mélo, linh vật
+e351|Phượng hoàng của nhà sáng tạo
+e352|Không có
+e353|Nơ
+e354|Khăn quàng
+e355|Mũ nồi
+e356|Kính mát ngôi sao
+e357|Mũ phớt cao
+e358|Tai nghe
+e359|Mũ cử nhân
+e360|Kẹp tóc ngôi sao
+e361|Vương miện
+e362|Mũ lưỡi trai
+e363|Nơ bướm
+e364|Mũ phù thủy
+e365|Hào quang vàng
+e366|Khóa Son của Mélo
+e367|Vòng hào quang 7 nốt nhạc
+e368|Khuông nhạc
+e369|Pháo hoa giấy
+e370|Đêm đầy sao
+e371|Cầu vồng
+e372|Bàn phím piano
+e373|Hoàng hôn
+e374|Thiên hà
+e375|Sân khấu của Mélo
+e376|Nhân vật
+e377|Phụ kiện
+e378|Hình nền
+e379|Những bước đầu tiên
+e380|Sự chăm chỉ
+e381|Đọc nốt và tiết tấu
+e382|Cảm âm và nhạc lý
+e383|Piano
+e384|Danh giá
+e385|Đồng
+e386|Bạc
+e387|Những nốt nhạc đầu tiên
+e388|Hoàn thành bài tập đầu tiên
+e389|Chăm chỉ
+e390|Hoàn thành một bài luyện tập hằng ngày
+e391|Hoàn hảo
+e392|Đạt 10/10 trong một bài tập
+e393|Đúng tiết tấu
+e394|3 ngày liên tiếp
+e395|Tuần lễ hoàn hảo
+e396|7 ngày liên tiếp
+e397|Tháng hoàn hảo
+e398|30 ngày liên tiếp
+e399|Đọc khóa Son
+e400|Vượt qua tất cả cấp độ khóa Son
+e401|Đọc khóa Fa
+e402|Vượt qua tất cả cấp độ khóa Fa
+e403|Bậc thầy tiết tấu
+e404|Vượt qua 3 cấp độ tiết tấu
+e405|Tia chớp
+e406|20 nốt đúng trong thử thách tính giờ
+e407|Siêng năng
+e408|Đọc 10 bài học
+e409|Tai nghe vàng
+e410|Vượt qua 5 cấp độ cảm âm
+e411|Nhà lý thuyết
+e412|Vượt qua 5 cấp độ nhạc lý
+e413|Nghệ sĩ piano
+e414|Chơi trọn vẹn một bài hát
+e415|Yêu âm nhạc
+e416|Chơi 10 bài hát khác nhau
+e417|Bộ sưu tập bài hát
+e418|Chơi tất cả bài hát
+e419|Nhà sưu tập
+e420|Sở hữu 6 nhân vật
+e421|Đạt cấp độ 10
+e422|, chưa đạt được
+e423|{}, huy chương {}{}
+e424|Đạt được ngày
+e425|Đã đạt
+e426|Tiến trình
+e427|Tất cả huy chương đã thuộc về bạn. Hoan hô, maestro!
+e428|Hãy tiếp tục cố gắng nhé: mỗi huy chương sẽ đưa bạn đến gần hơn với danh hiệu maestro.
+e429|Hoàn thành bài tập đầu tiên để nhận huy chương đầu tiên của bạn.
+e430|Tủ huy chương của tôi
+e431|7 nốt nhạc trong âm nhạc
+e432|Nốt nhạc là gì?
+e433|Một <0>nốt nhạc</0> chính là <1>một âm thanh</1>: ví dụ như khi bạn nhấn vào một phím đàn piano, hoặc khi bạn hát “laaa”. Một bài hát chính là các nốt nhạc được chơi nối tiếp nhau.
+e434|Chỉ có <0>7 tên nốt nhạc</0>, luôn theo đúng một thứ tự: <1>Đô, Rê, Mi, Fa, Son, La, Si</1>.
+e435|<0>Rê</0>
+e436|<0>Son</0>
+e437|<0>La</0>
+e438|Hãy đọc to các nốt nhạc lên, giống như bảng chữ cái, cho đến khi bạn thuộc lòng nhé.
+e439|Thế sau Si là gì?
+e440|Sau nốt Si, chúng ta <0>lại bắt đầu từ nốt Đô</0>: Đô, Rê, Mi… Giống như các ngày trong tuần vậy: sau Chủ nhật, chúng ta lại quay về Thứ hai.
+e441|Mỗi nốt nhạc một màu
+e442|Trong Solfito, <0>mỗi nốt nhạc luôn có cùng một màu sắc</0>. Ban đầu, màu sắc sẽ giúp đỡ bạn. Dần dần, bạn sẽ nhận ra các nốt nhạc mà không cần đến màu nữa.
+e443|Nếu bạn bị kẹt trong một bài tập, nút <0>💡 Trợ giúp</0> sẽ hiển thị tên các nốt nhạc.
+e444|<0>Ghi nhớ:</0> 7 nốt nhạc, luôn theo đúng một thứ tự: Đô, Rê, Mi, Fa, Son, La, Si… rồi lại bắt đầu từ Đô.
+e445|Chạm vào một nốt nhạc để nghe nhé: Đô, Rê, Mi, Fa, Son, La, Si, Đô. Các nốt đi lên giống như bậc thang vậy.
+e446|Khuông nhạc
+e447|Một khuông nhạc: 5 dòng kẻ được đánh số từ 1 ở dưới đến 5 ở trên. Một nốt nằm trên dòng kẻ, một nốt khác nằm ở khe.
+e448|Khuông nhạc là gì?
+e449|Để viết nhạc ra giấy, người ta dùng <0>khuông nhạc</0>. Đó chỉ đơn giản là <1>5 dòng kẻ</1> nằm ngang, xếp thẳng hàng chồng lên nhau.
+e450|Nó giống như các dòng kẻ trong vở đi học vậy: chúng giúp bạn biết <0>đặt</0> từng nốt nhạc ở đâu.
+e451|trên dòng kẻ
+e452|ở khe
+e453|Các dòng kẻ được đếm từ dưới lên trên: 1 ở dưới cùng, 5 ở trên cùng.
+e454|Đếm từ dưới lên trên
+e455|Các dòng kẻ luôn được đếm <0>từ dưới lên</0>: dòng kẻ dưới cùng là <1>dòng kẻ 1</1>, dòng kẻ trên cùng là <2>dòng kẻ 5</2>. Giống như các tầng của một tòa nhà: chúng ta bắt đầu từ tầng dưới cùng.
+e456|Các khe
+e457|Giữa hai dòng kẻ có một khoảng trống. Khoảng trống này gọi là <0>khe</0>. Với 5 dòng kẻ, ta có <1>4 khe</1>, cũng được đếm từ dưới lên trên.
+e458|Nốt nhạc được đặt ở đâu?
+e459|Một nốt nhạc được vẽ như một hình tròn nhỏ. Chỉ có <0>hai vị trí có thể đặt</0>:
+e460|<0>ở khe</0>: hình tròn nằm gọn giữa hai dòng kẻ và không có dòng kẻ nào kẹp qua nó.
+e461|Ở trên là âm cao, ở dưới là âm trầm
+e462|Một nốt nhạc nằm <0>ở trên cao</0> của khuông nhạc sẽ tạo ra âm thanh <1>cao</1> (trong trẻo, như tiếng chim hót). Một nốt nhạc nằm <2>ở dưới thấp</2> sẽ tạo ra âm thanh <3>trầm</3> (dày, như tiếng gấu gầm).
+e463|Mỗi lần bạn tiến lên một vị trí (từ một dòng kẻ lên khe ngay phía trên, rồi đến dòng kẻ tiếp theo…), bạn sẽ chuyển sang <0>nốt tiếp theo</0>: Đô, Rê, Mi, Fa… Giống như từng bậc của một cầu thang.
+e464|<0>Ghi nhớ:</0> khuông nhạc gồm 5 dòng kẻ và 4 khe, đếm từ dưới lên trên. Một nốt nhạc sẽ nằm trên dòng kẻ hoặc nằm ở khe.
+e465|Chạm vào một nốt nhạc để nghe nhé: chúng đi lên từ dòng kẻ sang khe.
+e466|Khóa Son
+e467|Vấn đề là gì?
+e468|Trên khuông nhạc, bạn thấy một hình tròn nằm trên dòng kẻ… nhưng đó là nốt gì? Đô? Mi? Thật không thể biết được nếu không có <0>mốc đánh dấu</0>.
+e469|Khóa nhạc, hướng dẫn sử dụng khuông nhạc
+e470|Mốc đánh dấu này chính là <0>khóa nhạc</0>: một ký hiệu lớn được vẽ ngay đầu khuông nhạc, ở bên trái. Nó cho biết tên của <1>một</1> dòng kẻ. Từ đó, chúng ta có thể tìm ra tất cả các nốt khác.
+e471|Khóa nhạc được dùng phổ biến nhất gọi là <0>khóa Son</0>. Bạn sẽ thấy nó trong hầu hết các bản nhạc hát, sáo, violin, và dành cho tay phải khi chơi piano.
+e472|Nhìn vào đâu?
+e473|Khóa Son có một vòng xoắn nhỏ như con ốc sên, quấn quanh <0>dòng kẻ 2</0> (nhớ là tính từ dưới lên nhé).
+e474|Dòng kẻ này trở thành <0>dòng kẻ nốt Son</0>: bất kỳ nốt nào nằm trên dòng kẻ này đều tên là <1>Son</1>. Vì thế mà nó có tên là “khóa Son”.
+e475|Tìm các nốt nhạc khác
+e476|Một khi đã tìm được nốt Son, bạn chỉ cần đi lên hoặc đi xuống từng vị trí một, rồi đọc tên các nốt theo đúng thứ tự:
+e477|Các nốt cần học thuộc lòng
+e478|Trên 5 dòng kẻ, từ dưới lên trên: <0>Mi, Son, Si, Rê, Fa</0>. Chú ý: mỗi lần ta bỏ qua một nốt (Mi, <1>Fa</1>, Son, <2>La</2>, Si…), vì các nốt bị bỏ qua nằm ở các khe.
+e479|Ở 4 khe, từ dưới lên trên: <0>Fa, La, Đô, Mi</0>.
+e480|<0>Ghi nhớ:</0> khóa Son quấn quanh dòng kẻ 2: nốt nằm trên dòng kẻ này có tên là Son. Các nốt khác được tìm bằng cách đếm theo thứ tự.
+e481|Năm dòng kẻ: Mi, Son, Si, Rê, Fa.
+e482|Các dòng kẻ phụ
+e483|Khi khuông nhạc quá nhỏ
+e484|Khuông nhạc chỉ có 5 dòng kẻ. Nhưng có rất nhiều nốt nhạc cao hơn hoặc trầm hơn những gì khuông nhạc có thể hiển thị. Phải làm gì khi một nốt nhạc “vượt ra ngoài”?
+e485|Thêm vào các dòng kẻ nhỏ
+e486|Chúng ta vẽ một <0>dòng kẻ nhỏ</0> dành riêng cho nốt đó, ở phía trên hoặc phía dưới khuông nhạc. Nó được gọi là <1>dòng kẻ phụ</1>, nghĩa là một dòng kẻ “thêm vào”. Giống như thêm một bậc vào cầu thang vậy.
+e487|Nó hoạt động hoàn toàn giống như các dòng kẻ bình thường: nốt nhạc có thể nằm <0>trên</0> dòng kẻ nhỏ này, hoặc <1>ngay bên cạnh</1>, trong khoảng trống giữa dòng kẻ phụ và khuông nhạc.
+e488|Phía dưới khuông nhạc (khóa Son)
+e489|Dòng kẻ thứ 1 là Mi. Đi xuống theo thứ tự: <0>Rê</0> ngay dưới khuông nhạc, rồi đến <1>Đô</1> trên dòng kẻ phụ thứ 1.
+e490|Nốt Đô này chính là nốt <0>Đô giữa</0> nổi tiếng trên đàn piano (còn gọi là Đô3 ở Pháp). Bạn hãy nhớ kỹ nhé: đây là một mốc rất quan trọng đấy.
+e491|Thấp hơn nữa: <0>Si</0> ngay dưới dòng kẻ phụ này, rồi đến <1>La</1> trên dòng kẻ phụ thứ 2.
+e492|Phía trên khuông nhạc
+e493|Dòng kẻ thứ 5 là Fa. Đi lên tiếp: <0>Son</0> ngay phía trên, rồi đến <1>La</1> trên dòng kẻ phụ thứ 1, <2>Si</2> ngay phía trên, và <3>Đô</3> trên dòng kẻ phụ thứ 2.
+e494|Mẹo nhỏ
+e495|Đừng lo nếu gặp nốt nhạc ở rất xa: hãy bắt đầu từ nốt quen thuộc gần nhất (Mi ở dưới, Fa ở trên) và đếm từng vị trí một, theo đúng thứ tự các nốt nhạc.
+e496|<0>Cần nhớ:</0> các dòng kẻ phụ giúp mở rộng khuông nhạc. Với khóa Son, dòng kẻ phụ thứ 1 ở phía dưới chính là nốt Đô giữa.
+e497|Khóa Fa
+e498|Vì sao lại cần khóa thứ hai?
+e499|Khóa Son rất tuyệt dành cho các âm cao. Nhưng với các âm <0>trầm</0> (tay trái khi chơi piano, đàn guitar bass, đàn cello, giọng nam trầm), chúng ta sẽ phải dùng rất nhiều dòng kẻ phụ phía dưới. Như vậy thì thật khó đọc!
+e500|Vì thế, chúng ta đổi sang khóa khác: <0>khóa Fa</0>. Khóa này đặt tên khác cho các dòng kẻ, giúp việc viết các nốt trầm trở nên dễ dàng hơn.
+e501|Cách nhận biết
+e502|Khóa Fa trông giống một dấu phẩy lớn (hoặc một cái tai), theo sau là <0>dấu hai chấm</0>. Khóa bắt đầu ở <1>dòng kẻ thứ 4</1> (luôn đếm từ dưới lên), và hai chấm của nó kẹp hai bên dòng kẻ này: một chấm ở trên, một chấm ở dưới.
+e503|Dòng kẻ của nốt Fa
+e504|Bất kỳ nốt nhạc nào nằm trên <0>dòng kẻ thứ 4</0> này, ở giữa hai chấm, đều tên là <1>Fa</1>. Đó là lý do khóa này có tên là «khóa Fa». Sau đó, giống như với khóa Son, bạn chỉ cần đếm theo thứ tự để tìm các nốt còn lại.
+e505|Coi chừng bẫy nhé!
+e506|Cùng một vị trí nhưng sẽ <0>không cùng tên</0> tùy theo từng khóa. Ví dụ, dòng kẻ thứ 1 tên là <1>Mi</1> ở khóa Son, nhưng lại là <2>Son</2> ở khóa Fa. Vì vậy, bạn hãy <3>luôn nhìn khóa</3> trước khi đọc nốt nhạc nhé.
+e507|Các nốt nhạc cần biết
+e508|Trên 5 dòng kẻ, từ dưới lên trên: <0>Son, Si, Rê, Fa, La</0>.
+e509|Trong 4 khe, từ dưới lên trên: <0>La, Đô, Mi, Son</0>.
+e510|<0>Cần nhớ:</0> khóa Fa dùng cho các nốt trầm. Dấu hai chấm kẹp hai bên dòng kẻ thứ 4: nốt nhạc nằm trên dòng kẻ này gọi là Fa.
+e511|Năm dòng kẻ ở khóa Fa: Son, Si, Rê, Fa, La.
+e512|Nốt Đô giữa, ở giữa hai khóa
+e513|Hai khóa, hai tay
+e514|Khi chơi piano, bạn thường đọc <0>hai khuông nhạc cùng lúc</0>, khuông này nằm trên khuông kia. Ở trên là khóa Son, dành cho tay phải (nốt cao). Ở dưới là khóa Fa, dành cho tay trái (nốt trầm).
+e515|Nốt nhạc làm cầu nối
+e516|Giữa hai khuông nhạc này, có một nốt đóng vai trò làm cầu nối: nốt <0>Đô giữa</0>, nốt nằm ở khoảng chính giữa bàn phím.
+e517|ở <0>khóa Fa</0>, nốt này được viết trên một dòng kẻ phụ <1>phía trên</1> khuông nhạc.
+e518|Hai cách viết khác nhau, nhưng đó là <0>chính xác cùng một âm thanh</0>, cùng một phím đàn piano.
+e519|Mẹo hình ảnh để dễ nhớ
+e520|Từ nốt Đô này, khóa Son <0>đi lên</0> về phía âm cao, còn khóa Fa <1>đi xuống</1> về phía âm trầm.
+e521|<0>Cần nhớ:</0> nốt Đô giữa được viết trên một dòng kẻ phụ bên dưới khóa Son, và trên một dòng kẻ phụ bên trên khóa Fa. Cùng một nốt, cùng một phím đàn.
+e522|Fa, Son, La, Si… và nốt Đô giữa ở trên cùng.
+e523|Định vị trên bàn phím
+e524|Phím trắng và phím đen
+e525|Đàn piano có các <0>phím trắng</0> dài và các <1>phím đen</1> ngắn hơn, thụt lùi vào trong một chút. Các phím trắng mang 7 nốt nhạc: Đô, Rê, Mi, Fa, Son, La, Si. Còn các phím đen, chúng ta sẽ tìm hiểu sau nhé.
+e526|Bí mật: các nhóm phím đen
+e527|Bạn hãy nhìn kỹ các phím đen nhé: chúng không dính liền vào nhau đâu. Chúng tạo thành từng nhóm nhỏ: <0>nhóm 2 phím</0>, rồi đến <1>nhóm 3 phím</1>, rồi lại 2, rồi 3… dọc theo cả bàn phím.
+e528|Đó chính là các <0>dấu mốc</0> của bạn. Không có chúng thì phím trắng nào trông cũng giống hệt nhau.
+e529|Cách tìm nốt Đô
+e530|Nốt <0>Đô</0> luôn là phím trắng <1>ngay bên trái của nhóm 2 phím đen</1>. Trên đàn piano có nhiều nốt Đô: mỗi nhóm 2 phím đen lại có một nốt Đô đứng trước.
+e531|Và các nốt khác
+e532|Từ nốt Đô, bạn tiến sang bên phải từng phím trắng một: <0>Đô, Rê, Mi, Fa, Son, La, Si</0>, rồi đến một nốt Đô mới cao hơn một <1>quãng tám</1>.
+e533|Một dấu mốc tiện lợi khác: nốt <0>Fa</0> chính là phím trắng ngay bên trái của nhóm <1>3</1> phím đen.
+e534|Bên phải là âm cao, bên trái là âm trầm
+e535|Càng đi về phía <0>bên phải</0> bàn phím, âm thanh càng <1>cao</1>. Đi về phía <2>bên trái</2>, âm thanh sẽ trở nên <3>trầm</3>.
+e536|Hai nốt Đô cách nhau một quãng tám: cùng tên, nhưng âm thanh cao hơn.
+e537|Phách và nhịp độ
+e538|Tiết tấu là gì?
+e539|Chơi nhạc không chỉ là chọn <0>âm thanh nào</0> để chơi. Đó còn là biết <1>khi nào</1> chơi và giữ nốt đó trong <2>bao lâu</2>. Đó chính là <3>tiết tấu</3>. Và mọi thứ đều bắt đầu từ phách.
+e540|Phách
+e541|Khi nghe một bài hát, chắc hẳn bạn đã từng <0>giậm chân</0> hoặc gật đầu một cách tự nhiên. Nhịp đập đều đặn đó, «bùm… bùm… bùm…», chính là <1>phách</1>.
+e542|Nó giống như tiếng <0>tích tắc của đồng hồ</0> hay nhịp tim của bạn vậy: luôn đều đặn, không nhanh lên cũng không chậm lại.
+e543|Mỗi nhịp đập được gọi là một <0>phách</0>. Đây là đơn vị dùng để đo độ dài của các nốt nhạc.
+e544|Nhịp độ
+e545|Nhịp độ được đo bằng <0>số phách mỗi phút</0>. 60 phách mỗi phút tức là một phách mỗi giây, giống như kim giây của đồng hồ. 120 thì nhanh gấp đôi.
+e546|Máy đếm nhịp
+e547|<0>Máy đếm nhịp</0> là thiết bị phát ra tiếng «lách cách… lách cách…» chuẩn xác theo từng phách, giúp bạn giữ nhịp đều đặn.
+e548|Trong các bài tập của Solfito, máy sẽ gõ <0>4 tiếng lách cách bắt đầu</0> trước, như «1, 2, 3, 4… bắt đầu!». Sau đó bài tập mới diễn ra.
+e549|Bốn nốt đen mỗi ô nhịp, mỗi nốt vào một phách.
+e550|Nốt tròn, nốt trắng và nốt đen
+e551|Nốt dài và nốt ngắn
+e552|Có những nốt ngân rất dài, nhưng cũng có nốt rất ngắn. Để biết phải giữ một nốt trong bao lâu, chúng ta nhìn vào <0>hình dạng</0> của nốt, gọi là <1>hình nốt</1>.
+e553|Nhắc nhỏ: một <0>phách</0> chính là một nhịp đập, một tiếng «tích» của đồng hồ.
+e554|Hai từ cần biết
+e555|Một nốt nhạc có <0>đầu nốt</0>: hình tròn. Nốt thường có thêm <1>đuôi nốt</1>: que thẳng đứng dính vào đầu nốt. Đầu nốt có thể <2>đặc</2> (tô đen) hoặc <3>rỗng</3> (bên trong để trống, chỉ có nét viền).
+e556|Ba hình nốt cơ bản
+e557|<0>Nốt đen</0>: đầu nốt đặc + đuôi nốt. Nốt này kéo dài <1>1 phách</1>.
+e558|<0>Nốt trắng</0>: đầu nốt rỗng + đuôi nốt. Nốt này kéo dài <1>2 phách</1>.
+e559|<0>Nốt tròn</0>: đầu nốt rỗng, không có đuôi, chỉ là một hình tròn. Nốt này kéo dài <1>4 phách</1>: đây là nốt dài nhất trong ba nốt.
+e560|Cách ngân nốt
+e561|Để chơi một nốt trắng, bạn bấm nốt và <0>giữ nguyên</0> trong khi đếm «1, 2». Với nốt tròn, bạn giữ nguyên và đếm «1, 2, 3, 4».
+e562|Giống như tiền xu
+e563|Một nốt tròn (4 phách) bằng <0>2 nốt trắng</0> (2 + 2), hoặc <1>4 nốt đen</1> (1 + 1 + 1 + 1). Và một nốt trắng bằng 2 nốt đen. Giống như đồng 2 euro có giá trị bằng hai đồng 1 euro vậy.
+e564|Một nốt tròn, hai nốt trắng, bốn nốt đen: mỗi ô nhịp dài 4 phách.
+e565|Dấu lặng
+e566|Khoảng lặng cũng cần đếm phách
+e567|Trong âm nhạc, không phải lúc nào chúng ta cũng chơi nốt: có những lúc chúng ta <0>tạm nghỉ</0>. Những khoảng thời gian đó gọi là <1>dấu lặng</1>, và chúng có độ dài chính xác giống hệt như các nốt nhạc.
+e568|Dấu lặng là một phần của bản nhạc. Bạn cứ tưởng tượng như khi ai đó kể chuyện cười: khoảng lặng ngắn ngay trước câu chốt chính là điều làm cho câu chuyện trở nên hài hước!
+e569|Mỗi nốt nhạc có dấu lặng tương ứng
+e570|<0>Dấu lặng đen</0> kéo dài <1>1 phách</1>, giống như nốt đen. Nó trông giống một tia sét nhỏ.
+e571|<0>Dấu lặng trắng</0> kéo dài <1>2 phách</1>, giống như nốt trắng. Nó là một hình chữ nhật nhỏ màu đen <2>nằm trên</2> dòng kẻ thứ 3, giống như một chiếc mũ.
+e572|<0>Dấu lặng tròn</0> kéo dài <1>4 phách</1>, giống như nốt tròn. Nó là một hình chữ nhật nhỏ màu đen <2>treo bên dưới</2> dòng kẻ thứ 4, giống như một chiếc mũ ngửa ngược.
+e573|Trong lúc lặng
+e574|Trong khoảng lặng, bạn không chơi gì cả… nhưng hãy <0>tiếp tục đếm</0> phách ở trong đầu nhé. Nếu không, bạn sẽ vào nốt tiếp theo quá sớm hoặc quá trễ đấy.
+e575|Dấu lặng đen trông giống một tia sét nhỏ.
+e576|Ngắn hơn nốt đen
+e577|Nốt đen kéo dài 1 phách. Nhưng khi bản nhạc đi nhanh hơn, chúng ta cần các nốt <0>ngắn hơn</0>. Đây là <1>nốt móc đơn</1>: nốt này kéo dài <2>nửa phách</2>.
+e578|Cách nhận biết
+e579|Nốt móc đơn trông giống nốt đen (đầu nốt đặc + đuôi nốt), có thêm một <0>nét móc</0> nhỏ ở đầu đuôi nốt, giống như một lá cờ. Vì thế nó mới có tên gọi là «móc đơn».
+e580|Cách đếm phách
+e581|Hãy đếm phách bằng cách thêm chữ «và» vào giữa các số: «<0>1 và 2 và 3 và 4 và</0>». Mỗi âm tiết tương ứng với một nốt móc đơn. Các số rơi đúng vào phách (khi chân bạn giậm), còn các chữ «và» rơi vào khoảng giữa hai phách.
+e582|Mẹo khác: hãy xướng «<0>ta</0>» cho một nốt đen và «<1>ti-ti</1>» cho hai nốt móc đơn. «Ti-ti» tốn đúng bằng thời gian của «ta».
+e583|Dấu chấm dôi
+e584|Một dấu chấm nhỏ làm thay đổi tất cả
+e585|Đôi khi, bạn sẽ thấy một <0>dấu chấm</0> nhỏ ngay bên phải của nốt nhạc (bên cạnh, không phải ở trên). Dấu chấm này có nghĩa là: «nốt này kéo dài <1>lâu hơn</1>».
+e586|Quy tắc
+e587|Dấu chấm dôi <0>cộng thêm một nửa</0> độ dài của nốt nhạc. Dưới đây là ví dụ phổ biến nhất, từng bước một:
+e588|Cặp đôi không thể tách rời
+e589|Một nốt đen có chấm dôi (1 phách rưỡi) rất thường được theo sau bởi một <0>nốt móc đơn</0> (½ phách). Cùng nhau, chúng lấp đầy chính xác <1>2 phách</1>.
+e590|Nó tạo ra một tiết tấu «khập khiễng» rất vui tai: <0>dàààì-ngắn, dàààì-ngắn</0>. Bạn sẽ nghe thấy tiết tấu này trong nhiều bài hát và bài hành khúc.
+e591|Ô nhịp
+e592|Chia nhạc thành từng hộp nhỏ
+e593|Cả một bản nhạc thì rất dài. Để dễ theo dõi, người ta chia bản nhạc thành từng đoạn nhỏ có độ dài bằng nhau, gọi là các <0>ô nhịp</0>. Giống như một câu văn được chia thành các từ vậy.
+e594|Trên bản nhạc, các ô nhịp được ngăn cách bằng các <0>vạch nhịp</0>: những đường thẳng đứng đơn giản băng qua khuông nhạc.
+e595|Có bao nhiêu phách trong mỗi hộp?
+e596|Ở đầu bản nhạc, ngay sau khóa nhạc, có hai chữ số nằm chồng lên nhau: đó là <0>số chỉ nhịp</0>.
+e597|<0>4/4</0>: 4 phách mỗi ô nhịp. Đây là nhịp phổ biến nhất (nhạc pop, rock, đồng dao). Chúng ta đếm «1, 2, 3, 4».
+e598|<0>3/4</0>: 3 phách. Đây là nhịp của điệu <1>valse</1>: «1, 2, 3».
+e599|<0>2/4</0>: 2 phách. Đây là nhịp của bài <1>hành khúc</1>: «trái, phải».
+e600|Lấp đầy hộp
+e601|Phách đầu tiên là phách chính
+e602|<0>Phách 1</0> của mỗi ô nhịp là phách mạnh nhất, được nhấn rõ nhất. Hãy nghe thử điệu valse: «<1>BÙM</1>-chát-chát, <2>BÙM</2>-chát-chát». Trong các bài tập, máy đếm nhịp sẽ phát tiếng lách cách cao hơn ở phách đầu tiên này.
+e603|<0>Cần nhớ:</0> một ô nhịp là một hộp chứa phách. Số ở trên cho biết ô nhịp đó có bao nhiêu phách.
+e604|Hãy lắng nghe tiếng lách cách cao hơn ở phách đầu tiên của mỗi ô nhịp.
+e605|Nhịp đơn và nhịp kép
+e606|Chia một phách thành nhiều phần
+e607|Bạn đã biết một phách có thể chia thành hai nốt móc đơn: «1 và 2 và». Nhưng chúng ta cũng có thể chia nó thành <0>ba</0>. Và điều đó thay đổi hoàn toàn không khí của bản nhạc!
+e608|Nhịp đơn: chia 2
+e609|Trong một ô nhịp <0>đơn</0> («bi» nghĩa là hai), như 4/4, mỗi phách được chia thành <1>2</1> nốt móc đơn: «<2>1</2>-và, <3>2</3>-và». Âm thanh nghe rất gọn gàng, như đi bước đội ngũ: «trái, phải».
+e610|Nhịp kép: chia 3
+e611|Trong một ô nhịp <0>kép</0> («ter» nghĩa là ba), mỗi phách được chia thành <1>3</1> nốt móc đơn: «<2>1</2>-2-3, <3>4</3>-5-6». Âm thanh nghe dập dềnh nhịp nhàng, như bài hát ru, con thuyền trên sóng hay chú ngựa đang phi nước đại.
+e612|Nhịp 6/8
+e613|Nhịp kép phổ biến nhất được viết là <0>6/8</0>: 6 nốt móc đơn mỗi ô nhịp, xếp thành <1>2 nhóm 3 nốt</1>. Vì vậy bạn sẽ cảm nhận được <2>2 phách lớn</2> trong mỗi ô nhịp, rơi vào phách 1 và phách 4.
+e614|Để cảm nhận nhịp này, hãy đếm «<0>1</0>-2-3, <1>4</1>-5-6» bằng cách nhấn mạnh hơn vào 1 và 4, rồi đung đưa người từ trái sang phải.
+e615|Đọc nốt theo nốt mốc
+e616|Dòng kẻ và khe không chút ngần ngại
+e617|Đọc các nốt liền kề
+e618|Đọc các bước nhảy quãng ba
+e619|Đọc các quãng tư và quãng năm
+e620|Dòng kẻ phụ ở khóa Son
+e621|Dòng kẻ phụ ở khóa Fa
+e622|Nốt Đô giữa đóng vai trò như cây cầu
+e623|Đổi khóa nhạc mà không mất phương hướng
+e624|Đọc nốt mà không cần đếm từng dòng kẻ
+e625|Đọc một gam trên khuông nhạc
+e626|Nhận biết các đoạn lặp lại
+e627|Đọc dấu hóa cùng với nốt nhạc
+e628|Đọc giai điệu theo nhóm nốt
+e629|Đọc nhanh: nhìn trước một bước
+e630|Đọc khóa Fa: các nốt mốc
+e631|Đọc tổng hợp nâng cao
+e632|Đoán trước quãng qua hình ảnh
+e633|Đọc nhạc thị tấu
+e634|Thử thách đọc nhạc cuối cùng
+e635|Đếm trước khi chơi
+e636|Đếm các nửa phách
+e637|Nốt đen chấm dôi và nốt móc đơn
+e638|Đọc dấu lặng mà không mất phách
+e639|Tạo một ô nhịp 4/4
+e640|Tạo một ô nhịp 3/4
+e641|Tạo một ô nhịp 2/4
+e642|Hiểu về nhịp 6/8
+e643|Chia nhỏ phách đều đặn
+e644|Đọc các tiết tấu hỗn hợp
+e645|Cảm nhận các phách mạnh
+e646|Nhịp lấy đà và bắt đầu trước phách 1
+e647|Đảo nhịp: dịch chuyển trọng âm
+e648|Nghịch nhịp
+e649|Đọc tiết tấu lặp lại
+e650|Nghe chép nhạc: so sánh nhiều tiết tấu
+e651|Nghe chép nhạc: nhận biết các dấu lặng
+e652|Tiết tấu nhịp kép nâng cao
+e653|Chuẩn bị tiết tấu trước khi chơi
+e654|Thử thách tiết tấu cuối cùng
+e655|Trầm và bổng
+e656|Nhận biết các quãng
+e657|Hợp âm trưởng và thứ
+e658|Cung và nửa cung
+e659|Các dấu hóa
+e660|Gam trưởng
+e661|Các hợp âm
+e662|Hóa biểu và giọng
+e663|Sắc thái và nhịp độ
+e664|Cảm nhận hướng di chuyển của giai điệu
+e665|Nhận biết quãng hai
+e666|Quãng hai hay quãng ba?
+e667|Nhận biết quãng tư
+e668|Nhận biết quãng năm
+e669|Quãng tư hay quãng năm?
+e670|Nhận biết quãng sáu
+e671|Nhận biết quãng bảy
+e672|Cảm nhận quãng tám bằng tai
+e673|Trưởng hay thứ: lắng nghe quãng ba
+e674|Hợp âm trưởng: sự ổn định
+e675|Hợp âm thứ: quãng ba giáng
+e676|Nhận biết hợp âm giảm
+e677|Nhận biết hợp âm tăng
+e678|Lắng nghe nốt gốc
+e679|Lắng nghe câu kết
+e680|Ghi nhớ chuỗi 3 nốt
+e681|Ghi nhớ chuỗi 4 nốt
+e682|Ghi nhớ chuỗi 5 nốt
+e683|Chiến lược cảm âm nâng cao
+e684|Các bậc của gam
+e685|Nốt chủ
+e686|Nốt át và nốt hạ át
+e687|Các hợp âm diatonik
+e688|Gam thứ tự nhiên
+e689|Gam thứ hòa âm
+e690|Gam thứ giai điệu
+e691|Các giọng có dấu thăng
+e692|Các giọng có dấu giáng
+e693|Vòng tròn quãng 5
+e694|Đảo nhịp và nghịch nhịp
+e695|Nhịp lấy đà
+e696|Kỹ thuật diễn cảm
+e697|Dấu nhấn và cách đánh nốt
+e698|Hình thức âm nhạc: câu nhạc và đoạn nhạc
+e699|Đọc bản nhạc đúng phương pháp
+e700|Tự tin chủ động trước một bản nhạc
+e701|Lộ trình hướng dẫn từng bước giúp bé học đọc nốt nhạc, cảm âm và chơi piano theo nhịp độ của riêng mình, chỉ 5 phút mỗi ngày.
+e702|Khóa học nhạc lý trực tuyến miễn phí qua trò chơi | Solfito
+e703|Nốt <0>Đô</0> nằm ngay bên trái của 2 phím đen.
+e704|Ở khóa Son, nốt nhạc trên dòng kẻ thứ 2 là nốt <0>Son</0>.
+e705|Hai chấm của khóa Fa nằm hai bên dòng kẻ nốt <0>Fa</0>.
+e706|Nốt trắng ngân dài <0>2 phách</0>, nốt tròn ngân dài <1>4 phách</1>.
+e707|Đi từ dòng kẻ lên khe liền kề là chuyển sang nốt nhạc tiếp theo.
+e708|Chỉ 5 phút mỗi ngày là đủ để tiến bộ nhanh chóng.
+e709|<0>{}</0> bài hát đã chơi
+e710|<0>{}</0> lượt chơi Piano Challenge
+e711|<0>{}</0> cấp độ đã hoàn thành
+e712|🎹 Tuần này trên Solfito: {}
+e713|🏆 Bạn đang xếp <0>hạng 1</0> ở Piano Challenge cấp độ 1 tuần này! Hãy giữ vững vị trí nhé
+e714|Chơi
+e715|🏆 Phá kỷ lục của <0>{}</0> ở Piano Challenge cấp độ 1: <1>{}</1> điểm
+e716|🎯 Bài luyện tập hôm nay đang chờ bạn
+e717|Bắt đầu
+e718|💡 Mẹo từ Mélo: {}
+e719|: đã chơi
+e720|tháng đó
+e721|tháng này
+e722|Lịch chuỗi ngày liên tiếp của bạn: {}
+e723|Tháng trước
+e724|Tháng sau
+e725|<0> <1><2>‹</2> <3>{}</3> <4>›</4></1> <5>{}{}</5> <6>🔥 <7>{}</7> ngày{} đã chơi{} {}</6></0>
+e726|Bạn muốn biết đọc nốt nhạc? <0>Học chỉ 5 phút mỗi ngày</0>
+e727|Giống như trong video: các thử thách nhỏ về nốt nhạc, tiết tấu và cảm âm, vừa chơi vừa học hoàn toàn miễn phí. Dành cho trẻ từ 7 tuổi, thanh thiếu niên và người lớn mới bắt đầu.
+e728|<0>Thanh toán {} / năm</0> · cam kết 1 năm
+e729|1,15 € mỗi tuần
+e730|1,15 € mỗi tuần với gói theo năm
+e731|5 € mỗi tháng với gói theo năm (59,99 € / năm)
+e732|1 hồ sơ · thay vì 23,97 €
+e733|3 tháng Solfito Premium
+e734|Tối đa 4 hồ sơ · 7,50 € / tháng
+e735|1 năm Solfito Premium Gia đình (4 hồ sơ)
+e736|Tặng {}
+e737|🎁 Tặng Solfito làm quà Giáng sinh
+e738|Thanh toán một lần, <0>không gia hạn tự động</0>. Bạn sẽ nhận được một mã quà tặng kèm tấm thiệp xinh xắn để in ra.
+e739|Mã quà tặng có hiệu lực vô thời hạn. Được hoàn tiền trong vòng 14 ngày nếu chưa sử dụng: bạn chỉ cần nhắn cho chúng mình.
+e740|đã hoàn tiền
+e741|đã sử dụng
+e742|chưa sử dụng
+e743|In thiệp
+e744|<0>Thiệp quà tặng bạn đã gửi</0>
+e745|Tôi có mã quà tặng
+e746|Hãy tạo tài khoản để tặng Solfito: bạn sẽ tìm thấy các mã quà tặng trong hồ sơ của mình.
+e747|Hãy đăng nhập để tặng Solfito.
+e748|Đang chuẩn bị thanh toán…
+e749|Thanh toán không khả dụng
+e750|Không thể mở trang thanh toán.
+e751|Rất tiếc
+e752|{} Bạn hãy thử lại sau giây lát.
+e753|Tạo tài khoản (hoặc đăng nhập) để sử dụng mã quà tặng của bạn.
+e754|Mã quà tặng
+e755|Nhập mã ghi trên thiệp (ví dụ: SOLF-7KQ2-M9TX-4HRB).
+e756|Kích hoạt quà tặng
+e757|Hủy
+e758|Nhập mã của bạn.
+e759|Đang kiểm tra…
+e760|Mã này không hợp lệ.
+e761|Đã kích hoạt quà tặng!
+e762|{} được mở đến <0>{}</0>.
+e763|Không đăng ký gia hạn: bạn sẽ không bị trừ tiền khi hết hạn.
+e764|Hiện chưa thể kiểm tra mã. Bạn hãy thử lại sau giây lát.
+e765|🎄 Giáng sinh vui vẻ! 🎁
+e767|Mã quà tặng của bạn
+e768|Truy cập <0>solfito.com</0>, tạo tài khoản, sau đó vào Hồ sơ → "Tôi có mã quà tặng".<br>Không gia hạn tự động: không bị trừ tiền khi hết hạn.
+e769|Cảm ơn bạn!
+e770|Đã nhận thanh toán. Mã quà tặng của bạn đang tới…
+e771|Đây là mã quà tặng của bạn
+e772|{}. Người nhận chỉ cần nhập mã này vào Hồ sơ → "Tôi có mã quà tặng".
+e773|Bạn có thể xem lại mã bất kỳ lúc nào trong hồ sơ của mình. Hóa đơn thanh toán cũng sẽ được gửi qua email cho bạn.
+e774|Đã nhận thanh toán. Mã của bạn sẽ xuất hiện trong hồ sơ (mục "Thiệp quà tặng") sau vài phút nữa.<br><br>
+e775|Tạm dừng {} tháng
+e776|Đặt gói đăng ký <0>tạm dừng</0>: không trừ tiền, giữ nguyên tiến trình, gói sẽ tự động tiếp tục sau.
+e777|Hoặc chuyển sang <0>gói theo năm</0>: {} / tháng ({} / năm, −37%).
+e778|Chuyển sang gói theo năm
+e779|<0>💡 Thay vì hủy gói?</0>
+e780|⏸ Tạm dừng {} tháng
+e781|Gói Premium vẫn mở đến ngày <0>{}</0> (đã thanh toán).
+e782|Sau đó tạm dừng đến ngày <0>{}</0>: <1>không trừ tiền</1>, Premium được tạm dừng, tiến trình của bạn được giữ nguyên.
+e783|Vào ngày <0>{}</0>, gói đăng ký của bạn sẽ tự động chạy lại: {} sẽ được trừ vào ngày đó.
+e784|Bạn có thể tiếp tục sớm hơn hoặc hủy gói bất kỳ lúc nào trong hồ sơ của mình.
+e785|Quay lại
+e786|Xác nhận tạm dừng
+e787|Đang tạm dừng…
+e788|Gói đăng ký đã tạm dừng
+e789|Đã lưu tạm dừng
+e790|Không trừ tiền trong thời gian tạm dừng. Sẽ tự động tiếp tục vào {}.
+e791|Đang khôi phục gói đăng ký…
+e792|Đã khôi phục gói đăng ký
+e793|Tháng mới bắt đầu từ hôm nay: khoản phí được trừ ngay bây giờ. Premium sẽ quay lại sau vài giây.
+e794|Đã hủy tạm dừng: gói đăng ký của bạn tiếp tục như bình thường.
+e795|Đã lên lịch tạm dừng
+e796|bắt đầu từ <0>{}</0>
+e797|Tiếp tục ngay
+e798|Hủy tạm dừng
+e799|⏸ <0>{}</0>{} cho đến <1>{}</1>. Không trừ tiền trong thời gian tạm dừng, tự động tiếp tục.
+e800|<0>⏸ Gói đăng ký đang tạm dừng</0><br><1>Đến {} : không trừ tiền, Premium tạm dừng. Gói sẽ tự động hoạt động trở lại.</1>
+e801|Quản lý gói đăng ký của tôi
+e802|<0> <1>🧰</1> <2><3>Bộ dụng cụ âm nhạc <4>Mới</4>{}</3> <5>Máy lên dây, máy đếm nhịp, hợp âm piano và sổ tay luyện tập.</5></2></0>
+e803|Tất cả
+e804|Bài hát đã nhận
+e805|Miễn phí
+e806|Đồng dao
+e807|Ngày lễ
+e808|Cổ điển
+e809|Siêu khó
+e810|Mới bắt đầu
+e811|Trung cấp
+e812|Nâng cao
+e813|Au clair de la lune
+e814|Dân ca Pháp
+e815|Ah ! vous dirai-je maman
+e816|Frère Jacques
+e817|Marie avait un agneau
+e818|Dân ca Mỹ
+e819|Petits pains chauds
+e820|Dân ca Anh
+e821|J'ai du bon tabac
+e822|Le pont de Londres
+e823|Dans la ferme de Mathurin
+e824|Dân ca
+e825|Joyeux anniversaire
+e826|Mildred và Patty Hill
+e827|Vive le vent
+e828|Douce nuit
+e829|Deck the Halls (Fa la la)
+e830|Dân ca Xứ Wales
+e831|Joie dans le monde
+e832|Marche nuptiale
+e833|Ode à la joie
+e834|Thư gửi Élise
+e835|Marche turque
+e836|Petite musique de nuit
+e837|Canon ở giọng Rê
+e838|Berceuse
+e839|Largo du Nouveau Monde
+e840|Menuet (Tập nhạc Anna Magdalena Bach)
+e841|Le Printemps
+e842|Dans l'antre du roi de la montagne
+e843|La Cucaracha
+e844|Dân ca Mê-hi-cô
+e845|Dân ca Nhật Bản
+e846|Ce n'est qu'un au revoir
+e847|Dân ca Scotland
+e848|Greensleeves
+e849|Dân ca Ý
+e850|Korobeïniki
+e851|Dân ca Nga
+e852|Nhạc thủy thủ truyền thống
+e853|Hồ thiên nga
+e854|Piotr Ilitch Tchaïkovski
+e855|Gymnopédie số 1
+e856|Frédéric Chopin
+e857|Sonata «Clair de lune» (Chương 1)
+e858|Le Matin (Peer Gynt)
+e859|Danse de la fée Dragée
+e860|Le Vol du bourdon
+e861|Nikolaï Rimski-Korsakov
+e862|Marche turque (có nhắc lại, nhịp độ nhanh)
+e863|Prélude ở giọng Đô trưởng
+e864|Jean-Sébastien Bach
+e865|French cancan
+e866|Toccata và Fugue ở giọng Rê thứ
+e867|Sur le pont d'Avignon
+e868|Mon beau sapin
+e869|Dân ca Đức
+e870|Dân ca Mỹ (John Newton)
+e871|Dòng sông Đa-núp xanh
+e872|Le Tilleul
+e873|La donna è mobile
+e874|Jeanie aux cheveux châtains
+e875|Dân ca Ireland
+e876|Đồng dao Đức
+e877|O du lieber Augustin
+e878|Nhạc truyền thống Viên
+e879|Renard, tu as volé l'oie
+e880|Muss i denn
+e881|Dân ca Swabia
+e882|Hänschen klein
+e883|Không sai nốt nào!
+e884|Tuyệt vời!
+e885|Không một lỗi sai: bạn đúng là ngôi sao âm nhạc thực thụ!
+e886|Mình đang nhảy lên vì vui sướng, hoàn hảo lắm!
+e887|Đến cả Mozart cũng phải vỗ tay!
+e888|Tai và mắt của bạn cực kỳ nhạy bén 🔥
+e889|Oa… mình không cần sửa gì luôn!
+e890|Gần như hoàn hảo, bạn tiến bộ nhanh thật!
+e891|Chuỗi tuyệt quá, cứ thế phát huy nhé!
+e892|Bạn có sẵn nhịp điệu trong người rồi 🎶
+e893|Cố một chút nữa là đạt điểm tuyệt đối luôn!
+e894|Giỏi lắm, tiến bộ vượt bậc!
+e895|Thành công!
+e896|Đạt rồi nè!
+e897|Hoàn thành bước này rồi, tiếp tục nhé?
+e898|Làm tốt lắm! Lần tới sẽ còn tốt hơn nữa.
+e899|Bạn đang tiến bộ rất tốt, mình luôn theo sát bạn nè!
+e900|Mỗi chuỗi bài tập giúp bạn giỏi hơn 💪
+e901|Không sao đâu!
+e902|Thử lại nhé?
+e903|Cố lên!
+e904|Mắc lỗi là cách để chúng ta học hỏi mà!
+e905|Thử lại cùng nhau nhé? Mình luôn ở bên bạn.
+e906|Đọc lại bài học ngắn rồi thử lại nhé: bạn nhất định sẽ làm được.
+e907|Đến các nghệ sĩ piano vĩ đại cũng có lúc nhầm mà 😉
+e908|Bạn suýt làm được rồi, đừng bỏ cuộc nhé!
+e909|Tiếp tục
+e911|Mélo:
+e912|Video Mélo:
+e913|Chuỗi {} ngày{} 🔥 của bạn đang chờ đấy! Thử một bài tập nhỏ nhé?
+e914|Bạn đã sẵn sàng cho nốt nhạc đầu tiên trong ngày chưa? 🎵
+e915|Nhiệm vụ hôm nay mang lại xu 🪙. Bạn thử nhé?
+e916|Chơi nhạc giỏi chỉ cần 5 phút mỗi ngày, đều đặn mỗi ngày 💪
+e917|Bạn có biết? Đô Rê Mi Fa Son La Si bắt nguồn từ một bài hát tiếng Latinh cổ 🎶
+e918|Mẹo: hãy hát nốt nhạc trước khi chơi, khả năng cảm âm của bạn sẽ tiến bộ nhanh hơn 🎤
+e919|Đã luyện tập
+e920|Bài luyện tập hôm nay
+e921|Bạn có thể làm lại để nhận thêm XP
+e922|Làm lại
+e923|Đã hoàn thành thử thách thưởng
+e924|Thử thách thưởng
+e925|Sau bài luyện tập hôm nay
+e926|Thử thách
+e927|Ôn tập trọng tâm
+e928|<0>Mélo:</0> {}
+e929|Nhiệm vụ
+e930|Thử thách hôm nay của bạn: hãy hoàn thành để nhận XP, xu và rương.
+e931|Trang chủ:
+e932|Trang chủ
+e933|Học
+e934|<0>🎯</0>Nhiệm vụ
+e935|Nhiệm vụ hằng ngày
+e936|🎯 <0>Nhiệm vụ</0>
+e937|Quay lại các chương
+e938|Chương {}, phần {}
+e939|<0>Tiếp theo</0>
+e940|Xem các chương
+e941|Hiện tất cả
+e942|Xác nhận email của bạn để lưu tiến trình nhé!
+e943|Tạo hồ sơ để lưu tiến trình của bạn!
+e944|Tôi đã xác nhận
+e945|Tạo hồ sơ
+e946|Liên kết
+e947|Cửa hàng
+e948|Premium
+e949|Hồ sơ
+e950|👑 Thành thạo
+e951|🏆 Đã hoàn thành
+e952|▶ Đang thực hiện
+e953|Miễn phí
+e954|🔒 Đã khóa
+e955|<0>{}</0> <1><2>Chương {} · {}</2><3>{}</3><4>{}</4> <5><6></6></5> <7>{}/{} bước · ★ {}/{}</7></1> {}
+e956|Lộ trình
+e957|Lam ngọc
+e958|Hồng ngọc
+e959|Lục ngọc
+e960|Thạch anh tím
+e961|Ngọc trai
+e962|Hắc diệu thạch
+e963|Kim cương
+e964|Giải đấu:
+e966|Bạn thăng hạng lên giải {}!
+e967|Bạn xuống giải {}
+e968|Bạn ở lại giải {}
+e969|Một tuần nỗ lực là bạn lại lên hạng ngay!
+e970|{} <0>+{} xu</0> đã được thêm vào túi của bạn
+e971|Cuối tuần · {}<0>{}</0> trên {}
+e972|Đã nhận {} XP trong tuần đó.{}
+e973|Giải đấu: Cuối tuần
+e974|Giải đấu
+e975|<0>(bạn)</0>
+e976|{}, hạng {}, {} XP: xem thẻ người chơi
+e977|▲ Vùng thăng hạng · {} người dẫn đầu sẽ lên hạng
+e978|▼ Vùng xuống hạng
+e979|10 giải đấu
+e980|Bạn đang ở giải đấu cao nhất!
+e981|{} người dẫn đầu sẽ lên giải {}.
+e982|⚡ Đạt ít nhất <0>30 XP</0> tuần này để có thể thăng hạng.
+e983|▲ Thăng hạng
+e984|▼ Xuống hạng
+e985|● Ở lại hạng
+e986|Giải {}
+e987|<0>{}</0><1>XP tuần này</1>
+e988|<0>⏳ {}</0><1>còn lại</1>
+e989|<0>{}</0><1>ở vị trí này</1>
+e990|<0>🔥 {}</0><1>ngày{} chuỗi</1>
+e991|{} <0>trên bảng xếp hạng Piano Challenge</0>
+e992|➕ Thêm bạn
+e993|<0>{}</0><1>Giải đấu {}</1>
+e994|<0>{}<1>{}</1></0><2>tuần này</2>
+e995|<0>{}</0><1>XP trong tuần</1>
+e996|Chưa thể gửi yêu cầu vào lúc này.
+e997|Đã gửi lời mời kết bạn!
+e998|Hoàn thành thêm {} bài học{} để tham gia cuộc thi.
+e999|Tạo hồ sơ miễn phí để tham gia cuộc thi.
+e1000|Bắt đầu bài học
+e1001|Tôi đã có tài khoản
+e1002|Mở khóa Giải đấu!
+e1003|Giải đấu là gì?
+e1004|Hoàn thành bài học. Nhận XP. Dẫn đầu bảng xếp hạng.
+e1005|Nhận XP trong các bài học và thi đấu với những người chơi khác trong giải đấu hàng tuần.
+e1006|Đang tải các giải đấu…
+e1007|Tính năng này chưa mở. Bạn quay lại sớm nhé!
+e1008|Chưa thể tải các giải đấu lúc này. Thử lại sau nhé.
+e1009|Sắp ra mắt
+e1010|Giải đấu sắp xuất hiện
+e1011|<0>{}</0>Giải đấu
+e1012|<0>Nhiệm vụ</0>
+e1013|Hoàn thành thêm {} bài học{} để tham gia cuộc thi
+e1014|Tạo hồ sơ miễn phí để tham gia cuộc thi
+e1015|Đang tải bảng xếp hạng…
+e1016|{}<0>{}</0> trên {} · kết thúc sau {}
+e1017|{}<0>Quá dễ</0>
+e1018|{}<0>Quá khó</0>
+e1019|{}<0>Báo cáo</0>
+e1020|Đáp án đúng là:
+e1021|Đáp án:
+e1022|Cảm ơn bạn, đã ghi nhận báo cáo!
+e1023|Cảm ơn bạn, đã ghi nhận!
+e1024|Bỏ qua
+e1025|Kiểm tra
+e1026|Bộ sưu tập nhạc
+e1027|Mở khóa tất cả bài hát
+e1028|Bộ sưu tập đã đầy đủ!
+e1029|Bạn đã mở khóa tất cả {} bài hát của Solfito.
+e1030|<0><1>{}</1> đã chơi</0>{}
+e1031|🎲 Chơi một bài hát ngẫu nhiên
+e1032|Bộ sưu tập đã đầy đủ
+e1033|Bạn đã mở khóa <0>tất cả</0> bài hát của Solfito. Bộ sưu tập nhạc của bạn đã đầy đủ!
+e1034|🏅 Đạt huy hiệu <0>Bộ sưu tập nhạc</0>
+e1035|Đàn piano thật ngay trên màn hình
+e1036|không cần nhạc cụ
+e1037|5 phút mỗi ngày
+e1038|là đủ để tiến bộ
+e1039|Trò chơi, bài hát
+e1040|và nhiều phần thưởng để nhận
+e1041|Chào mừng đến với Solfito
+e1042|Tiếp tục học
+e1043|Mélo, linh vật của Solfito
+e1044|Học âm nhạc <0>qua trò chơi</0>
+e1046|Giờ nhắc nhở
+e1047|<0>Từ</0>
+e1048|Thông báo
+e1049|Duy trì chuỗi ngày học của bạn!
+e1050|Chúc mừng bạn đã hoàn thành bài tập đầu tiên! Bạn có muốn Mélo nhắc bạn học vào buổi tối nếu bạn chưa học không?
+e1051|Chỉ một thông báo mỗi ngày vào lúc {} giờ. Bạn có thể tắt hoặc thay đổi giờ trong Hồ sơ.
+e1052|Để sau
+e1053|Lời mời bật nhắc nhở
+e1054|<0>Giữ vững chuỗi ngày học!</0><1>Bật nhắc nhở buổi tối.</1>
+e1055|Bật
+e1056|Đã bật nhắc nhở
+e1061|Chào mừng
+e1062|Bài học
+e1063|Thông tin pháp lý
+e1064|Dành cho giáo viên
+e1065|Quản trị
+e1066|Pin · tiếp theo sau
+e1067|{}. Mở pin
+e1068|Chuỗi: {} ngày{} liên tiếp
+e1069|Chuỗi {} ngày{} liên tiếp. Mở chuỗi của tôi
+e1070|Xu: {} · mở cửa hàng
+e1071|Cấp độ {}. Mở cấp độ của tôi
+e1072|Hồ sơ của tôi
+e1073|Cấp {}
+e1074|Đọc bài học đầu tiên của bạn
+e1075|2 phút. Giáo viên có thể đọc thành tiếng cho bạn nghe.
+e1076|Cần làm ngay
+e1077|Bài tập và luyện tập hôm nay
+e1078|Đọc nốt nhạc, gõ tiết tấu, nhận XP.
+e1079|Sau bài học
+e1080|Nhiệm vụ, rương và xu
+e1081|Mỗi ngày một nhiệm vụ, rương để mở, chuỗi ngày của bạn.
+e1082|Sau bài tập đầu tiên
+e1083|Cửa hàng và nhân vật
+e1084|Dùng xu của bạn: nhân vật, phụ kiện, hình nền.
+e1085|Với những đồng xu đầu tiên của bạn
+e1086|<0>Có trong chương 1 · miễn phí</0>
+e1087|Xem toàn bộ lộ trình →
+e1088|Bài học đầu tiên của bạn sẽ mở khóa tất cả phần còn lại
+e1089|Đã mở: đàn piano
+e1090|Trong lúc chờ đợi, hãy tự do chơi trên bàn phím piano 88 phím thật, bằng chuột hoặc bàn phím máy tính.
+e1091|Chơi piano
+e1092|{} {} ngày{} liên tiếp
+e1093|{} Bắt đầu chuỗi ngày của bạn hôm nay
+e1094|Đã xong phần luyện tập hôm nay
+e1095|Giỏi lắm! Bạn có thể làm lại để nhận thêm XP.
+e1096|10 bài tập tổng hợp, chọn theo điểm yếu của bạn · 5 phút
+e1097|10 bài tập nốt nhạc và tiết tấu, chọn theo điểm yếu của bạn · 5 phút
+e1098|⭐ <0>Premium</0>: pin vô hạn, cảm âm, lý thuyết, bài hát, thử thách thời gian và {} xu mỗi tuần. 7 ngày miễn phí.
+e1099|Xem các gói →
+e1100|Mục tiêu của bạn
+e1101|Xin chào {}!
+e1102|Thử thách thời gian
+e1103|🎯 Thử thách Premium
+e1104|Đã mở khóa trong lộ trình
+e1105|⭐ Tiến xa hơn cùng Premium
+e1106|Các lộ trình có hướng dẫn và thử thách mục tiêu để biết chính xác nên luyện gì tiếp theo.
+e1107|Khám phá Premium
+e1108|{} · Đã đọc {}/{} bài học
+e1109|🧭 Đi theo lộ trình
+e1110|Các bài học nối tiếp nhau cùng bài tập, từng bước một. Những bài đã đạt tới sẽ ở lại đây để bạn đọc lại bất cứ lúc nào.
+e1111|Mở lộ trình
+e1112|Cơ bản miễn phí để bắt đầu, sau đó là các lộ trình Premium giúp bạn tiến bộ vượt bậc.
+e1113|🔊 Nghe
+e1114|✅ Kiểm tra
+e1115|Thử trên đàn piano
+e1116|Luyện tập: {}
+e1117|← Ôn tập
+e1118|Đã đọc bài học ✓
+e1120|{} <0>6</0> ngày liên tiếp
+e1122|<0>Chơi tự do</0>
+e1123|📶 Cần có kết nối internet để mở rương.
+e1124|📶 Cần có kết nối internet để mở rương. Thử lại sau giây lát nhé.
+e1125|🎁 Món quà này đã được mở rồi.
+e1126|🎁 Tối đa 10 quà phần mỗi ngày: quay lại vào ngày mai nhé!
+e1127|⭐ Rương nhiệm vụ chỉ dành cho Premium.
+e1128|Ví của bạn đang chuẩn bị, hãy thử lại sau giây lát.
+e1129|Hiện chưa thể mở món quà này.
+e1130|Băng bảo vệ chuỗi
+e1131|Bảo vệ chuỗi của bạn khi nghỉ một ngày
+e1132|{} · trang bị trong hồ sơ của bạn
+e1133|Đã mở quà
+e1134|🎁 Rương miễn phí hôm nay của bạn đã mở rồi. Quay lại vào ngày mai nhé!
+e1135|Bạn còn thiếu {} xu.
+e1136|🏆 Bạn đã có tất cả bài hát rồi!
+e1137|Hiện chưa thể mở rương này.
+e1138|Tiến trình của tôi
+e1139|Huy hiệu
+e1140|Góc phụ huynh
+e1141|Cài đặt
+e1142|Hồ sơ (bố cục):
+e1143|Nhạc sĩ
+e1144|Đổi ảnh đại diện
+e1145|<0>Tổng cộng {} XP · cần thêm {} XP để đạt cấp {}</0>
+e1146|{} <0>{}</0> xu
+e1147|liên tiếp
+e1148|XP đã nhận
+e1149|huy chương
+e1150|câu trả lời đúng
+e1151|bài học đã đọc
+e1152|Thống kê
+e1153|Huy chương
+e1154|Xem tất cả ›
+e1155|Chưa có huy chương nào: hãy hoàn thành bài tập để nhận nhé.
+e1156|tháng 2
+e1157|tháng 8
+e1158|tháng 12
+e1159|✅ Đã hoàn thành nhiệm vụ thứ hai trong ngày · ⚡ +{} XP
+e1160|Đã hoàn thành ✓
+e1161|<0>Hàng ngày</0><1>{}</1>
+e1162|Nhiệm vụ (nhiệm vụ thứ 2):
+e1163|🏆 Hoàn thành nhiệm vụ tháng {}: bạn nhận được huy hiệu của tháng!
+e1164|🏆 Đã xong! Huy hiệu tháng {} thuộc về bạn.
+e1165|Mỗi nhiệm vụ hoàn thành đều được tính: 2 nhiệm vụ hàng ngày và nhiệm vụ khó với Premium. Phần thưởng: huy hiệu của tháng.
+e1166|Nhiệm vụ tháng {}
+e1168|<0>Hoàn thành {} nhiệm vụ</0>
+e1169|Các huy hiệu hàng tháng của bạn. Hoàn thành nhiệm vụ mỗi tháng để thu thập nhé.
+e1170|Giành huy hiệu đầu tiên nào! Mỗi tháng, hoàn thành nhiệm vụ của tháng để nhận huy hiệu độc quyền.
+e1171|Huy hiệu hàng tháng
+e1172|Nhiệm vụ của tháng:
+e1173|Dơi vàng! +5 🪙
+e1174|Dơi Vampi
+e1175|Kính bí ngô
+e1176|Mũ phù thủy âm nhạc
+e1181|Halloween:
+e1182|Sự kiện đã kết thúc: hãy nhận phần thưởng trước ngày 9 tháng 11
+e1183|<0>✓ Đã nhận</0>
+e1184|Nhận quà
+e1185|<0>🔒 {} ngày</0>
+e1186|Đã chơi {}/{} ngày
+e1187|Đang tải tiến trình của bạn…
+e1188|Đăng nhập để nhận phần thưởng: số ngày chơi được tính vào tài khoản của bạn.
+e1189|Tạo tài khoản
+e1190|Sự kiện Halloween
+e1191|Chơi vào các ngày khác nhau để nhận các vật phẩm Halloween không có trong cửa hàng!
+e1192|🎃 Sự kiện Halloween đã kết thúc.
+e1193|🎃 Bạn vẫn còn thiếu ngày chơi.
+e1194|Hiện chưa thể nhận quà, hãy thử lại sau nhé.
+e1195|<0>🦇</0><1><2>Sự kiện Halloween</2><3>Nhận dơi Vampi và phụ kiện</3></1><4>›</4>
+e1196|Phần thưởng Halloween!
+e1197|Dễ
+e1198|Đô đến Son, chậm, 2 con ma
+e1199|Trung bình
+e1200|Đô đến Si, tốc độ bình thường
+e1201|Khó
+e1202|Cao hơn và thấp hơn khuông nhạc, nhanh
+e1203|Tất cả nốt nhạc, rất nhanh, 2 mạng, 4 con ma
+e1204|Mạng
+e1205|Gõ tên nốt nhạc của con ma ở thấp nhất!
+e1206|Thợ săn ma huyền thoại! 🏆
+e1207|Giỏi lắm!
+e1208|Cố lên nào, những con ma đang chờ bạn đó!
+e1209|Kỷ lục của bạn: {} con ma
+e1210|Hết XP hôm nay rồi, nhưng bạn vẫn có thể tiếp tục luyện tập nhé!
+e1211|Bắt ít nhất một con ma để nhận XP nhé.
+e1212|· còn {} lượt chơi{} có XP hôm nay
+e1213|Săn ma · {} {}
+e1214|con ma{} đã bắt{}
+e1215|Đổi cấp độ
+e1216|Săn ma
+e1217|Chọn cấp độ của bạn. Càng khó thì nhận càng nhiều XP nhé!
+e1218|XP cho {} lượt chơi{} hôm nay
+e1219|Quay lại vào ngày mai để nhận XP nhé
+e1220|<0><1>Săn ma <2>Halloween</2></1><3>4 cấp độ, từ dễ đến cực khó: gõ tên nốt nhạc trước khi các con ma chạm đất!</3></0> <4>{}{}</4>
+e1221|<0>Bạn chưa bao giờ chơi piano?</0>
+e1222|Chỉ trong 1 phút, học cách nhận biết bàn phím và tìm các nốt nhạc.
+e1223|Khám phá piano
+e1224|Mình biết rồi
+e1225|Chơi tự do
+e1226|Mỗi phím sẽ hiển thị nốt nhạc tương ứng trên khuông nhạc. Hãy thử tìm một giai điệu quen thuộc, hoặc chuyển sang chế độ Bài hát để được hướng dẫn từng nốt một nhé.
+e1227|🎵 Xem {} bài hát
+e1228|Dịch bàn phím sang trái
+e1229|Trở về giữa bàn phím
+e1230|Dịch bàn phím sang phải
+e1231|Hiện nhiều phím hơn (nhỏ hơn)
+e1232|Hiện ít phím hơn (lớn hơn)
+e1233|Toàn bộ bàn phím: kéo khung màu xanh dương để di chuyển
+e1234|Toàn bộ bàn phím
+e1235|Hẹn gặp lại ngày mai
+e1236|Bài học cần đọc
+e1237|Bài tập cần hoàn thành
+e1238|Nhân vật trên đường đi:
+e1239|Làm lại bài kiểm tra
+e1240|Làm bài kiểm tra
+e1241|<0>Bài kiểm tra trình độ</0><1>Bỏ qua các phần ở chương 1 mà bạn đã thành thạo.</1>
+e1242|Hồ sơ (kiểm tra trình độ):
+e1243|Kiểm tra trình độ (hồ sơ):
+e1244|Bạn đã lên bục nhận giải rồi!
+e1245|Săn bí ngô tuyệt vời quá!
+e1246|Cảm ơn bạn đã tham gia chơi!
+e1247|🎁 Một vật phẩm độc quyền đang chờ bạn: <0>Vương miện bí ngô</0>!
+e1248|Kết thúc Giải đấu Halloween · {}<0>{}</0> trên {}
+e1249|Đã nhận {} XP trong sự kiện.
+e1250|🔒 XP trong giải đấu được máy chủ tính dựa trên các bài tập, bài học và bài hát bạn hoàn thành (tối đa 500 XP mỗi ngày). Số XP này có thể thấp hơn một chút so với tổng XP của bạn.
+e1251|Tham gia cuộc thi ngay!
+e1252|Sự kiện đã kết thúc
+e1253|Đã kết thúc · bạn xếp hạng {} trên {}
+e1254|{} trên {} · kết thúc sau {}
+e1255|🏆 Top 3 người dẫn đầu sẽ nhận được <0>Vương miện bí ngô</0>, và nhận xu cho tới hạng 10<1></1> (tối thiểu 30 XP).
+e1256|Sự kiện đã kết thúc. Đây là bảng xếp hạng cuối cùng.
+e1257|Tích lũy thật nhiều XP cho đến ngày 2 tháng 11 nhé!
+e1258|XP đã xác nhận
+e1259|✔ Đã hoàn thành
+e1260|kết quả cuối cùng
+e1261|cho đến khi kết thúc
+e1262|● Đang thi đấu
+e1263|⚡ Đạt ít nhất <0>30 XP</0> để có thể nhận phần thưởng nhé.
+e1264|<0>{}</0><1>{} trong sự kiện</1>
+e1265|Đang tải Giải đấu Halloween…
+e1266|Không khả dụng
+e1267|Bạn chưa tham gia Giải đấu Halloween.
+e1268|Không thể tải Giải đấu Halloween lúc này. Bạn thử lại sau một chút nhé.
+e1269|Vương miện bí ngô
+e1271|Vương miện bí ngô:
+e1272|Chuẩn luôn!
+e1273|Bạn đỉnh quá!
+e1274|Tuyệt vời!
+e1275|Tiếp tục phát huy nhé!
+e1276|Không sao đâu, sai mới học được chứ!
+e1277|Cố lên nào, sắp được rồi!
+e1278|Suýt nữa thì được rồi!
+e1279|Mắc lỗi giúp mình nhớ lâu hơn đó!
+e1280|Đã bảo vệ chuỗi ngày hôm nay!
+e1281|Giỏi lắm, mai lại quay lại nhé!
+e1282|Chơi hôm nay để duy trì chuỗi nhé!
+e1283|Chơi hôm nay để bắt đầu chuỗi nhé!
+e1284|Cột mốc tiếp theo: <0>{} ngày</0> · còn {}
+e1285|Chuỗi của bạn
+e1286|Xem cả tuần
+e1287|🪙 +{} cho lần đầu hoàn thành
+e1288|Còn {} bước{} nữa để hoàn thành chương
+e1289|Bước tiếp theo
+e1290|<0>Bước tiếp theo</0><1>{}</1> {}{}
+e1291|<0><1>{}</1> phần</0>
+e1292|Không mắc lỗi · một lỗi trừ {} điểm
+e1293|Kỷ lục của bạn
+e1294|Đã chơi
+e1295|Chưa chơi
+e1296|▶ Nghe thử
+e1297|Mở khóa
+e1298|<0>🎁 Trong các rương</0>
+e1299|<0>⚡ Cực khó</0>
+e1300|Chơi tất cả bài hát với gói Premium
+e1301|Tất cả bài hát nhận được trong rương đều có thể chơi không giới hạn. Beethoven, Mozart, Nhạc Giáng sinh, nhạc thế giới…
+e1302|Dùng thử 7 ngày miễn phí
+e1303|<0>Sau đó chỉ từ 1,15 € mỗi tuần với gói theo năm.</0>
+e1304|Không có bài hát nào trong bộ sưu tập của bạn thuộc thể loại này. Hãy mở rương để nhận thêm nhé!
+e1305|Bạn đã có tất cả bài hát trong thể loại này rồi 🏆
+e1306|Những bài hát này có thể nhận từ rương. Hãy nghe thử để chọn bài hát bạn thích nhé.
+e1307|Xem {} bài khác
+e1308|🎵 Bài hát của tôi <0>{}</0>
+e1309|🎁 Khám phá <0>{}</0>
+e1310|⏹ Dừng
+e1311|Vừa phải
+e1312|Tay
+e1313|<0>Kỷ lục</0><1>{}</1>
+e1314|<0>Điểm</0><1>{}</1>
+e1315|← Danh mục bài
+e1316|Hoàn hảo, không sai nốt nào!
+e1317|Đã hoàn thành bài nhạc!
+e1318|· thưởng không sai nốt +{}
+e1319|Kỷ lục của bạn: {} điểm
+e1320|💡 Mẹo: hãy nghe bài nhạc ở chế độ 🐢 Chậm, rồi chơi lại và tránh mắc lỗi nhé: mỗi chuỗi 10 nốt đúng sẽ tăng combo, một lỗi sai sẽ trừ {} điểm và làm giảm combo một cấp, chơi không sai nốt nào sẽ thưởng thêm 20% điểm. Điểm tối đa: {} điểm.
+e1321|<0>Bạn đã đủ trình độ để tiến xa hơn rồi 🎉</0>
+e1322|Còn {} bài hát khác đang chờ bạn với Premium, gồm có:
+e1323|{} · {}{} · chuỗi nốt tốt nhất {} nốt{}{}
+e1324|Chơi bài “{}” trên piano
+e1325|Bàn phím phát sáng sẽ hướng dẫn bạn từng nốt nhạc theo nhịp độ của riêng bạn. Premium mở khóa toàn bộ danh mục bài hát và tất cả tính năng của Solfito.
+e1326|<0>🎹</0>{} bài hát, từ mới bắt đầu đến cấp độ ⚡ Cực khó
+e1327|<0>🏆</0>Điểm số, combo và kỷ lục cho mỗi bài nhạc
+e1328|<0>🐢</0>Nghe chậm để học thật thoải mái
+e1329|<0>🎼</0>Tất cả lộ trình, cảm âm, nhạc lý và pin không giới hạn
+e1330|Sau đó chỉ từ 1,15 € mỗi tuần với gói theo năm.
+e1331|Để sau
+e1332|· ×{} trong {}
+e1333|<0>Combo ×{}</0><1>{} nốt liên tiếp{}</1>
+e1334|Đã hoàn thành bài hát
+e1335|Thể loại: {}
+e1336|<0>{}</0><1><2>Thể loại</2><3>{}</3></1><4></4>
+e1340|Đã hoàn thành chuỗi hôm nay, hoan hô! Hãy quay lại vào ngày mai để duy trì chuỗi nhé.
+e1341|Cơ hội cuối cùng: hãy làm một bài tập trước nửa đêm để giữ chuỗi của bạn!
+e1342|Hãy làm ít nhất một bài tập hôm nay để giữ chuỗi nhé.
+e1343|Hãy làm một bài tập để bắt đầu chuỗi của bạn!
+e1344|Chuỗi
+e1345|<0>{}</0><1>{}</1><2>ngày{} liên tiếp</2>
+e1346|<0><1>🏆</1></0><2>Kỷ lục của bạn</2><3>{} ngày{}</3>
+e1347|<0>Bảo vệ chuỗi<1>Một lần bảo vệ sẽ giữ chuỗi của bạn nếu lỡ quên một ngày.</1></0>
+e1348|<0><1>∞</1></0><2>Pin không giới hạn và hơn thế nữa</2><3>KHÁM PHÁ</3>
+e1349|{} XP trên {}
+e1350|Cấp độ
+e1351|Cần thêm <0>{} XP</0> để lên cấp độ {}. Mỗi câu trả lời đúng sẽ mang lại XP.
+e1352|<0><1>🎯</1></0><2>Mục tiêu hằng ngày<3>{} / {} XP</3><4><5></5></4></2><6>{}</6>
+e1353|<0>Danh hiệu</0>
+e1354|<0><1>📈</1></0><2>Xem tiến trình của tôi</2><3>›</3>
+e1355|<0><1>PREMIUM ĐANG BẬT</1><2>Cảm ơn bạn đã ủng hộ!</2><3>Pin không giới hạn, cảm âm, nhạc lý, tất cả bài hát và {} xu tặng kèm mỗi tuần.</3></0>
+e1356|<0><1><2>PREMIUM</2><3>Nâng tầm trải nghiệm!</3><4>Pin không giới hạn, cảm âm, nhạc lý, tất cả bài hát và {} xu tặng kèm mỗi tuần.</4></1>
+e1357|<0>KHÁM PHÁ PREMIUM</0>
+e1358|<0>{}</0><1><2>Không bao giờ lo hết pin</2><3>Với Premium, bạn có thể luyện tập bao nhiêu tùy thích.</3></1><4>KHÁM PHÁ</4>
+e1359|Luyện tập bao nhiêu tùy thích mà không cần phải chờ đợi.
+e1360|Quãng, hợp âm và nghe chép nhạc: khả năng cảm âm của bạn sẽ tiến bộ nhanh chóng.
+e1361|Hàng chục bài nhạc, từ cấp độ mới bắt đầu đến cực khó.
+e1362|{} xu mỗi tuần
+e1363|Được tặng vào thứ Hai hằng tuần để trang trí avatar của bạn.
+e1364|Tất cả 7 chương, nhạc lý, thử thách tính giờ và nhiều hơn thế.
+e1365|Những gì Premium mang lại cho bạn
+e1366|Trước
+e1367|Tiếp theo
+e1368|Tối đa 4 hồ sơ, mỗi người một tiến trình riêng
+e1369|Trọn bộ Premium cho mỗi người, không cần email cho trẻ em
+e1370|{} xu mỗi tuần cho mỗi bé
+e1371|Cảm âm, nhạc lý và tất cả bài hát
+e1372|Tặng {} xu mỗi tuần
+e1373|NÂNG CẤP GÓI GIA ĐÌNH
+e1374|NÊN DÙNG
+e1375|Gia đình
+e1376|Cá nhân
+e1377|0 € hôm nay, sau đó là {} vào ngày {}.
+e1378|Kỳ hạn
+e1379|SO SÁNH CÁC GÓI ĐĂNG KÝ
+e1380|Dùng thử miễn phí 7 ngày, sau đó là {} (Cá nhân) hoặc {} (Gia đình). Không bị trừ tiền nếu bạn hủy trong thời gian dùng thử.
+e1381|{} (Cá nhân) hoặc {} (Gia đình), bắt đầu từ hôm nay. Dùng thử miễn phí chỉ áp dụng một lần cho mỗi tài khoản.
+e1382|Điều khoản bán hàng
+e1383|Tùy chọn khác: trường học, quà tặng, câu hỏi
+e1387|Rương bài hát
+e1388|Bạn đã có tất cả bài hát rồi!
+e1389|Rương miễn phí hôm nay của bạn đã sẵn sàng: một bài hát mới đang chờ bạn.
+e1390|Một bài hát ngẫu nhiên cho bộ sưu tập của bạn. Rương miễn phí mỗi ngày.
+e1391|MỞ RƯƠNG CỦA TÔI
+e1393|<0>Đang dùng · còn <1>{}</1></0>
+e1394|Trong {} phút, toàn bộ XP nhận được sẽ nhân đôi.{}
+e1396|Bảo vệ chuỗi của bạn nếu lỡ quên tập một ngày. Bạn có thể giữ tối đa {} cùng lúc. Bạn đang có <0>{}/{}</0>.
+e1397|Nạp lại pin
+e1398|Nạp đầy pin lên {}. Bạn đang có {}/{}. Pin cũng được làm đầy lại mỗi ngày.
+e1399|ĐÃ ĐẦY
+e1400|Nhận một lần mỗi ngày.
+e1401|Trợ lực nhỏ khi pin của bạn sắp hết.
+e1402|Ưu đãi đặc biệt
+e1403|Avatar của bạn
+e1409|Tiến trình của bạn được lưu trực tuyến trong tài khoản.
+e1410|Tiến trình của bạn được lưu trên thiết bị này, trong trình duyệt này.
+e1411|👤 Hồ sơ của tôi
+e1412|📈 Tiến trình của tôi
+e1413|⚙️ Cài đặt
+e1414|Tích lũy xu khi luyện tập và tùy chỉnh avatar của bạn trong cửa hàng.
+e1415|🛍️ Đến cửa hàng
+e1416|<0>⚠️ Lần thanh toán gần nhất chưa thành công.</0> Premium vẫn mở đến {} : bạn hãy cập nhật thẻ trong phần "Quản lý gói đăng ký" nhé.
+e1417|{} · kỳ thanh toán tiếp theo vào {}.
+e1418|· Đã lên lịch hủy.
+e1419|Hủy gói đăng ký của tôi
+e1420|<0>Gói miễn phí</0><br><1>Đọc nốt nhạc và tiết tấu, các cấp độ đầu tiên.</1>
+e1421|<0>Tổng cộng {} XP</0>
+e1422|{} {} xu
+e1423|Thống kê của tôi
+e1424|<0>{}</0><1>câu trả lời đúng</1>
+e1425|<0>{}</0><1>bài tập đã hoàn thành</1>
+e1426|<0>{}</0><1>chuỗi ngày dài nhất</1>
+e1427|Gia đình và trường học
+e1428|Gói đăng ký của tôi
+e1429|Tên nốt tiếng Anh (C D E)
+e1430|Tiện lợi khi đọc thế bấm hợp âm.
+e1431|Màu sắc của nốt nhạc
+e1432|Tắt màu sắc để luyện tập như trên bản nhạc thật.
+e1433|Trả lời bằng bàn phím piano
+e1434|Khi đọc nốt nhạc, bạn hãy trả lời bằng cách chạm vào bàn phím.
+e1435|Âm thanh
+e1436|Tên
+e1437|Giao diện
+e1438|<0>Tên</0>
+e1439|<0>Mục tiêu hằng ngày</0>
+e1440|<0>Giao diện</0><br><1>"Tự động" sẽ đi theo cài đặt thiết bị của bạn.</1>
+e1441|<0>Đồng bộ tiết tấu</0><br><1>Được tự động cài đặt ở bài tập tiết tấu đầu tiên, sau đó điều chỉnh sau mỗi lần hoàn thành tốt. Độ trễ hiện tại: {} ms.</1>
+e1442|Hiệu chỉnh lại
+e1443|<0>Thông tin pháp lý</0><br><1>Nhà xuất bản, dữ liệu cá nhân, điều khoản sử dụng và bán hàng.</1>
+e1444|Khám phá Solfito
+e1445|Thông tin pháp lý
+e1446|Quyền riêng tư
+e1447|Âm thanh piano: Salamander Grand Piano (V3), bởi Alexander Holm, giấy phép <0>CC BY 3.0</0> — đã chỉnh sửa: trích xuất 21 nốt, rút ngắn, chuyển đổi sang MP3 đơn kênh (mono) và chuẩn hóa. Máy đếm nhịp và trống snare: âm thanh tổng hợp bởi Solfito. Phông chữ Nunito (The Nunito Project Authors) và Baloo 2 (The Baloo 2 Project Authors), giấy phép <1>SIL OFL 1.1</1> (tệp fonts/OFL.txt).
+e1448|Đặt lại tiến trình của tôi
+e1449|✓ Đã trang bị
+e1450|Đã sở hữu
+e1451|đã trang bị
+e1452|đã sở hữu, nhấn để trang bị
+e1453|xu, nhấn để thử
+e1454|<0>Trong tầm tay</0>
+e1455|Mặc thử:
+e1456|Avatar của tôi
+e1457|🔒 Chưa đủ ·
+e1458|<0>Bạn còn thiếu {} xu. Hãy hoàn thành các bài tập để nhận thêm xu nhé!</0>
+e1459|Trong phòng thử đồ
+e1460|Bỏ đồ đang thử
+e1461|Chạm vào một vật phẩm để thử. Đồ bạn đã sở hữu sẽ được trang bị ngay lập tức.
+e1462|Chỉ hiện các vật phẩm bạn đủ tiền mua lúc này
+e1463|Các vật phẩm quá đắt sẽ làm mờ đi
+e1464|{} Trong tầm tay
+e1465|Đang thử
+e1466|Vật phẩm đang thử
+e1467|Gian hàng cửa hiệu
+e1468|<0>{} <1>{}</1> xu</0><2>Bộ sưu tập <3>{}/{}</3></2>
+e1469|Nhận xu 🪙 khi tiến bộ: bài tập (1 xu cho 3 câu trả lời đúng), vượt qua cấp độ lần đầu (+3), bài học (+2), nhiệm vụ hằng ngày (+15), nhiệm vụ khó (rương nhiệm vụ, Premium), luyện tập hằng ngày (+5), quà và cúp trên hành trình, bài hát mới (+5).
+e1470|Cần thêm {} <0>{}</0> xu nữa để mua "{}".
+e1471|Chưa có món nào vừa túi tiền trong gian hàng này.{}
+e1472|Xem tất cả
+e1473|Nhân vật, phụ kiện và hình nền cho avatar của bạn. Mọi thứ đều được mua bằng xu kiếm được khi chơi: hoàn toàn không tốn tiền thật.
+e1474|Mới
+e1475|Bạn đã đủ xu mua "{}" rồi đấy!
+e1476|Mục tiêu tiếp theo: "{}"
+e1477|Có {} vật phẩm vừa tầm tay bạn.
+e1478|Bạn đang có {} {} xu. {}
+e1479|Cần kiếm thêm {} <0>{}</0> xu nữa.
+e1480|<0>Mục tiêu tiếp theo</0>
+e1481|{} · {} xu
+e1482|Mở cửa hiệu
+e1483|Tăng tốc của bạn đã kéo dài gần {} phút rồi: đây là mức tối đa.
+e1484|⚡ Đã gia hạn tăng tốc: còn {} nữa!
+e1485|⚡ Đã kích hoạt tăng tốc ×2 XP trong {} phút!
+e1486|Bảo vệ chuỗi ngày nếu bạn lỡ mất một ngày. Tối đa {}.
+e1487|Bạn đang có <0>{}/{}</0>
+e1488|Đã đạt tối đa
+e1489|Trong {} phút, XP từ các bài tập, ôn tập, thử thách và luyện tập hằng ngày của bạn sẽ được nhân đôi.
+e1490|Không hoạt động
+e1491|Pin của bạn đã cạn rồi!
+e1492|Nạp lại pin để hoàn thành chuỗi bài nhé, hoặc nâng cấp lên Premium để không bao giờ phải chờ đợi.
+e1493|<0>∞</0> Pin không giới hạn với Premium
+e1494|Nạp lại đến {} · 🪙 {}
+e1495|🐞 Báo lỗi
+e1496|Đăng nhập để báo lỗi cho chúng mình nhé: nhờ đó tụi mình có thể phản hồi và sửa lỗi nhanh hơn.
+e1497|Chờ một chút nhé…
+e1498|Dịch vụ hiện chưa sẵn sàng. Bạn cũng có thể gửi thư đến <0>{}</0>.
+e1499|Cảm ơn bạn, tụi mình đã nhận được báo lỗi vừa rồi!
+e1500|Bạn có thể gửi báo lỗi mới vào <0>{}</0> (mỗi ngày một lần).
+e1501|VD: trong bài kiểm tra trình độ, khuông nhạc bị biến mất sau câu hỏi thứ 1.
+e1502|Hãy mô tả sự cố: bạn đang ở đâu, đã làm gì và điều gì xảy ra.
+e1503|{} <0>Tin nhắn của bạn</0>
+e1504|<0>0 / 2000</0> <1>Ảnh màn hình <2>(không bắt buộc, tối đa {}, JPEG hoặc PNG)</2></1>
+e1505|Gửi
+e1506|Mỗi ngày gửi một báo lỗi. Phiên bản ({}) và loại thiết bị của bạn được đính kèm để giúp tụi mình xử lý.
+e1507|Ảnh màn hình {}
+e1508|Xóa ảnh màn hình {}
+e1509|<0>＋</0>Thêm ảnh màn hình
+e1512|Hãy viết vài dòng để mô tả lỗi nhé.
+e1513|Đang gửi…
+e1514|Hôm nay bạn đã gửi một báo lỗi rồi. Bạn có thể gửi lại vào {}.
+e1516|Báo cáo của bạn đã được gửi. Chúng mình sẽ xử lý nhanh thôi.{}
+e1517|Đã báo cáo lỗi
+e1518|Tính năng báo cáo chưa được bật. Bạn hãy thử lại sau nhé.
+e1519|Gửi không thành công. Bạn hãy kiểm tra kết nối mạng và thử lại nhé.
+e1520|<0>Gặp sự cố?</0><br><1>Hãy cho chúng mình biết điều gì không hoạt động, kèm theo một hoặc hai ảnh chụp màn hình nhé.</1>
+e1534|Bài tập
+e1535|Báo lỗi
+e1536|<0>Ứng dụng chính thức trên Google Play: toàn màn hình, dùng ngay cả khi không có mạng. Miễn phí.</0>
+e1537|Tải ứng dụng Solfito trên Google Play: mở ở chế độ toàn màn hình, dùng được cả khi ngoại tuyến.
+e1538|Âm lượng âm thanh
+e1539|Piano, tiết tấu và hiệu ứng.
+e1540|Âm lượng giọng nói
+e1541|Giọng đọc các bài học.
+e1542|Âm thanh "hoan hô" và "báo lỗi"
+e1543|<0>Âm thanh « hoan hô » và « báo lỗi »</0><br><1>Âm thanh ngắn sau mỗi câu trả lời.</1>
+e1544|<br><0>Tắt nhạc và hiệu ứng (giọng nói có phần cài đặt riêng).</0>
+e1545|Mở App Store
+e1547|App Store
+e1548|ứng dụng iPhone
+e1549|Lỗi không xác định
+e1550|🔒 Thanh toán qua App Store, bằng phương thức thanh toán của Apple ID của bạn. Tự động gia hạn, có thể hủy bất kỳ lúc nào trong Cài đặt › tên bạn › Gói đăng ký (ít nhất 24 giờ trước khi kết thúc chu kỳ).
+e1551|Gói đăng ký tự động gia hạn, thanh toán bằng Apple ID của bạn. Gói sẽ tự gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc chu kỳ, trong Cài đặt › tên bạn › Gói đăng ký.
+e1552|Khôi phục giao dịch mua
+e1553|Điều khoản sử dụng
+e1554|Hãy đăng nhập trước, sau đó nhấn « Khôi phục giao dịch mua ».
+e1555|Đang tìm kiếm giao dịch mua của bạn…
+e1556|Không tìm thấy gói đăng ký nào trên Apple ID này.
+e1557|⭐ Premium đã được khôi phục!
+e1558|Gói đăng ký App Store của bạn đã hết hạn.
+e1559|Không tìm thấy gói đăng ký đang hoạt động nào trên Apple ID này.
+e1560|Hiện không thể kết nối với App Store. Bạn hãy thử lại sau nhé.
+e1561|Đăng nhập bên ngoài
+e1563|Hãy chờ xác minh chống robot hoàn tất, rồi thử lại với Apple nhé.
+e1564|Không thể đăng nhập bằng Apple. Bạn hãy thử lại hoặc dùng địa chỉ email nhé.
+e1565|Đã đăng nhập ☁️
+e1566|<0>Trong ứng dụng iPhone</0>: gói đăng ký được mua qua App Store (Apple ID), nơi xử lý thanh toán. Gói tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc chu kỳ hiện tại. Việc dùng thử miễn phí, hủy, thay đổi phương thức thanh toán và yêu cầu hoàn tiền được thực hiện trực tiếp với Apple (Cài đặt › tên bạn › Gói đăng ký, hoặc reportaproblem.apple.com), theo điều khoản của App Store. Quyền truy cập Premium vẫn duy trì cho đến khi hết thời hạn đã thanh toán.
+e1567|Không cần tài khoản
+e1568|Tên của bạn (hoặc biệt danh)
+e1569|<0>Tên của bạn</0>
+e1570|Chọn bạn đồng hành của bạn:
+e1571|<0>🔒 Hai bạn còn lại sẽ tham gia cùng bạn ở <1>cấp độ 3 và 6</1>.</0>
+e1572|Bạn biết đến Solfito từ đâu?
+e1573|Hồ sơ sau khi hoàn thành
+e1574|Rất vui được gặp bạn{}! 🎵
+e1575|Đã hoàn thành bài tập đầu tiên
+e1576|Đang tải các giải đấu
+e1577|Đang tải Giải đấu Halloween
+e1578|Đang tải bảng xếp hạng
+e1579|Đang tải
+e1580|Đang tải các thử thách
+e1581|Đang tải tiến trình của bạn
+e1582|Đang tải thông tin gói đăng ký
+e1583|Đọc mượt mà
+e1584|Chuyển từ nhận diện chậm sang đọc nốt nhạc tức thì.
+e1585|Thành thạo cả hai khóa
+e1586|Điểm mốc, dòng kẻ phụ và chuyển khóa nhạc mà không bị nhầm lẫn.
+e1587|Đọc nhạc như một nhạc sĩ
+e1588|Mẫu nốt, nhìn trước, thị tấu và thử thách cuối cùng.
+e1589|Xây dựng cảm nhận tiết tấu
+e1590|Phách, phách nhỏ, dấu lặng và những bài tập nâng cao đầu tiên.
+e1591|Thành thạo các ô nhịp
+e1592|Ô nhịp, đảo nhịp, đảo phách và thay đổi cảm giác tiết tấu.
+e1593|Tiết tấu nâng cao
+e1594|Nghe chép nhạc, nhịp ba, chuẩn bị và thử thách cuối cùng.
+e1595|Luyện tập cảm âm
+e1596|Từ các quãng đến hợp âm và cảm giác âm nhạc.
+e1597|Hiểu về âm nhạc
+e1598|Từ nền tảng vững chắc đến phân tích một bản nhạc.
+e1599|Bứt tốc đọc nốt
+e1600|10 nốt liên tiếp ở khóa Son và khóa Fa: đọc thật nhanh mà không mất điểm mốc.
+e1601|Song đấu hai khóa
+e1602|Khóa Son rồi đến khóa Fa, không ngừng nghỉ: não bạn phải chuyển điểm mốc ngay lập tức.
+e1603|Điểm mốc
+e1604|Nốt nhạc + dấu hóa
+e1605|Nhận biết các nốt có dấu hóa: dấu thăng và dấu giáng, ở khóa Son và khóa Fa.
+e1606|Độ chính xác
+e1607|Đọc các nhóm nốt nhạc chỉ trong một ánh nhìn, rồi kết hợp với tiết tấu.
+e1608|Đọc nốt
+e1609|Thử thách giữ phách
+e1610|Đọc một tiết tấu rồi nhận biết bằng cảm âm: hai kỹ năng trong cùng một buổi tập.
+e1611|Thành thạo phách nhỏ
+e1612|Nốt đen, nốt móc đơn và tiết tấu hỗn hợp: giữ vững phách ngay cả khi nhịp độ nhanh hơn.
+e1613|Đổi số chỉ nhịp
+e1614|2/4, 3/4, 4/4: nhận biết số chỉ nhịp, rồi giữ vững phách.
+e1615|Trí nhớ âm nhạc
+e1616|Lắng nghe, ghi nhớ, rồi tìm lại giai điệu hoặc khái niệm tương ứng.
+e1617|Trí nhớ
+e1618|Cảm âm toàn diện
+e1619|Cao độ, quãng, hợp âm và giai điệu trong một buổi tập Premium duy nhất.
+e1620|Săn tìm quãng
+e1621|Học cách nhận biết các khoảng cách âm nhạc ngày càng nhanh hơn.
+e1622|Dò tìm hợp âm
+e1623|Trưởng, thứ và các dạng nâng cao hơn: luyện cảm âm rồi kiểm tra lại trên bản nhạc.
+e1624|Thử thách giai điệu
+e1625|Tìm lại các giai điệu ngày càng dài hơn mà không bị lạc nhịp.
+e1626|Giai điệu
+e1627|Nhạc lý cấp tốc
+e1628|Quãng, hợp âm, giọng và thuật ngữ: một buổi tập ngắn gọn nhưng đầy đủ.
+e1629|Bậc thầy về giọng
+e1630|Nhận biết hóa biểu và giọng mà không cần đếm lại các dấu hóa mỗi lần.
+e1631|Giọng
+e1632|Tạo hợp âm
+e1633|Đi từ lý thuyết đến việc nhận biết các hợp âm trên bản nhạc.
+e1634|Hòa âm
+e1635|Ngôn ngữ âm nhạc
+e1636|Củng cố các từ ngữ thiết yếu để hiểu bản nhạc và bài học.
+e1637|Một buổi luyện tập cân bằng giúp bạn tiến bộ mà không phải băn khoăn nên học gì tiếp theo.
+e1638|Thói quen
+e1639|Chế độ chính xác
+e1640|Các kiến thức bạn hay sai nhất sẽ xuất hiện thường xuyên hơn: cách tuyệt vời để củng cố điểm yếu.
+e1641|Thích ứng
+e1642|Thử thách nhạc sĩ toàn diện
+e1643|Đọc nốt, tiết tấu, cảm âm và nhạc lý cùng hội tụ trong một nhiệm vụ chinh phục.
+e1644|Thử thách lớn
+e1645|Bài kiểm tra cuối cùng để xem khả năng đọc nốt của bạn đã thực sự trôi chảy chưa.
+e1646|Trùm
+e1647|Một buổi luyện tập cuối cùng để kiểm tra độ vững phách, chia tiết tấu và khả năng lắng nghe của bạn.
+e1648|Quãng, hợp âm bảy, gam và tiến trình kết: bài kiểm tra cảm âm lớn.
+e1649|Trùm Nhạc lý
+e1650|Bài ôn tập Premium lớn: thể đảo, bậc, giọng song song và vòng tròn quãng năm.
+e1651|Xem trước Premium — mở khóa nhiệm vụ này
+e1652|Xem trước các thử thách Premium
+e1653|Các thử thách Premium
+e1654|Đây là những gì bạn thực sự có thể luyện tập với Premium. Các nhiệm vụ sẽ được khóa cho đến khi bạn kích hoạt quyền truy cập.
+e1655|Các bài luyện tập ngắn gọn, tập trung và có thể chơi lại để rèn luyện đúng kỹ năng bạn cần.
+e1656|Đọc nốt, tiết tấu, cảm âm và nhạc lý. Các thử thách sẽ ngày càng khó hơn.
+e1657|Mở khóa Premium
+e1658|Luyện tập thỏa thích, không cần chờ đợi.
+e1659|Phần thưởng nhận tại trang chủ mỗi thứ Hai để tùy chỉnh nhân vật đại diện trong cửa hàng.
+e1660|Quãng, hợp âm, giai điệu, nốt trầm và nốt bổng.
+e1661|Tất cả nhạc lý
+e1662|Quãng trên bản nhạc, hợp âm, hóa biểu, thuật ngữ.
+e1663|Các cấp độ nâng cao
+e1664|Khóa Fa đầy đủ, nốt có dấu hóa, đọc nốt theo nhóm, nghe chép tiết tấu, giá trị nốt và số chỉ nhịp.
+e1665|Toàn bộ bộ sưu tập bài hát của bạn
+e1666|Các bài hát nhận được từ rương, từ Trung cấp đến ⚡ Cực khó, đều có thể chơi được.
+e1667|60 giây để đọc nhiều nốt nhạc nhất có thể.
+e1668|Nhiệm vụ khó
+e1669|Một thử thách mỗi 3 ngày, thưởng bằng một rương nhiệm vụ.
+e1670|Luyện tập toàn diện
+e1671|Mỗi ngày, các bài tập thuộc cả 4 lĩnh vực.
+e1672|Do trường học của bạn tài trợ.
+e1673|Cảm ơn bạn đã mời một người bạn!
+e1674|Quà chào mừng nhờ người giới thiệu của bạn.
+e1675|, sau đó tiếp tục với 7 ngày dùng thử miễn phí nếu bạn muốn
+e1676|{} Tận hưởng trọn vẹn Solfito{}.
+e1677|<0>⭐ Lý tưởng từ 2 trẻ trở lên</0>
+e1678|Tối đa 4 hồ sơ · chỉ <0>{} / tuần</0>
+e1679|· không ràng buộc
+e1680|4 hồ sơ, mỗi người một tiến trình riêng
+e1681|Tất cả đều Premium, lưu trực tuyến
+e1682|🪙 {} xu / tuần cho mỗi bé
+e1683|Không cần email cho trẻ em
+e1684|Trọn bộ Solfito cho một người
+e1685|🪙 {} xu tặng mỗi tuần
+e1686|Tiến trình được lưu trực tuyến
+e1687|Dành cho trẻ em, thanh thiếu niên hoặc người lớn
+e1688|✓ Đã chọn
+e1689|Chọn
+e1690|dành cho 4 hồ sơ gia đình
+e1691|Thời gian dùng thử miễn phí của bạn kéo dài đến {}.
+e1692|Gói đăng ký của bạn đang hoạt động.
+e1693|Bạn đã là Premium!
+e1694|Cảm ơn {}! Trọn bộ Solfito đã được mở khóa{}. {}
+e1695|Khám phá hành trình
+e1696|Dùng thử gói Gia đình miễn phí 7 ngày
+e1697|Dùng thử miễn phí 7 ngày
+e1698|Chuyển sang gói Gia đình
+e1699|7 ngày miễn phí, sau đó là {}. Không bị trừ tiền nếu bạn hủy trong thời gian dùng thử.
+e1700|{}, bắt đầu từ hôm nay. Đợt dùng thử miễn phí chỉ áp dụng một lần cho mỗi tài khoản.
+e1701|Một hành trình có hướng dẫn để đi từ "tôi biết căn bản" đến "tôi đọc, nghe và hiểu âm nhạc một cách trôi chảy".
+e1702|🎁 Thêm vào đó: <0>🪙 {} xu tặng mỗi tuần</0>
+e1703|Những gì vẫn miễn phí?
+e1704|Chương 1 của hành trình, các cấp độ đọc nốt và tiết tấu đầu tiên, chơi piano tự do, 8 bài hát Nhập môn, bài luyện tập trong ngày, huy hiệu, nhân vật đại diện và cửa hàng.
+e1705|Dùng thử miễn phí hoạt động như thế nào?
+e1706|Bạn được truy cập tất cả trong 7 ngày. Nếu hủy trước khi hết hạn, bạn sẽ không mất phí.
+e1707|Mình có giữ được tiến trình nếu ngừng không?
+e1708|Có chứ. XP, huy hiệu và điểm số của bạn vẫn giữ nguyên. Chỉ có các bài tập Premium mới bị khóa lại.
+e1709|Có mua được xu không?
+e1710|Không bao giờ. Bạn kiếm xu bằng cách chơi, và Premium tặng thêm {} xu mỗi tuần để nhận tại trang chủ.
+e1711|Tôi có thể đổi gói cước không?
+e1712|Có, từ trang cá nhân của bạn, bất kỳ lúc nào.
+e1713|Bài tập này thuộc gói Premium
+e1714|{} bài tập độc quyền: dấu thăng và dấu giáng, piano, tiến trình kết, hợp âm bảy, thể đảo, vòng tròn quãng năm…
+e1715|Cấp độ này thuộc gói Premium
+e1716|Các cấp độ nâng cao đang chờ bạn: khóa Fa đầy đủ, nốt có dấu hóa, nghe chép tiết tấu và tiết tấu phức tạp.
+e1717|Cảm âm và nhạc lý thuộc gói Premium
+e1718|Quãng, hợp âm, giai điệu, hóa biểu, thuật ngữ… để trở thành một người chơi nhạc toàn diện.
+e1719|Thử thách tính giờ thuộc gói Premium
+e1720|Đọc càng nhiều nốt càng tốt trong 60 giây và phá kỷ lục của bạn.
+e1721|Bài hát này cần Premium để chơi
+e1722|Tất cả bài hát nhận được từ rương đều có thể chơi, hướng dẫn từng nốt một: Beethoven, Mozart, Giáng sinh, nhạc thế giới…
+e1723|Các nhiệm vụ khó thuộc gói Premium
+e1724|Một thử thách mỗi 3 ngày, với rương nhiệm vụ để mở: xu, XP, đóng băng chuỗi ngày, và đôi khi là một vật phẩm hiếm cho nhân vật đại diện.
+e1725|Bước này thuộc gói Premium
+e1726|Theo đuổi một hành trình có hướng dẫn với tiến trình, nhiệm vụ và thử thách ở cả 4 lĩnh vực.
+e1727|<0>Dùng thử miễn phí 7 ngày</0>, sau đó chỉ từ
+e1728|Chỉ từ
+e1729|{} 1,15 € mỗi tuần với gói theo năm.
+e1730|🎁 Phần thưởng: 🪙 {} xu tặng mỗi tuần
+e1731|Xem các gói
+e1732|Tóm tắt gói Premium
+e1733|<0>Lần thanh toán đầu tiên</0><1>{}</1>
+e1734|vào cuối thời gian dùng thử,
+e1735|Bắt đầu dùng thử
+e1736|Thanh toán và dùng tiếp Premium
+e1737|Mã của bạn
+e1738|Tóm tắt
+e1739|Tôi đã đủ 18 tuổi, hoặc tôi là phụ huynh đăng ký cho con. <0>
+e1740|Tôi đồng ý với các
+e1741|điều khoản bán hàng
+e1742|và yêu cầu truy cập ngay vào Premium: {}tôi xác nhận từ bỏ quyền hủy đơn trong 14 ngày đối với nội dung kỹ thuật số này.
+e1743|🔒 Thanh toán bảo mật qua Stripe: thông tin ngân hàng của bạn được nhập trực tiếp trên biểu mẫu Stripe và không bao giờ được xem hay lưu trữ bởi Solfito.
+e1744|🔒 Thanh toán bảo mật
+e1745|Đóng thanh toán
+e1746|Biểu mẫu Stripe: thông tin ngân hàng của bạn gửi trực tiếp đến Stripe, không bao giờ qua Solfito.
+e1747|Đang tải biểu mẫu…
+e1748|biểu mẫu tích hợp không khả dụng
+e1749|Đã mở thanh toán tích hợp
+e1750|Thanh toán đã được xác nhận
+e1751|Thanh toán thành công!
+e1752|⏳ Đang kích hoạt Premium…
+e1753|⭐ Premium đã được kích hoạt: tất cả bài học, bài hát và bài tập đều đã được mở khóa.
+e1754|Đã nhận được thanh toán của bạn. Premium sẽ được kích hoạt trong giây lát: nếu cần, hãy tải lại trang.
+e1755|Đăng nhập để bắt đầu dùng Premium.
+e1756|Biểu mẫu tích hợp:
+e1757|Không thể hiển thị biểu mẫu thanh toán. Hãy thử lại sau 20 giây: trang thanh toán Stripe sẽ được mở để thay thế.
+e1759|Đang mở trang thanh toán Stripe…
+e1762|Thanh toán: {}{}
+e1763|🎉 Premium đã được kích hoạt!
+e1764|Đã nhận thanh toán: Premium sẽ được kích hoạt trong giây lát. Tải lại trang nếu cần.
+e1765|Đăng nhập để quản lý gói đăng ký của bạn.
+e1768|Gói đăng ký: {}
+e1769|Không bao giờ hết pin nữa
+e1770|Với Premium, bạn có thể luyện tập bao nhiêu tùy thích mà không cần chờ đợi.
+e1771|Luyện tập cảm âm
+e1772|Quãng, hợp âm, gam, kết đoạn… cùng {} bài tập độc quyền để trở thành một nhạc sĩ thực thụ.
+e1773|{} bài hát để chơi
+e1774|Beethoven, Mozart, Giáng sinh, các giai điệu nổi tiếng trên TikTok… được hướng dẫn từng nốt nhạc, cùng tính điểm và kỷ lục.
+e1775|{} thử thách trọng tâm
+e1776|Các buổi tập ngắn giúp bạn rèn luyện chính xác những gì còn vướng mắc.
+e1777|80 bài học có hướng dẫn
+e1778|Giải thích rõ ràng, ví dụ âm thanh sinh động và câu hỏi kiểm tra độ hiểu bài của bạn.
+e1779|Hết pin ư? Không bao giờ xảy ra nữa với Premium
+e1780|Pin vô hạn: bạn thoải mái tiếp tục luyện tập bao nhiêu tùy thích, không cần chờ đợi.
+e1781|Hoan hô, bạn đã hoàn thành chương 1!
+e1782|Chặng đường tiếp theo đang chờ bạn: thêm 6 chương về cảm âm, lý thuyết, tiết tấu mới và hàng chục bài hát.
+e1783|{} ngày liên tiếp, giỏi lắm!
+e1784|Bạn rất chăm chỉ: đã đến lúc tiến xa hơn nữa. Với Premium, bạn nhận thêm {} xu tặng kèm mỗi tuần.
+e1785|Chuỗi ngày tuyệt vời, giỏi lắm!
+e1786|Bạn đang tiến bộ rất tốt. Với Premium, bạn mở khóa các bài hát, luyện cảm âm và pin vô hạn để tiến xa hơn nữa.
+e1787|<0>Tiếp tục sau {} s</0>
+e1788|<0>Gói theo tháng không ràng buộc dài hạn. Bạn có thể tiếp tục miễn phí.</0> <1><2></2></1>
+e1789|Tiếp tục sau {} s
+e1792|Yêu cầu báo giá
+e1793|Mua trực tuyến
+e1794|Báo giá Solfito cho trường học
+e1795|<0>Yêu cầu báo giá</0>
+e1796|Theo báo giá
+e1797|<0>Bạn là giáo viên hay trường âm nhạc?</0><br><1>Mã lớp học cho học sinh của bạn (đã bao gồm Premium) và theo dõi tiến độ của các em · {}</1>
+e1798|Thiếu âm thanh piano:
+e1799|Email từ Mélo
+e1800|<0>✉️ Email từ Mélo</0><br><1>Tối đa một email mỗi ngày: nhắc nhở giữ chuỗi, tổng kết thứ Hai. Được gửi đến địa chỉ email tài khoản của bạn.</1>
+e1801|Không thể lưu lúc này. Hãy thử lại sau nhé.
+e1802|✉️ Bạn sẽ không nhận email từ Mélo nữa.
+e1803|✉️ Đã ghi nhận: Mélo sẽ gửi thư để giúp bạn duy trì chuỗi ngày học.
+e1806|✉️ Đã xong: bạn sẽ không nhận email từ Mélo nữa. Bạn có thể bật lại trong Hồ sơ › Cài đặt.
+e1807|Liên kết hủy đăng ký này không còn hiệu lực. Hãy tắt email trong Hồ sơ › Cài đặt.
+e1809|Giảm 1 tuổi
+e1810|Chọn tuổi của bạn
+e1811|Tăng 1 tuổi
+e1812|<0>?</0> <1>Vuốt rồi nhấn vào tuổi của bạn</1>
+e1813|Không có kết nối internet
+e1814|Solfito cần kết nối internet để mở và lưu tiến trình của bạn. Hãy kiểm tra Wi-Fi hoặc dữ liệu di động nhé.
+e1815|Vẫn chưa có kết nối… thử lại sau chút nữa nhé.
+e1816|📴 Ngoại tuyến: tiến trình của bạn sẽ được lưu khi có lại internet.
+e1817|Cài đặt tiết tấu nhanh
+e1818|Hiệu chỉnh lại tiết tấu
+e1819|Trước khi đọc tiết tấu lần đầu, chúng mình sẽ đo độ trễ của thiết bị (loa, tai nghe…) để đánh giá chính xác mỗi lần gõ của bạn.
+e1820|{}Gõ cùng lúc với 12 tiếng nhịp, bằng nút bấm hoặc phím cách. Thao tác chỉ mất 10 giây.
+e1821|Lắng nghe… và gõ theo từng tiếng nhịp nhé!
+e1822|Làm lại
+e1823|Chưa nhận diện đủ số lần gõ. Hãy thử lại và nhớ gõ theo từng tiếng nhịp nhé.
+e1824|Đã xong! Độ trễ đo được: {} ms.
+e1825|Ảnh đại diện {}
+e1826|Mình mới bắt đầu
+e1827|Mình chưa biết đọc nốt nhạc.
+e1828|Mình đã biết cơ bản
+e1829|Mình có thể đọc nốt khóa Son, chậm rãi.
+e1830|Mình đã biết đọc nhạc
+e1831|Mình đã học nhạc lý hoặc chơi một nhạc cụ.
+e1832|VD: Linh
+e1833|Chào mừng bạn đến với Solfito!
+e1834|Chờ vài giây để chuẩn bị lộ trình cho bạn nhé.{}
+e1835|<0><1>Tên của bạn</1></0>
+e1836|<0>Chọn ảnh đại diện của bạn</0>
+e1837|<0>Trình độ âm nhạc của bạn thế nào?</0>
+e1838|<0>Tôi đã đủ 18 tuổi, hoặc là phụ huynh đăng ký cho con.</0>
+e1839|vào cuối thời gian dùng thử
+e1840|<0>Tôi đồng ý với các
+e1841|và truy cập ngay lập tức{}: tôi từ bỏ quyền hủy đơn trong 14 ngày.
+e1842|🎟️ Tôi có mã giảm giá
+e1843|🔒 Thanh toán an toàn qua Stripe. Solfito không bao giờ nhìn thấy thẻ của bạn.
+e1844|Phiên bản mới của Solfito! 🎉
+e1845|{}Hãy cập nhật ứng dụng trên {} để trải nghiệm nhé.
+e1846|Cập nhật
+e1849|XP nhận được
+e1850|Nốt nhạc đúng
+e1851|Hãy làm một bài tập hôm nay để giữ chuỗi {} ngày nhé. Mở ứng dụng thôi là chưa đủ đâu!
+e1852|Ngày mai sẽ quá muộn đấy!
+e1853|Bạn đã bỏ lỡ {}: {} cứu chuỗi của bạn, nhưng chỉ khi bạn làm bài tập HÔM NAY.{}
+e1854|{}: đến lượt bạn!
+e1855|🧊 Đã mua Đóng băng chuỗi!
+e1861|Đang mở rương
+e1862|Mật khẩu phải có ít nhất {} ký tự, bao gồm cả chữ và số.
+e1863|Xác minh không phải là robot
+e1866|⚠️ Liên kết này đã hết hạn hoặc đã được sử dụng. Hãy đăng nhập, hoặc yêu cầu gửi lại email xác nhận mới.
+e1867|Đã xác nhận email ✅ Tài khoản của bạn đã sẵn sàng!
+e1868|Bạn đã đăng xuất. Tiến trình học của bạn được lưu trong tài khoản.
+e1870|Sao lưu trực tuyến:
+e1871|Đọc trực tuyến:
+e1872|Đã tìm thấy tiến trình: cấp độ {} ☁️
+e1873|<0>Cấp độ {}</0> · {} XP<br><1>{} bài học · {} bài hát · {} bài tập</1>
+e1874|Bạn muốn giữ lại tiến trình nào?
+e1875|Thiết bị này và tài khoản của bạn có tiến trình khác nhau. Hãy chọn tiến trình bạn muốn giữ lại: tiến trình còn lại sẽ bị thay thế.
+e1876|<0>☁️ Tài khoản của tôi</0>{}
+e1877|Đã giữ tiến trình của tài khoản ☁️
+e1878|Đã giữ tiến trình trên thiết bị này
+e1879|⚠️ Đang ngoại tuyến: tiến trình của bạn sẽ được gửi ngay khi có kết nối trở lại.
+e1880|⚠️ Dịch vụ tài khoản hiện không khả dụng.
+e1881|✅ Tiến trình đã được sao lưu trực tuyến
+e1882|☁️ Đã đăng nhập
+e1883|📩 Xác nhận email của bạn
+e1884|Tài khoản <0>{}</0> của bạn đang chờ xác nhận. Hãy nhấn vào liên kết nhận được qua email để kích hoạt nhé.
+e1885|Tôi đã xác nhận, đăng nhập ngay
+e1886|Gửi lại email
+e1887|Dùng địa chỉ email khác
+e1888|☁️ Sao lưu tiến trình của bạn
+e1889|Tạo một tài khoản miễn phí để không bao giờ mất tiến trình học và tiếp tục học trên điện thoại, máy tính bảng hoặc máy tính khác.
+e1890|Đổi mật khẩu
+e1891|Tạo mật khẩu
+e1892|☁️ Tài khoản của tôi
+e1893|Đăng xuất
+e1894|Xóa tài khoản của tôi
+e1895|<0>📩 <1>Xác nhận địa chỉ email của bạn</1>: nhấn vào liên kết đã gửi đến <2>{}</2> để kích hoạt sao lưu.</0>
+e1896|({} XP của bạn)
+e1897|<0>💾 <1>Tạo tài khoản để sao lưu tiến trình của bạn</1>{}. Hoàn toàn miễn phí và bạn có thể tiếp tục trên mọi thiết bị.</0><2>
+e1898|Tạo tài khoản Solfito
+e1899|Rất vui được gặp lại bạn!
+e1900|Tuổi của bạn
+e1901|<0><1>Bạn bao nhiêu tuổi?</1></0>
+e1902|<0><1>Dưới 15 tuổi?</1> Hãy nhờ phụ huynh đánh dấu vào ô: "Tôi là phụ huynh (hoặc người giám hộ hợp pháp) và tôi đồng ý cho phép tạo tài khoản này."</0>
+e1903|<0>(Tối thiểu {} ký tự, gồm chữ và số)</0>
+e1904|Tạo tài khoản
+e1905|Tiến trình hiện tại của bạn sẽ được giữ lại và liên kết với tài khoản. Thông tin lưu trữ gồm: địa chỉ email, tên và tiến trình của bạn. Dưới 15 tuổi? Hãy tạo tài khoản cùng phụ huynh. Khi tạo tài khoản, bạn đồng ý với
+e1906|điều khoản sử dụng
+e1907|và
+e1908|chính sách bảo mật
+e1909|Quên mật khẩu?
+e1910|<0><1>Mật khẩu</1>{}</0> {} {}
+e1911|⏳ Thử lại sau {}
+e1912|Thử đăng nhập quá nhiều lần. Bạn có thể thử lại sau {}, hoặc dùng tùy chọn "Quên mật khẩu?".
+e1913|Cho mình biết tuổi của bạn để tiếp tục nhé.
+e1914|Bạn dưới 15 tuổi: hãy nhờ phụ huynh đánh dấu vào ô ngay dưới mục nhập tuổi nhé.
+e1915|Hãy kiểm tra lại địa chỉ email của bạn.
+e1916|Nhập mật khẩu của bạn.
+e1917|Trước tiên hãy hoàn thành xác minh không phải là robot ở trên.
+e1918|Dịch vụ tài khoản hiện không khả dụng. Hãy thử lại sau nhé.
+e1919|Đã có tài khoản dùng email này. Bạn hãy đăng nhập nhé.
+e1921|Đã tạo tài khoản ☁️
+e1922|Gửi lại email xác nhận
+e1923|Quên mật khẩu? (có thể gửi lại sau {} giây)
+e1924|Trước tiên hãy nhập địa chỉ email của bạn ở trên.
+e1925|Dịch vụ tài khoản hiện không khả dụng.
+e1926|📩 Nếu tồn tại tài khoản với <0>{}</0>, một email kèm liên kết chọn mật khẩu mới vừa được gửi. Bạn nhớ kiểm tra cả hộp thư rác nhé.
+e1928|Có phải ý bạn là <0>{}</0> không?
+e1929|Không, email của tôi đúng rồi
+e1930|Đã gửi email mới
+e1931|Sắp xong rồi! Một email vừa được gửi đi
+e1932|Xác nhận địa chỉ email của bạn
+e1933|Mở hộp thư email của bạn.
+e1934|Nhấp vào liên kết <0>"Xác nhận địa chỉ email"</0>.
+e1935|Quay lại Solfito và bạn đã được đăng nhập: tài khoản của bạn đã tạo thành công.
+e1936|Tài khoản chỉ có thể sử dụng sau khi xác nhận. Không nhận được email? Hãy kiểm tra hộp thư rác hoặc ấn gửi lại.
+e1937|Đổi địa chỉ email
+e1938|Gửi lại email ({} s)
+e1939|Trước tiên hãy hoàn thành xác minh không phải robot.
+e1940|Đã xác nhận email ✅ Chào mừng bạn đến với Solfito!
+e1941|✅ Email của bạn đã được xác nhận. Hãy đăng nhập để tiếp tục.
+e1942|Email hoặc mật khẩu không chính xác.
+e1943|Email của bạn chưa được xác nhận: hãy nhấp vào liên kết nhận được qua email.
+e1944|Quá nhiều email được gửi cùng lúc. Hãy chờ một phút trước khi thử lại.
+e1945|Đây đã là mật khẩu hiện tại của bạn. Hãy chọn mật khẩu khác, hoặc nhấn "Hủy" nếu bạn nhớ mật khẩu cũ.
+e1946|Mật khẩu này từng xuất hiện trong một vụ rò rỉ dữ liệu trên mạng: nó không an toàn. Hãy chọn mật khẩu khác.
+e1947|Liên kết đã hết hạn. Hãy yêu cầu email mới bằng tùy chọn "Quên mật khẩu?", sau đó nhấp vào liên kết mới.
+e1948|Liên kết này không còn hiệu lực (đã sử dụng hoặc quá cũ). Hãy yêu cầu gửi lại email mới.
+e1949|Vì lý do bảo mật, vui lòng đăng nhập lại rồi thử lại.
+e1950|Đăng ký tạm thời bị khóa. Vui lòng thử lại sau.
+e1951|Tài khoản này đã bị đình chỉ. Vui lòng liên hệ với chúng mình qua địa chỉ ghi trong điều khoản pháp lý.
+e1952|Mật khẩu quá yếu: tối thiểu {} ký tự, bao gồm chữ cái và chữ số.
+e1953|Địa chỉ email này không được chấp nhận.
+e1954|Xác thực người máy thất bại hoặc đã hết hạn: hãy tích lại rồi thử lại nhé.
+e1955|Có quá nhiều lượt thử từ kết nối của bạn. Hãy chờ vài phút rồi thử lại nhé.
+e1956|Không có kết nối internet. Thử lại sau nhé.
+e1957|Đã xảy ra lỗi. Hãy thử lại sau giây lát.{}
+e1958|Chọn mật khẩu mới
+e1959|<0><1>Mật khẩu mới</1> <2>(tối thiểu {} ký tự, gồm chữ cái và chữ số)</2></0> {}
+e1960|Lưu
+e1961|Đã đổi mật khẩu ✅
+e1962|Tiến trình mới nhất của bạn chưa thể gửi đi (do không có kết nối). Nếu bạn đăng xuất bây giờ, tiến trình đó sẽ bị mất.
+e1963|Bạn vẫn muốn đăng xuất chứ?
+e1964|Đăng xuất
+e1965|Duy trì đăng nhập
+e1966|Đã đăng xuất. Tiến trình của bạn vẫn được lưu trong tài khoản.
+e1967|Tiến trình trực tuyến của bạn sẽ bị xóa vĩnh viễn.
+e1968|Xóa tài khoản của bạn?
+e1969|Xóa
+e1970|Hành động này không thể hoàn tác.
+e1971|Kiểm tra lần cuối
+e1972|Hủy gói đăng ký của bạn trước
+e1973|Gói đăng ký Premium của bạn vẫn đang hoạt động. Để không bị tính phí nữa, hãy hủy gói đăng ký trước rồi mới xóa tài khoản. Bạn có thể làm việc này ngay bây giờ.
+e1974|Xóa tài khoản thất bại. Thử lại sau nhé.
+e1975|Tài khoản của bạn đã bị xóa.
+e1976|Bạn đang đăng nhập bằng Google. Tạo mật khẩu sẽ giúp bạn đăng nhập bằng địa chỉ email nữa đấy.
+e1977|<0><1>Mật khẩu hiện tại</1></0>{}
+e1978|Bạn quên mật khẩu hiện tại?
+e1979|Nhận liên kết qua email
+e1980|{} <0><1>Mật khẩu mới</1> <2>(tối thiểu {} ký tự, gồm chữ cái và chữ số)</2></0> {} <3><4>Xác nhận mật khẩu mới</4></3> {}
+e1981|{}Các thiết bị khác của bạn sẽ bị đăng xuất.
+e1982|Quá nhiều lần thử. Hãy thử lại sau {} phút, hoặc dùng « Nhận liên kết qua email ».
+e1983|Nhập mật khẩu hiện tại của bạn.
+e1984|Hai mật khẩu mới không trùng khớp.
+e1985|Mật khẩu mới phải khác với mật khẩu hiện tại.
+e1986|Quá nhiều lần thử. Hãy thử lại sau 10 phút, hoặc dùng « Nhận liên kết qua email ».
+e1987|Mật khẩu hiện tại không đúng.
+e1988|Đã đổi mật khẩu ✅ Các thiết bị khác của bạn đã bị đăng xuất.
+e1989|Đã tạo mật khẩu ✅
+e1990|Hiện mật khẩu
+e1991|Ẩn mật khẩu
+e2000|Cài đặt ứng dụng Solfito
+e2001|<0>Giỏi lắm! Tiếp tục trong ứng dụng nhé</0><1>Miễn phí trên Google Play: toàn màn hình, chơi cả khi không có mạng, và có tiện ích chuỗi ngày của bạn.</1>
+e2002|Cài đặt
+e2006|Chuỗi {} ngày của bạn tuyệt quá!
+e2007|Bạn đã quay lại, tuyệt quá!
+e2008|{}Tạo tài khoản miễn phí để không bao giờ bị mất chuỗi nhé: chúng mình sẽ gửi email nhắc trước khi chuỗi bị tắt, và tiến trình của bạn sẽ được lưu trên mọi thiết bị.
+e2009|Giữ chuỗi ngày của bạn
+e2011|Giữ chuỗi ngày của bạn: tạo tài khoản miễn phí (chỉ mất 30 giây).
+e2013|Các nốt nhạc cần luyện thêm
+e2014|🔒 Bài học này sẽ mở khóa khi bạn tiến xa hơn trên Lộ trình.
+e2015|Chưa đúng lắm.
+e2016|🔗 Đã sao chép liên kết!
+e2017|Không thể sao chép: hãy tự chọn liên kết bằng tay.
+e2018|Mình đang học nhạc trên Solfito, tham gia cùng mình nhé!
+e2019|📋 Đã sao chép tổng kết
+e2020|Không thể sao chép: hãy tự chọn văn bản bằng tay.
+e2021|🤚 Tay trái: giai điệu được chơi trầm hơn, ở phía khóa Fa.
+e2022|Tạo tài khoản để bắt đầu dùng thử miễn phí: gói đăng ký Premium của bạn sẽ được liên kết với tài khoản này trên mọi thiết bị.
+e2023|Tất cả tiến trình của bạn sẽ bị xóa, trên thiết bị này VÀ trong tài khoản của bạn. Hành động này không thể hoàn tác.
+e2024|Tất cả tiến trình của bạn sẽ bị xóa. Hành động này không thể hoàn tác.
+e2025|Xóa toàn bộ tiến trình của bạn?
+e2026|Xóa tất cả
+e2027|Lộ trình của bạn
+e2028|Xem toàn bộ lộ trình →
+e2029|<0>Ứng dụng chính thức trên App Store: toàn màn hình, chơi cả khi không có mạng. Miễn phí.</0>
+e2030|Tải ứng dụng Solfito trên App Store: ứng dụng sẽ mở ở chế độ toàn màn hình, ngay cả khi ngoại tuyến.
+e2031|Rất tiếc, Solfito không thể khởi động
+e2032|Dữ liệu lưu trên thiết bị này có vẻ đã bị hỏng. Bạn có thể bắt đầu lại từ đầu (nếu bạn có tài khoản, tiến trình trực tuyến sẽ được khôi phục khi bạn đăng nhập lại).
+e2033|Đặt lại Solfito trên thiết bị này
+e2034|Dữ liệu lưu của bạn không thể đọc được: Solfito sẽ bắt đầu lại từ đầu trên thiết bị này.
+e2035|⚠️ Trình duyệt của bạn đang chặn việc lưu dữ liệu: tiến trình của bạn sẽ bị mất khi đóng trang. Hãy cho phép dữ liệu trang web cho Solfito, hoặc thoát khỏi chế độ duyệt web riêng tư.
+e2037|Bạn đã có {} lượt đóng băng chuỗi: đây là mức tối đa.
+e2038|Trả lời đúng 25 câu
+e2039|Vượt qua 1 cấp độ (đạt 8/10 trở lên)
+e2040|Hoàn thành không sai lỗi nào
+e2041|Hoàn thành 3 chuỗi bài tập
+e2042|Hoàn thành bài luyện tập hôm nay
+e2043|Chơi trọn vẹn một bài hát
+e2044|Đọc 2 bài học
+e2045|Hoàn thành 1 chuỗi bài tập tiết tấu
+e2046|Hoàn thành 2 chuỗi bài đọc nốt nhạc
+e2047|Đạt {n} lần không sai lỗi nào
+e2048|Trả lời đúng {n} câu
+e2049|Hoàn thành {n} chuỗi bài tập
+e2050|Đạt {n} lần không sai lỗi nào liên tiếp
+e2051|✅ Hoàn thành nhiệm vụ ngày · 🪙 +{}
+e2052|🏆 Hoàn thành nhiệm vụ khó: một rương nhiệm vụ đang chờ bạn ở trang chủ!
+e2053|Rương nhiệm vụ
+e2054|kết thúc sau {} ngày
+e2055|kết thúc tối nay · {} giờ
+e2056|còn {} giờ
+e2057|Thử thách mỗi 3 ngày, với phần thưởng là một rương nhiệm vụ.
+e2058|⭐ Mở khóa
+e2059|{} Mở{}
+e2060|Hôm nay
+e2061|{} rương nhiệm vụ
+e2062|Một rương nhiệm vụ
+e2063|Mở
+e2065|<0>Không có lượt đóng băng chuỗi nào</0>
+e2066|· nó đã bảo vệ chuỗi ngày {} của bạn!
+e2067|{} Nhiệm vụ
+e2068|<0>{} {}{} <1>· bảo vệ chuỗi ngày liên tiếp nếu bạn bỏ lỡ một ngày</1></0>
+e2069|Lấy Băng bảo vệ →
+e2071|📲 Solfito đã được cài đặt!
+e2072|<0>Cài đặt ứng dụng Solfito</0><1>Một biểu tượng trên màn hình chính, xem toàn màn hình, dùng được cả khi không có mạng. Miễn phí.</1>
+e2073|Chạm vào menu {} của Firefox.
+e2074|Chọn <0>« Cài đặt »</0> (hoặc « Thêm vào màn hình chính »).
+e2075|Firefox trên máy tính không hỗ trợ cài ứng dụng. Hãy mở Solfito bằng <0>Chrome</0> hoặc <1>Edge</1> để cài đặt, hoặc chỉ cần thêm trang vào mục yêu thích.
+e2076|Chạm vào menu <0>☰</0> ở dưới cùng màn hình.
+e2077|Chọn <0>« Thêm trang vào »</0> rồi chọn <1>« Màn hình chính »</1>.
+e2078|Chạm vào menu <0>…</0> ở dưới cùng màn hình.
+e2079|Chọn <0>« Thêm vào điện thoại »</0>.
+e2080|Nhìn sang bên phải thanh địa chỉ: bấm vào biểu tượng {} nếu thấy xuất hiện.
+e2081|Nếu không thấy: vào menu <0>…</0> (góc trên bên phải), chọn <1>« Ứng dụng »</1>, rồi chọn <2>« Cài đặt trang web này làm ứng dụng »</2>.
+e2082|Bấm vào <0>« Cài đặt »</0>.
+e2083|Trên thanh menu của Safari, mở <0>« Tệp »</0>.
+e2084|Chọn <0>« Thêm vào Dock »</0>.
+e2085|Chạm vào menu {} của Chrome (góc trên bên phải).
+e2086|Chọn <0>« Thêm vào màn hình chính »</0> rồi chọn <1>« Cài đặt »</1>.
+e2087|Nhìn sang bên phải thanh địa chỉ: bấm vào biểu tượng {} « Cài đặt Solfito » nếu thấy xuất hiện.
+e2088|Nếu không thấy: vào menu {} (góc trên bên phải), chọn <0>« Truyền, lưu và chia sẻ »</0>, rồi chọn <1>« Cài đặt trang web làm ứng dụng »</1>.
+e2089|Nếu không thấy các tùy chọn này, có thể Solfito đã được cài đặt rồi: hãy tìm « Solfito » trong các ứng dụng của bạn.
+e2090|📲 Đang cài đặt…
+e2091|Chạm vào
+e2092|Mở Solfito trong <0>Safari</0>, sau đó chạm vào
+e2093|{} nút <0>Chia sẻ</0> <1>
+e2094|(ở dưới cùng màn hình trên iPhone).
+e2095|Cuộn xuống và chọn <0>« Thêm vào MH chính »</0>.
+e2096|Chạm vào <0>« Thêm »</0>: biểu tượng Solfito sẽ xuất hiện cùng các ứng dụng khác của bạn.
+e2097|Solfito sẽ mở ra như một ứng dụng, ngay cả khi không có mạng.
+e2098|Đã hiểu
+e2099|Trình duyệt của bạn không hỗ trợ thông báo.
+e2100|Thông báo bị từ chối: bạn có thể cấp quyền trong phần cài đặt của trình duyệt.
+e2101|🔔 Đã bật nhắc nhở: Solfito sẽ nhắc bạn vào buổi tối nếu chưa hoàn thành chuỗi ngày.
+e2102|Solfito đã được cài trên thiết bị này ✓ Ứng dụng cũng hoạt động khi không có mạng.
+e2103|Cài đặt Solfito lên màn hình chính: ứng dụng sẽ mở ra như một app bình thường, ngay cả khi ngoại tuyến.
+e2104|<br><0>Chỉ từ
+e2105|Nhắc nhở buổi tối
+e2106|<0>🔔 Nhắc nhở buổi tối</0><br><1>Nhận thông báo nếu bạn chưa học hôm nay để giữ vững chuỗi ngày liên tiếp.</1> {}
+e2107|Trình duyệt của bạn không hỗ trợ bàn phím MIDI: hãy dùng Chrome hoặc Edge.
+e2108|🎹 Đã kết nối {}!
+e2109|Không tìm thấy bàn phím nào: hãy cắm qua cổng USB, thiết bị sẽ tự động được nhận diện.
+e2110|Quyền truy cập bàn phím MIDI bị từ chối.
+e2111|Không khả dụng trên trình duyệt này (hãy dùng Chrome hoặc Edge).
+e2112|Đã kết nối: {}. Hãy chơi các bài hát và làm bài tập trên các phím đàn thật nhé.
+e2113|Cắm bàn phím điện tử qua cổng USB để chơi trên phím thật.
+e2114|Tải lại
+e2115|Kết nối
+e2116|Nhấn vào « Hát », sau đó ngân dài nốt nhạc.
+e2117|🔊 Nghe nốt nhạc
+e2118|Hát « la », « u » hoặc ngân nga. Quãng tám nào cũng được. Hãy đeo tai nghe nếu âm thanh của trang web làm nhiễu micro.
+e2119|Trình duyệt này không cho phép sử dụng micro.
+e2120|Micro bị từ chối hoặc không tìm thấy. Hãy cấp quyền truy cập micro cho Solfito trong trình duyệt của bạn.
+e2121|Mình đang nghe đây… hãy hát nốt nhạc và ngân dài nhé.
+e2122|· cao hơn một chút!
+e2123|· trầm hơn một chút!
+e2124|Bạn đang hát: {}{}
+e2125|Chưa đúng rồi! Nghe lại nốt nhạc rồi thử lại nhé.
+e2126|Hát nốt {} (sau nốt Đô)
+e2127|Hát nốt nhạc này: {}
+e2128|Bạn chỉ được cho sẵn nốt Đô bắt đầu: hãy tự tìm nốt nhạc nhé.
+e2129|Nghe nốt nhạc rồi hát vào micro nhé.
+e2130|{}: bạn cần ngân dài nốt nhạc khoảng nửa giây, chuẩn xác trong khoảng một phần tư cung.
+e2131|Hát nốt nhạc
+e2132|Qua micro: nghe, hát và nhìn kim chỉ dẫn đường cho bạn.
+e2133|Không nốt mẫu
+e2134|Nốt {} ở khóa {}
+e2135|Tìm nốt {} trên piano
+e2136|Đọc {}
+e2137|Nghe: {}
+e2138|Quãng hài âm: {}
+e2139|Tên quãng: {}
+e2140|Cảm âm hợp âm {}
+e2141|Hợp âm viết {}
+e2142|Hóa biểu có {}
+e2143|Từ vựng: {}
+e2144|Quãng bảy: {}
+e2145|Thể kết {}
+e2146|Gam {}
+e2147|Nhận biết {} trong gam
+e2148|Bậc: {}
+e2149|Trường độ của {}
+e2150|Trường độ tương đương
+e2151|Số chỉ nhịp {}
+e2152|Hát {}
+e2153|XP nhận được mỗi ngày, 14 ngày qua
+e2154|Xem số liệu
+e2155|Ngày
+e2156|Câu trả lời đúng
+e2157|Chuỗi
+e2158|<0>{} {} so với tuần trước</0>
+e2159|<0>{}</0><br><1>tỷ lệ chính xác {}% sau {} lần thử</1>
+e2160|Không có gì cần lưu ý: hãy tiếp tục luyện tập, các kiến thức khó sẽ xuất hiện ở đây.
+e2161|<0><1></1>{} ở khóa {} · tỷ lệ chính xác {}%</0>
+e2162|🎼 Các nốt cần luyện thêm
+e2163|Luyện thêm các nốt này
+e2164|💪 Điểm mạnh của bạn
+e2165|<0>{}</0><1>XP tuần này</1>{}
+e2166|<0>{}</0><1>câu trả lời đúng</1>
+e2167|<0>{}</0><1>cấp độ đã vượt qua</1>
+e2168|XP trong 14 ngày qua
+e2169|🎯 Ưu tiên luyện tập cái này
+e2170|Theo lĩnh vực
+e2171|Đặt lại mật khẩu của phụ huynh
+e2172|Tạo góc phụ huynh
+e2173|Để chọn mật khẩu mới, trước tiên hãy trả lời câu hỏi dành cho người lớn này.
+e2174|Hãy chọn mật khẩu mà con bạn không biết. Mật khẩu này sẽ bảo vệ báo cáo và cài đặt phụ huynh trên thiết bị này, cho tất cả hồ sơ.
+e2175|Lưu mật khẩu mới
+e2176|<0><1>Mật khẩu phụ huynh</1> <2>(tối thiểu {} ký tự)</2></0>{} <3><4>Xác nhận mật khẩu</4></3>{}
+e2177|Thử quá nhiều lần: thử lại sau {} giây.
+e2178|Nhập mật khẩu phụ huynh để xem báo cáo và cài đặt.
+e2179|<0><1>Mật khẩu phụ huynh</1></0>{}
+e2180|Vào
+e2181|Xác minh chưa đúng: một câu hỏi mới đã được hiển thị.
+e2182|Ít nhất {} ký tự.
+e2183|Hai mật khẩu không trùng khớp.
+e2184|🔒 Đã lưu mật khẩu phụ huynh
+e2185|Thử quá nhiều lần: thử lại sau 60 giây.
+e2186|Mật khẩu không đúng.
+e2187|học viên
+e2188|Điểm mạnh: {}
+e2189|Cần luyện tập thêm: {}
+e2190|Không có phần nào đặc biệt cần luyện tập thêm.
+e2191|Báo cáo Solfito của {} — tuần từ {} đến {} • Số ngày luyện tập: {}/7 (chuỗi hiện tại: {} ngày{}) • Chuỗi bài tập: {} · cấp độ đã vượt qua: {} • Câu trả lời đúng: {}{} • Bài hát đã chơi: {} · bài học đã đọc: {} • Cấp độ {} ({}), tổng cộng {} XP {}{}
+e2192|Báo cáo Solfito của
+e2193|con tôi
+e2194|Đang hoạt động
+e2195|👪 Báo cáo tuần
+e2196|{}<0>✉️ Gửi qua email</0>
+e2197|Chi tiết từng ngày nằm trong thẻ « Tiến trình của tôi ». Sắp ra mắt: báo cáo này sẽ được gửi tự động mỗi tuần qua email (khi có tài khoản).
+e2198|Cài đặt phụ huynh
+e2199|Đổi mật khẩu
+e2200|<0>Mục tiêu hằng ngày</0><br><1>Thời gian luyện tập khuyến nghị là khoảng 10 phút mỗi ngày.</1>
+e2201|<0>Màn hình Premium giữa các lượt bài tập</0><br><1>Chỉ hiển thị ở gói miễn phí, tối đa 3 lần mỗi ngày.</1>
+e2202|Nhiều hồ sơ là gói Gia đình: lên đến 4 hồ sơ Premium được lưu trực tuyến.
+e2203|Nhiều hồ sơ là gói Gia đình: hãy tạo tài khoản, sau đó chọn gói Gia đình (lên đến 4 hồ sơ Premium).
+e2204|Tối đa {} hồ sơ.
+e2205|, trên thiết bị này và trực tuyến
+e2206|trên thiết bị này
+e2207|Tất cả tiến trình của tài khoản này sẽ bị xóa{}.
+e2208|học viên này
+e2209|Xóa hồ sơ của {}?
+e2210|Hiện chưa thể xóa trực tuyến: hãy thử lại khi có kết nối mạng.
+e2211|Hồ sơ gia đình
+e2212|chưa được khôi phục: vị trí trên thiết bị này đã đầy
+e2213|Hồ sơ gia đình
+e2214|Một hồ sơ cho mỗi bé
+e2215|Hồ sơ trên thiết bị này
+e2216|Với gói Gia đình, tối đa {} trẻ em đều có hồ sơ riêng: tiến trình, hình đại diện và huy chương riêng biệt, tất cả đều là Premium và được lưu trực tuyến.
+e2217|Mỗi thành viên trong gia đình giữ tiến trình, hình đại diện và huy chương riêng của mình.
+e2218|<0>🔒</0>Thêm hồ sơ<1>Gói Gia đình</1>
+e2219|<0>＋</0>Thêm hồ sơ
+e2220|Hồ sơ chưa đặt tên
+e2221|Hồ sơ của bạn
+e2222|Hồ sơ hiện tại
+e2223|Cấp độ {}
+e2224|Xóa hồ sơ này
+e2225|⭐ Gói Gia đình: lên đến {} hồ sơ, tất cả đều là Premium và được lưu trực tuyến (☁️). Bạn có thể tìm thấy chúng trên mọi thiết bị của mình.
+e2226|Hồ sơ này thuộc gói Gia đình.
+e2227|Quay lại hồ sơ của mình
+e2228|Chuyển sang gói Gia đình
+e2229|Khám phá gói Gia đình
+e2230|Giới thiệu bạn bè:
+e2231|Mời một người bạn
+e2232|Khi bạn của bạn tạo tài khoản Solfito bằng liên kết của bạn, <0>mỗi người sẽ nhận được 24 giờ Premium miễn phí</0>.
+e2233|Đăng nhập để lấy liên kết mời của bạn.
+e2234|Đang chuẩn bị liên kết của bạn…
+e2235|Chia sẻ
+e2236|Liên kết mời của bạn
+e2237|Sao chép
+e2238|<0>Bạn của bạn sẽ nhận được 24 giờ ngay khi tài khoản của họ được xác nhận. Bạn sẽ nhận được tối đa 24 giờ một lần mỗi tháng, ngay cả khi có nhiều bạn bè đăng ký.</0>
+e2239|Học nhạc lý online miễn phí và piano qua trò chơi | Solfito
+e2240|🔥 <0>6</0> ngày liên tiếp
+e2241|<0>Đạt 5 điểm tuyệt đối</0><1><2></2></1>
+e2242|🏫 <0>Lớp Lớp 4</0> · 24 học sinh
+e2243|Chào mừng bạn đến với Solfito! 🎵
+e2244|Bạn muốn bắt đầu như thế nào?
+e2245|<0>Bắt đầu miễn phí<1>Không cần tài khoản, trải nghiệm ngay. Bạn có thể tạo tài khoản sau.</1></0>
+e2246|<0>Tạo tài khoản miễn phí<1>Tiến trình của bạn sẽ được lưu và đồng bộ trên mọi thiết bị.</1></0>
+e2247|<0>Đăng nhập<1>Tôi đã có tài khoản Solfito.</1></0>
+e2249|Bước cuối cùng: hãy tạo tài khoản để lưu tiến trình của bạn.
+e2250|Luyện tập {}
+e2251|Buổi học tuyệt vời!
+e2252|Bạn đã hoàn thành <0>{} bước mới</0> trong hôm nay. Phần tiếp theo của lộ trình sẽ mở khóa vào ngày mai: bộ não của bạn cần một đêm nghỉ ngơi để ghi nhớ tốt hơn.
+e2253|Trong lúc chờ đợi, bạn có thể ôn lại một bước đã hoàn thành, thực hiện bài luyện tập hằng ngày hoặc chơi đàn piano.
+e2254|🎹 Đến phần đàn piano
+e2255|Đồng ý
+e2256|🔒 Hãy hoàn thành bước hiện tại của lộ trình trước đã.
+e2257|Chơi bất cứ khi nào bạn muốn
+e2258|Đã hoàn thành
+e2259|Sắp tới
+e2260|Cần làm
+e2261|Điểm cao nhất của bạn: {}/{} ·
+e2262|(đã hoàn thành)
+e2263|(bước hiện tại)
+e2264|(đã khóa)
+e2265|Đã mở rương
+e2266|Mở rương của phần này
+e2267|Rương: hoàn thành phần này để mở
+e2268|<0>Phần {}</0>
+e2269|Hôm nay, tất cả mảng: <0>{}/{}</0> bước Premium mới
+e2270|<0>Các bài học và cấp độ miễn phí không tính nhé.</0>
+e2271|<0>Các bước ⭐ được mở khóa với Premium.</0>
+e2272|⭐ Mảng này thuộc về Premium
+e2273|Dùng thử miễn phí trong 7 ngày nhé.
+e2274|🏆 Bạn đã hoàn thành toàn bộ hành trình này! Bạn có thể chơi lại bất kỳ bước nào.
+e2275|Các bước tiếp theo thuộc về Premium.
+e2276|⚡ Thử thách tính giờ {}
+e2277|Đọc đúng càng nhiều nốt nhạc càng tốt trong 60 giây, ở các cấp độ bạn đã mở khóa.
+e2278|Khóa Son · kỷ lục {}
+e2279|Khóa Fa · kỷ lục {}
+e2280|Chủ đề
+e2281|🎁 Các phần quà nằm trên đường đi của các chương.
+e2282|Rương đã mở.
+e2283|🎁 Hoàn thành tất cả các bước trong phần này để mở rương nhé.
+e2284|Quà của phần
+e2285|Bạn đã có tất cả bài hát 🏆
+e2286|Rương miễn phí hôm nay của bạn đã sẵn sàng!
+e2287|Mở rương với 🪙 {}.
+e2288|Rương này chứa một bài hát mới.
+e2289|Rương miễn phí tiếp theo vào ngày mai, hoặc kiếm thêm {} xu bằng cách chơi tiếp.
+e2290|Nếu không có Premium, bạn có thể chơi tối đa {} bài hát Sơ cấp: 4 bài ở chương 1 và 4 bài đầu tiên nhận được từ rương.
+e2291|Mở rương
+e2292|Tỷ lệ và quy tắc
+e2293|1 rương miễn phí mỗi ngày, sau đó là 🪙 {} (xu kiếm được khi chơi, không bao giờ mua).{}
+e2294|Bạn cần 🪙 {}. Hãy kiếm xu từ bài tập, nhiệm vụ và rương của phần trên hành trình.
+e2295|Bài hát mới!
+e2296|Bài hát mới cho bộ sưu tập của bạn
+e2297|Bài hát đã thuộc về bạn, chơi ngay thôi.
+e2298|Bạn đã có đủ {} bài hát miễn phí: bài này cần Premium để chơi.
+e2299|Cấp độ {}: bài này cần Premium để chơi.
+e2300|Mở rương miễn phí của mình
+e2301|“{}” đang ở trong các rương
+e2302|Hãy mở rương để nhận bài hát này. Tỷ lệ nhận bài hát {}: <0>{}</0>.
+e2303|không thể tải xuống
+e2304|⏳ Đang tải nội dung Premium…
+e2305|Không có kết nối
+e2306|Kết nối quá chậm
+e2307|Các bài học và bài tập Premium được tải từ Internet. Bạn hãy kết nối lại Wi-Fi hoặc dữ liệu di động, rồi thử lại nhé.
+e2308|Không thể tải nội dung Premium. Bạn hãy kiểm tra kết nối mạng rồi thử lại nhé.
+e2309|<0>Mẹo: hãy mở Solfito một lần khi có Internet, sau đó các bài học Premium vẫn sẽ sẵn sàng miễn là ứng dụng được mở.</0>
+e2328|Câu hỏi:
+e2329|⏹ Dừng đọc
+e2330|🔊 Nghe bài học
+e2331|Đoạn {} / {}
+e2332|Đã dừng đọc
+e2333|Bạn cũng có thể chạm vào một đoạn văn để giọng đọc phát đoạn đó.
+e2334|“Bỏ qua” và “Quay lại” sẽ bật giọng đọc và chuyển từ đoạn này sang đoạn khác.
+e2335|⏳ Đang chuẩn bị…
+e2336|Tính năng đọc thành tiếng không hỗ trợ trên trình duyệt này.
+e2337|Không tìm thấy giọng đọc tiếng Pháp trên thiết bị này cho một số đoạn.
+e2338|Nhanh
+e2339|Tua tới hoặc tua lùi khi đọc
+e2340|Tốc độ giọng đọc
+e2341|<0>Đã dừng đọc</0>
+e2342|<0>“Bỏ qua” và “Quay lại” sẽ bật giọng đọc và chuyển từ đoạn này sang đoạn khác.</0>
+e2343|<0>Tốc độ của giáo viên</0>
+e2347|⭐ Gói đăng ký của tôi
+e2348|Đang tải gói đăng ký của bạn…
+e2349|Gói đăng ký:
+e2350|Hiện không thể tải gói đăng ký của bạn ({}).
+e2351|Mở trang Stripe
+e2352|⏹ <0>Đã ghi nhận yêu cầu hủy.</0> Premium vẫn hoạt động đến <1>{}</1>. Bạn sẽ không bị trừ thêm khoản phí nào.
+e2353|🎁 <0>Dùng thử miễn phí</0> đến <1>{}</1>. Thanh toán đầu tiên: {} vào ngày đó, trừ khi hủy trước đó.
+e2354|Premium vẫn mở đến <0>{}</0>: hãy cập nhật thẻ hoặc thanh toán hóa đơn trước ngày này để tiếp tục sử dụng.
+e2355|Premium đang bị tạm dừng: hãy cập nhật thẻ hoặc thanh toán hóa đơn để dùng lại nhé.
+e2356|<0>Thanh toán ngay</0>
+e2357|⚠️ <0>Lần thanh toán gần nhất không thành công.</0> {}
+e2358|✅ <0>Đang hoạt động.</0> Lần thanh toán tiếp theo: <1>{}</1> vào ngày <2>{}</2>.
+e2359|Không có gói đăng ký nào đang hoạt động trên tài khoản này.
+e2360|Thẻ
+e2362|Chưa lưu phương thức thanh toán nào
+e2363|Đã thanh toán
+e2364|Cần thanh toán
+e2365|Đã hủy
+e2366|Chưa thanh toán
+e2367|↩︎ Kích hoạt lại gói đăng ký
+e2368|📅 Dự kiến chuyển sang gói <0>{}</0> vào ngày <1>{}</1>.
+e2369|Hủy thay đổi này
+e2370|🔁 Đổi gói
+e2371|<0>Xem</0>
+e2372|(hóa đơn đầu tiên sẽ đến khi kết thúc dùng thử)
+e2373|Chưa có hóa đơn nào{}.
+e2374|💳 Phương thức thanh toán
+e2375|Đổi thẻ
+e2376|🧾 Hóa đơn của tôi
+e2377|Yêu cầu khác (địa chỉ thanh toán...)?
+e2378|Đang tính số tiền…
+e2379|Đây đã là gói hiện tại của bạn rồi.
+e2380|⚠️ Với gói Solo, chỉ có hồ sơ chính mới duy trì Premium và được lưu trực tuyến. Các hồ sơ khác sẽ lưu trên thiết bị.
+e2381|Gói theo năm của bạn là <0>cam kết 12 tháng</0>: việc chuyển sang <1>{}</1> sẽ tự động diễn ra vào ngày <2>{}</2>. Từ giờ đến lúc đó, không có gì thay đổi.
+e2382|Sau đó: {}.
+e2383|Bạn đang dùng thử miễn phí: <0>không phải trả tiền hôm nay</0>. Khi kết thúc dùng thử: {}.
+e2384|Số tiền còn lại sẽ được giữ làm tín dụng cho các lần thanh toán tiếp theo.
+e2385|Cần thanh toán hôm nay: <0>{}</0> <1>(đã khấu trừ thời gian bạn đã trả ở gói hiện tại)</1>.
+e2386|Sau đó: {}.{}
+e2387|Lên lịch thay đổi này
+e2388|Xác nhận thay đổi
+e2389|🔁 Chuyển sang {}
+e2390|Đang đổi gói…
+e2391|<0>Xác nhận thanh toán</0>
+e2392|🔐 Xác nhận từ ngân hàng của bạn
+e2393|Đã đổi gói
+e2394|📅 Đã lên lịch thay đổi vào {}.
+e2395|✅ Bạn đã chuyển sang gói {}.
+e2396|Đang tải…
+e2397|Bạn đang dùng thử miễn phí: <0>không mất khoản phí nào</0>.
+e2398|Không phát sinh khoản thu mới nào sau khi hủy.
+e2399|Tài khoản: <0>{}</0>
+e2400|Premium tiếp tục hoạt động đến ngày <0>{}</0>, sau đó tài khoản của bạn sẽ chuyển về gói miễn phí. Tiến trình của bạn vẫn được giữ nguyên.
+e2401|Giữ gói đăng ký
+e2402|Xác nhận hủy gói
+e2403|Đang xử lý hủy…
+e2404|Đã hủy gói đăng ký
+e2405|Không có khoản thanh toán nào được thực hiện.
+e2406|Không phát sinh khoản thu mới.
+e2407|Đã ghi nhận hủy gói
+e2408|Ngày: <0>{}</0>
+e2409|Bạn có thể lưu lại xác nhận này (chụp màn hình). Bạn có thể đổi ý cho đến ngày {} bằng cách bấm “Kích hoạt lại gói đăng ký”.
+e2410|Xem gói đăng ký của tôi
+e2411|Đang kích hoạt lại…
+e2412|Đã kích hoạt lại gói đăng ký
+e2413|✅ Gói đăng ký của bạn tiếp tục hoạt động.
+e2414|Đang hủy thay đổi…
+e2415|Đã hủy thay đổi gói.
+e2416|Đang chuẩn bị biểu mẫu…
+e2417|💳 Đổi thẻ
+e2418|Đang lưu thẻ mới…
+e2419|✅ Đã lưu thẻ mới và hoàn tất thanh toán.
+e2420|Đã lưu thẻ mới, nhưng thanh toán vẫn thất bại: bạn vui lòng liên hệ ngân hàng nhé.
+e2421|✅ Đã lưu thẻ mới.
+e2422|7 nốt nhạc, khuông nhạc, khóa Son và khóa Fa, phách, trường độ nốt cơ bản và ô nhịp.
+e2423|Đọc và đếm
+e2424|Đọc theo mốc, đếm nửa phách, trầm và bổng, các quãng và hợp âm đầu tiên, cung, nửa cung và gam trưởng.
+e2425|Đánh thức cảm âm
+e2426|Cơ bản
+e2427|Cảm âm quãng hai, quãng ba, quãng tư, quãng năm và quãng sáu, các bậc của gam, thể đảo, ô nhịp 4 phách.
+e2428|Hợp âm và gam
+e2429|Hợp âm bảy, hợp âm giảm và tăng, gam thứ, giọng song song, ô nhịp 3, 2 phách và 6/8.
+e2430|Tiết tấu và màu sắc
+e2431|Giọng có dấu thăng và dấu giáng, vòng tròn quãng năm, đảo nhịp, lấy đà, nghịch nhịp, kết câu và ghi nhớ giai điệu.
+e2432|Phong cách và biểu cảm
+e2433|Đọc nhanh và hỗn hợp, tiết tấu ba nâng cao, kỹ thuật diễn tấu, trọng âm và hình thức âm nhạc.
+e2434|Hướng tới tự chủ
+e2435|Đọc nốt thị tấu và thử thách cuối cùng: tự tin xử lý bản nhạc.
+e2436|Luyện tập
+e2437|{} · luyện tập
+e2438|Bài hát: {}
+e2439|Bài kiểm tra chương {}
+e2440|Thử thách của phần
+e2441|Ôn tập
+e2442|{} sao{} trên 3
+e2443|Hãy hoàn thành các bài tập của phần này trước nhé.
+e2444|bài tập tổng hợp
+e2445|Không tìm thấy bài hát.
+e2446|🎵 Đã mở khóa bài hát mới: {}
+e2447|🎵 Đã hoàn thành bước · Tiếp tục lộ trình →
+e2448|Hoàn thành chương {}!
+e2449|Đã nhận cúp “{}”
+e2450|🏆 Đã hoàn thành chương {} “{}”! Cúp nhận được: +{} XP và 🪙 {}.
+e2451|Đã mở khóa chương {} “{}”{}.
+e2452|👑 Đã thành thạo chương “{}”! +{} XP · 🪙 +{}
+e2453|Bài kiểm tra chương
+e2454|Bài hát cần chơi
+e2455|<0>{} câu hỏi · {}/{} để đạt</0>
+e2456|<0>Chơi trọn vẹn bài này trên đàn piano</0>
+e2457|(đã xong, {} sao{} trên 3)
+e2458|(chơi bất cứ khi nào bạn muốn)
+e2459|<0>👑 Đã thành thạo</0>
+e2460|<0>🏆 Đã hoàn thành</0>
+e2461|<0>Miễn phí</0>
+e2462|<0>🔒 Đã khóa</0>
+e2463|<0>{}</0> <1><2>Chương {} · {}</2><3>{}</3><4>{}</4> <5><6></6></5> <7>{}/{} bước · ★ {}/{} · {} phần</7></1> {}<8>{}</8>
+e2464|{}Hãy hoàn thành bài kiểm tra chương {} để mở chương này. Nội dung gồm: {}.
+e2465|<0><1>Phần {} · {} {}</1>
+e2466|Đã xong phần · chạm để xem lại các bước
+e2467|Đã xong phần · 🎁 có rương để mở
+e2468|Đã làm {} bước{} {} trên {}
+e2469|{} bước sắp tới · {}…
+e2470|Rương của phần
+e2471|Đã mở
+e2472|🎁 Sẵn sàng mở!
+e2473|Hoàn thành phần này
+e2474|<0>Tiếp theo, với Premium</0>
+e2475|Thêm {} chương{}
+e2476|Hoàn thành bài kiểm tra chương {} để tiếp tục. 7 ngày dùng thử miễn phí.
+e2477|🌙 Bạn đã hoàn thành {} bước mới của ngày hôm nay.
+e2478|Xem trên đường đi ↓
+e2479|Hôm nay: <0>{}/{}</0> bước Premium mới
+e2480|<0>Ôn tập, thử thách, bài kiểm tra và bài hát không tính vào đây.</0>
+e2481|<0>Chương 1 miễn phí. Các chương từ 2 đến {} sẽ mở khóa với Premium.</0>
+e2482|🏆 Bạn đã hoàn thành toàn bộ lộ trình! Hãy chơi lại các bước để giành tất cả ngôi sao và vương miện.
+e2483|🎉 Hoan hô, bạn đã hoàn thành chương miễn phí! Phần tiếp theo của lộ trình thuộc gói Premium.
+e2484|<0>{} Chương {}: {}</0><1>{}/{} bước · ★ {} ngôi sao · 🏆 {}/{} cúp</1>
+e2485|🔁 Ôn tập
+e2486|🧭 Theo chủ đề
+e2487|Chế độ xem lộ trình
+e2488|Tất cả
+e2489|🎯 Thử thách
+e2490|Chưa có bài học nào được đọc trong lĩnh vực này.
+e2491|Bạn chưa đọc bài học nào cả.
+e2492|▶ Tiếp tục lộ trình
+e2493|{} Các bài học sẽ xuất hiện ở đây khi bạn tiến bước trên lộ trình.
+e2494|Các bài học bạn đã đọc trên lộ trình để đọc lại bất cứ lúc nào giúp ôn tập. Các bài học mới sẽ mở khóa trong
+e2495|Lĩnh vực
+e2496|<0>Hoàn thành lộ trình</0>
+e2497|Hoan hô, bạn đã hoàn thành tất cả!
+e2498|Chơi lại các bước để giành trọn số sao nhé.
+e2499|Xem lộ trình
+e2500|<0>Hoàn thành chương miễn phí</0>
+e2501|Phần tiếp theo đang chờ bạn ở gói Premium
+e2502|Thêm 6 chương: cảm âm, lý thuyết, tiết tấu và bài hát. Dùng thử miễn phí 7 ngày.
+e2503|Bài học
+e2504|· <0>Phần {}</0>
+e2505|{} · {}/{} bước của chương
+e2506|🎁 Quà {}: phần thưởng đã được thêm vào tài khoản của bạn.
+e2507|Chương {} · Phần {}
+e2508|Phần {}
+e2509|Còn {} phần{} nữa là đến bài kiểm tra chương « {} ».
+e2510|Chỉ còn lại bài kiểm tra chương « {} » thôi!
+e2511|🎁 Mở quà của phần này
+e2512|Hoàn thành phần này!
+e2513|Hoàn thành phần
+e2514|Rương đã mở!
+e2515|Siêu hiếm
+e2516|Thần thoại
+e2517|Chạm vào món quà đi!
+e2518|Thêm lần nữa!
+e2519|Chạm lần cuối: quà mở ra rồi!
+e2520|Chạm vào món quà ({} lần)
+e2521|Tỷ lệ: {}
+e2522|Quà
+e2523|Quà đã mở!
+e2524|Quà {}
+e2525|Phần thưởng Premium tuần này của bạn
+e2526|{} xu đang chờ bạn. Phần thưởng mới sẽ đến vào mỗi thứ Hai.
+e2527|Nhận {} {}
+e2528|+{} xu. Hẹn gặp lại thứ Hai tuần sau nhé.
+e2529|🪙 +{} xu
+e2530|Chào mừng bạn! Mình là Mélo. Bấm « Bắt đầu » để học bài đầu tiên nhé 🎵
+e2531|Nhiệm vụ hôm nay thưởng 🪙 15. Bạn muốn thử không?
+e2532|Bạn đã có đủ xu để vào cửa hàng 🛍️ rồi đấy!
+e2533|Bạn có biết không? 7 nốt nhạc Đô Rê Mi Fa Son La Si bắt nguồn từ một bài ca Latin cổ đấy 🎶
+e2534|🔥 3 câu liên tiếp!
+e2535|⚡ 5 câu liên tiếp, giỏi lắm!
+e2536|🌟 8 câu liên tiếp, tuyệt vời!
+e2537|🏆 10 câu liên tiếp, xuất sắc!
+e2538|Hoàn hảo! Mình đang nhảy múa vì vui đây!
+e2539|Tốt lắm, chúng mình tiếp tục nhé?
+e2540|Không sao đâu, chúng mình cùng thử lại nhé!
+e2541|🔥 Chuỗi câu trả lời đúng tốt nhất: <0>{}</0>
+e2542|Cấp độ mới
+e2543|Cấp độ {}!
+e2544|Bây giờ bạn là « {} »
+e2545|Tuyệt quá!
+e2546|<0>🔥</0><1>{} ngày liên tiếp!</1>
+e2547|Lần hồi phục tiếp theo sau <0>{}</0>.
+e2548|Vô hạn
+e2549|Nạp lại pin của mình
+e2550|{} ngày{} liên tiếp
+e2551|Bạn có {} lần đóng băng{} để bảo vệ chuỗi.
+e2552|Hãy làm ít nhất một bài tập mỗi ngày để tăng chuỗi nhé. Kỷ kỷ lục của bạn: <0>{} ngày{}</0>.{}
+e2553|Xu
+e2554|Bạn nhận được xu khi hoàn thành bài học, nhiệm vụ và luyện tập, và Premium tặng {} xu mỗi tuần. Xu dùng để trang trí nhân vật đại diện của bạn trong cửa hàng và không thể mua bằng tiền.
+e2555|Mỗi câu trả lời đúng sẽ mang lại XP. Cần thêm <0>{} XP</0> nữa để lên cấp độ {}.<1><2></2></1>
+e2556|Xem tiến trình của mình
+e2557|{}: {}. Tìm hiểu thêm
+e2558|Bộ đếm của bạn
+e2559|↺ Trở lại thẻ bài
+e2560|<0>Thẻ cuối cùng</0>
+e2561|Thẻ trước
+e2562|Tiến độ bài học
+e2563|Không hiển thị mẹo này nữa
+e2564|<0>Mẹo:</0> xoay ngang điện thoại để có bàn phím lớn hơn.
+e2565|👆 <0>Chạm vào phím bất kỳ</0> để nghe âm thanh. Trên đàn piano, mỗi phím chơi một nốt nhạc.
+e2566|Hãy nhìn các <0>phím đen</0>: chúng xếp thành <1>nhóm 2 phím</1> và <2>nhóm 3 phím</2>. Nhờ chúng mà bạn nhận biết vị trí các nốt.
+e2567|Nốt <0>Đô</0> là phím trắng <1>nằm ngay bên trái nhóm 2 phím đen</1>. Hãy tìm nốt Đô và nhấn phím nhé!
+e2568|Sau nốt Đô là <0>Rê, Mi, Fa, Son, La, Si</0>, rồi lại đến một nốt Đô mới: 7 nốt nhạc này lặp lại trên khắp bàn phím. Hãy chơi <1>Đô Rê Mi Fa Son</1> theo phím đang phát sáng ▼.
+e2569|Về phía <0>bên phải</0>, âm thanh nghe <1>cao hơn</1> 🐦. Về phía <2>bên trái</2>, âm thanh nghe <3>trầm hơn</3> 🐻. Hãy thử nhấn phím ở hai đầu bàn phím, rồi tiếp tục nhé.
+e2570|🎉 <0>Giỏi lắm, bạn đã biết định vị trên bàn phím piano rồi!</0> Bây giờ, hãy chơi bài hát đầu tiên: phím cần nhấn sẽ sáng lên, bạn chỉ cần bấm theo đúng nhịp độ của mình.
+e2571|Đó là nốt {} ({}).
+e2572|✅ Đúng rồi, đó là nốt <0>Đô</0>!
+e2573|Phím đó là nốt {}. Nốt Đô là phím trắng <0>nằm ngay bên trái</0> nhóm <1>2 phím đen</1>.
+e2574|Các nốt Đô đang phát sáng ▼.
+e2575|✅ Đô Rê Mi Fa Son: xuất sắc!
+e2576|Không phải phím đó: đó là nốt {}. Hãy chơi nốt <0>{}</0>, phím đang phát sáng ▼.
+e2577|🌙 Chơi bài « Au clair de la lune »
+e2578|Thoát
+e2579|Sang bên phải thêm nữa ➜
+e2580|⬅ Sang bên trái thêm nữa
+e2581|Ôi, phím đó là nốt {}. <0>{}</0> Hãy chơi nốt {}: phím đang phát sáng ▼
+e2582|Ôi, không phải nốt này. <0>{}</0> Hãy đọc nốt nhạc được làm nổi bật trên khuông nhạc, hoặc bấm theo phím đang phát sáng ▼
+e2583|<0>Từ từ thôi bạn nhé, không có đếm ngược thời gian đâu.</0>
+e2584|👉 Hãy chơi nốt {}{}: phím đang phát sáng ▼{}
+e2585|👉 Hãy đọc nốt nhạc được làm nổi bật trên khuông nhạc{}, hoặc bấm theo phím đang phát sáng ▼{}
+e2586|· đó là nốt <0>Đô giữa</0>
+e2587|🎵 Bạn đã chơi nốt {} · {}{}
+e2588|👆 Chạm vào một phím để nghe âm thanh. Mẹo: nốt <0>Đô</0> là phím trắng nằm ngay bên trái nhóm <1>2 phím đen</1>.
+e2589|Xoay điện thoại của bạn
+e2590|Bàn phím sẽ lớn hơn và dễ chơi hơn.
+e2591|Giữ màn hình dọc
+e2592|Không nhắc lại nữa
+e2593|👍 Tuyệt vời, rộng hơn thế này rồi!
+e2594|Nốt đen có chấm dôi là gì?
+e2595|Làm sao tìm nốt Đô trên đàn piano?
+e2596|Khóa Son hay khóa Fa: khác nhau thế nào?
+e2597|Mẹo đọc nốt nhạc nhanh hơn?
+e2598|Hỏi Mélo một câu
+e2599|{}<0>Hỏi Mélo</0>
+e2600|Hỏi Mélo
+e2601|<0>Giáo viên âm nhạc của bạn · trí tuệ nhân tạo</0>
+e2602|Hãy hỏi mình mọi thắc mắc về âm nhạc: nốt nhạc, tiết tấu, piano, nhà soạn nhạc… Mình sẽ giải thích thật đơn giản và kèm ví dụ cho bạn. 🎵
+e2603|Dấu lặng đen là gì?
+e2604|Một <0>dấu lặng đen</0> là khoảng lặng kéo dài <1>1 phách</1>, giống như nốt đen… nhưng không hề có âm thanh! 🤫
+e2605|⭐ Mélo dành riêng cho thành viên Premium: {} câu hỏi mỗi ngày.
+e2606|Chào bạn! Mình là Mélo. Hãy hỏi mình câu hỏi về âm nhạc nhé: nhạc lý, tiết tấu, piano… 🎹
+e2607|Mélo đang viết
+e2608|Quay lại vào ngày mai để hỏi thêm nhé
+e2609|Nhập câu hỏi của bạn…
+e2610|Cuộc trò chuyện mới
+e2611|Câu hỏi của bạn
+e2612|{}Mélo là AI, có thể mắc sai sót. Đừng bao giờ cung cấp tên, địa chỉ hoặc email của bạn.{}
+e2613|🙈 Đừng bao giờ chia sẻ email hoặc số điện thoại của bạn.
+e2614|Bạn đã hỏi đủ {} câu hỏi hôm nay rồi. Quay lại vào ngày mai nhé, Mélo chờ bạn đấy! 🌙
+e2615|Mélo dành riêng cho thành viên Premium.
+e2616|Mélo đang chuẩn bị… Quay lại sau một chút nhé.
+e2617|Mélo chưa trả lời được. Hãy thử lại sau giây lát (câu hỏi của bạn chưa bị tính lượt).
+e2618|Không có kết nối. Kiểm tra mạng Internet của bạn và thử lại.
+e2621|<0>Đang tải Google…</0>
+e2622|Bằng cách tiếp tục, bạn đồng ý với
+e2623|<0>hoặc dùng địa chỉ email của bạn</0>
+e2624|Hiện không thể đăng nhập bằng {}.
+e2625|Đăng nhập bằng Google hiện không khả dụng. Hãy dùng địa chỉ email của bạn.
+e2626|Hãy đợi xác thực chống robot hoàn tất, rồi thử lại với Google.
+e2627|Không thể đăng nhập bằng Google. Hãy thử lại, hoặc dùng địa chỉ email của bạn.
+e2628|🪙 Bạn đã nhận tối đa số xu cho hôm nay. Tiếp tục luyện tập nhé: XP và tiến độ vẫn được tính, còn xu sẽ trở lại vào ngày mai!
+e2632|📶 Cần có kết nối để mua hàng.
+e2633|Bạn đã có vật phẩm này: nó đã nằm trong bộ sưu tập của bạn.
+e2634|Không thể mua lúc này.
+e2635|📶 Cần có kết nối để mua hàng. Hãy thử lại sau giây lát.
+e2659|vừa xong
+e2660|{} phút trước
+e2661|{} giờ trước
+e2662|{} ngày trước
+e2679|Từ 3 đến 16 ký tự.
+e2680|Chỉ dùng chữ cái không dấu, chữ số và _ (không dấu, không khoảng trắng).
+e2681|Phải có ít nhất một chữ cái.
+e2682|Không quá 4 chữ số liên tiếp.
+e2683|Dấu _ không được ở đầu, ở cuối hoặc đi liền nhau.
+e2684|Tên người dùng này không được chấp nhận. Hãy chọn tên khác.
+e2685|Đã có người dùng! Hãy thử tên khác (thêm chữ số hoặc dấu _).
+e2686|Hãy đăng nhập trước.
+e2687|Hồ sơ không tồn tại.
+e2688|Tên người dùng:
+e2689|<0>Tên người dùng của bạn</0><1>…</1>
+e2690|(hồ sơ này)
+e2691|Tự chọn tên
+e2692|Chỉnh sửa
+e2693|<0>Tên này được chọn ngẫu nhiên: bạn có thể tự chọn tên theo ý muốn.</0>
+e2694|<0>Tên người dùng của bạn{}</0> <1><2>{}</2></1> <3>
+e2695|📋 Đã chép tên người dùng: {}
+e2696|Tên người dùng của bạn: {}
+e2697|<0>Bạn có thể đổi lại tên vào ngày {}.</0>
+e2698|Bạn có thể đổi tên một lần mỗi tuần.
+e2699|Tên người dùng của bạn
+e2700|Tên này là duy nhất: không ai khác có thể dùng trùng tên với bạn. {}
+e2701|<0><1>Tên người dùng mới</1></0>
+e2702|3 đến 16 ký tự: chữ cái không dấu, chữ số và _
+e2703|Không dùng họ của bạn, địa chỉ hoặc số điện thoại
+e2704|Không dùng từ ngữ thô tục: tên không phù hợp sẽ bị thay thế
+e2705|Đây là tên người dùng hiện tại của bạn.
+e2706|✅ "{}" chưa ai dùng!
+e2707|Không khả dụng.
+e2708|Đang lưu…
+e2709|Bạn có thể đổi lại tên vào ngày {}.
+e2710|Hiện không thể thực hiện.
+e2711|🎉 Tên người dùng của bạn giờ là {}
+e2712|📶 Cần có kết nối. Hãy thử lại sau giây lát.
+e2713|Vật phẩm độc quyền:
+e2714|Nhân vật
+e2715|Phụ kiện
+e2716|Hình nền
+e2717|Hình đại diện của bạn với
+e2718|Vật phẩm độc quyền!
+e2719|Vật phẩm độc quyền!
+e2720|Dành riêng cho bạn: không ai khác có thể {}mua hoặc {} nhận được.
+e2721|Trang bị ngay
+e2722|Vật phẩm độc quyền
+e2723|Vật phẩm độc quyền
+e2724|✨ Đã trang bị! Hình đại diện mới rất hợp với bạn đấy.
+e2725|Quà tặng từ Solfito!
+e2726|Đội ngũ Solfito tặng bạn {} xu{}. Hãy dùng thật vui nhé!
+e2727|Đội ngũ Solfito tặng bạn những vật phẩm này cho hình đại diện.
+e2728|Đội ngũ Solfito tặng bạn vật phẩm này cho hình đại diện.
+e2729|Quà tặng:
+e2730|· {} xu
+e2740|Bạch kim
+e2741|Đã khởi động
+e2742|Chăm chỉ
+e2743|Chiến binh 100
+e2744|Không biết mệt mỏi
+e2745|Trụ cột Solfito
+e2746|Huyền thoại sống
+e2747|Chuẩn xác
+e2748|Đạt 10 bài hoàn hảo
+e2749|Bác sĩ phẫu thuật
+e2750|Đạt 25 bài hoàn hảo
+e2751|Người cầu toàn
+e2752|Đạt 50 bài hoàn hảo
+e2753|Hoàn hảo tuyệt đối
+e2754|Đạt 100 bài hoàn hảo
+e2755|Câu trả lời đúng!
+e2756|Trả lời đúng 100 câu
+e2757|Học sinh giỏi
+e2758|Trả lời đúng 500 câu
+e2759|Ngàn lời khen
+e2760|Trả lời đúng 1.000 câu
+e2761|Bách khoa toàn thư
+e2762|Trả lời đúng 5.000 câu
+e2763|Thiên tài âm nhạc
+e2764|Trả lời đúng 10.000 câu
+e2765|Trung thành
+e2766|Hoàn thành 10 bài luyện tập mỗi ngày
+e2767|Chăm chỉ
+e2768|Hoàn thành 50 bài luyện tập mỗi ngày
+e2769|Kiên định
+e2770|Hoàn thành 100 bài luyện tập mỗi ngày
+e2771|Hai tuần
+e2772|14 ngày liên tiếp
+e2773|Hai tháng
+e2774|60 ngày liên tiếp
+e2775|Trăm ngày
+e2776|100 ngày liên tiếp
+e2777|Tròn một năm
+e2778|365 ngày liên tiếp
+e2779|30 ngày âm nhạc
+e2780|Luyện tập 30 ngày khác nhau (trong 90 ngày gần nhất)
+e2781|60 ngày âm nhạc
+e2782|Luyện tập 60 ngày khác nhau (trong 90 ngày gần nhất)
+e2783|Vận động viên marathon
+e2784|Hoàn thành 10 chuỗi bài tập trong một ngày
+e2785|Ngày kỷ lục
+e2786|Nhận 300 XP trong một ngày
+e2787|Nhạc sĩ cuối tuần
+e2788|Luyện tập 4 ngày cuối tuần
+e2789|Cú đêm
+e2790|Hoàn thành một bài tập sau 21 giờ
+e2791|Người dậy sớm
+e2792|Hoàn thành một bài tập trước 8 giờ
+e2793|Máy đếm nhịp sống
+e2794|Vượt qua 10 cấp độ tiết tấu
+e2795|10 nốt đúng trong thử thách tính giờ
+e2796|Siêu thanh
+e2797|30 nốt đúng trong thử thách tính giờ
+e2798|Tốc độ ánh sáng
+e2799|40 nốt đúng trong thử thách tính giờ
+e2800|Tò mò
+e2801|Đọc bài học đầu tiên
+e2802|Cần cù
+e2803|Đọc 25 bài học
+e2804|Thông thái
+e2805|Đọc 50 bài học
+e2806|Kho tàng kiến thức
+e2807|Đọc 100 bài học
+e2808|Cảm âm tuyệt đối
+e2809|Vượt qua 10 cấp độ cảm âm
+e2810|Giáo sư
+e2811|Vượt qua 10 cấp độ nhạc lý
+e2812|Bộ sưu tập nhỏ
+e2813|Chơi 5 bài hát khác nhau
+e2814|Nghệ sĩ biểu diễn
+e2815|Chơi 25 bài hát khác nhau
+e2816|Thợ săn bài hát
+e2817|Có 10 bài hát trong bộ sưu tập của bạn
+e2818|Có 25 bài hát trong bộ sưu tập của bạn
+e2819|Cúp đầu tiên
+e2820|Hoàn thành một chương của hành trình
+e2821|Ba chương
+e2822|Hoàn thành hành trình
+e2823|Hoàn thành tất cả 7 chương
+e2824|Đội vương miện
+e2825|Thành thạo một chương (đạt tất cả sao)
+e2826|Ba vương miện
+e2827|Thành thạo 3 chương
+e2828|Vua nhạc lý
+e2829|Thành thạo tất cả 7 chương
+e2830|Người mở quà
+e2831|Mở 5 phần quà của phần
+e2832|Nhà khám phá
+e2833|Mở 15 phần quà của phần
+e2834|Nhà mạo hiểm
+e2835|Mở 30 phần quà của phần
+e2836|Đạt cấp độ 5
+e2837|Đạt cấp độ 15
+e2838|Đạt cấp độ 20
+e2839|Đạt cấp độ 30
+e2840|Bộ sưu tập thú
+e2841|Sở hữu 10 nhân vật
+e2842|Sở hữu 10 vật phẩm đã mua

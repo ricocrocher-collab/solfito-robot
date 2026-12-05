@@ -384,7 +384,9 @@
   "titre": "Ce petit point change tout",
   "legende": "Ce petit point change tout 👀 Tu l'avais vu ? 👇 #solfège #rythme #piano #apprendrelapiano #musique #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-04",
+   "instagram": "2026-12-04"
   },
   "verif": {
    "ok": true,
@@ -395,7 +397,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-04"
   }
  },
  {
@@ -908,7 +911,9 @@
    "FA",
    "SI"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-04"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -920,7 +925,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-04",
+  "com": {
+   "youtube": "2026-12-04"
+  }
  },
  {
   "fichier": "videos/tuto-15.mp4",
@@ -928,8 +937,14 @@
   "titre": "Sonate Pathétique de Beethoven 🎹 Ça te fait quoi ?",
   "legende": "Sonate Pathétique (Beethoven). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Sonate Pathétique — Beethoven (domaine public)"
+  "fait": {
+   "youtube": "2026-12-04"
+  },
+  "source": "Sonate Pathétique — Beethoven (domaine public)",
+  "yt_trad": "2026-12-04",
+  "com": {
+   "youtube": "2026-12-04"
+  }
  },
  {
   "fichier": "videos/v2-29.mp4",
