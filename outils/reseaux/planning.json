@@ -1018,8 +1018,14 @@
   "titre": "Prélude op. 28 n°20 de Chopin 🎹",
   "legende": "Prélude op. 28 n°20 (Chopin). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique",
   "type": "tuto",
-  "fait": {},
-  "source": "Prélude op. 28 n°20 — Chopin (domaine public)"
+  "fait": {
+   "youtube": "2026-12-06"
+  },
+  "source": "Prélude op. 28 n°20 — Chopin (domaine public)",
+  "yt_trad": "2026-12-06",
+  "com": {
+   "youtube": "2026-12-06"
+  }
  },
  {
   "fichier": "videos/v2-31.mp4",
@@ -2900,12 +2906,15 @@
   "legende": "Pourquoi « PIANO » ?\nPiano vient de « gravicembalo col piano e forte » (Cristofori, vers 1700).\n#musique #anecdote #solfito #piano #histoiredelamusique",
   "type": "anecdote",
   "fait": {
-   "youtube": "2026-11-22"
+   "youtube": "2026-11-22",
+   "facebook": "2026-12-06",
+   "instagram": "2026-12-06"
   },
   "source": "Wikipédia « Bartolomeo Cristofori », « Piano »",
   "yt_trad": "2026-11-22",
   "com": {
-   "youtube": "2026-11-22"
+   "youtube": "2026-11-22",
+   "facebook": "2026-12-06"
   }
  },
  {
