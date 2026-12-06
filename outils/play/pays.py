@@ -19,4 +19,6 @@ for t in ("production",):
     tr = ok(requests.get(f"{A}/{e}/tracks/{t}", headers=H, timeout=60), "piste")
     for r in tr.get("releases", []):
         print(t, r.get("status"), r.get("name"), "pays:", json.dumps(r.get("countryTargeting"))[:3000])
+ca = ok(requests.get(f"{A}/{e}/countryavailability/production", headers=H, timeout=60), "disponibilité")
+print("Disponibilité production :", json.dumps(ca)[:6000])
 requests.delete(f"{A}/{e}", headers=H, timeout=60)
