@@ -3043,8 +3043,11 @@
   "titre": "Haydn te fait sursauter avec un seul accord",
   "legende": "Haydn cache une surprise ?\nLa symphonie nº 94 de Haydn s'appelle « La Surprise » : un accord très fort dans un passage très doux.\n#musique #anecdote #solfito #haydn #classique",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Symphonie nº 94 (Haydn) »"
+  "fait": {
+   "youtube": "2026-12-07"
+  },
+  "source": "Wikipédia « Symphonie nº 94 (Haydn) »",
+  "yt_trad": "2026-12-07"
  },
  {
   "fichier": "videos/anecdote-014.mp4",
