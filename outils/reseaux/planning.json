@@ -425,7 +425,9 @@
   "titre": "Tout le monde dit Ré… et toi ?",
   "legende": "Tout le monde dit Ré… et toi ? 🤔 Tu avais dit quoi ? 👇 #solfège #lirelesnotes #piano #piège #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-07",
+   "instagram": "2026-12-07"
   },
   "verif": {
    "ok": true,
@@ -436,7 +438,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-07"
   }
  },
  {
@@ -1037,7 +1040,9 @@
    "SOL",
    "DO"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-07"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1049,7 +1054,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-07",
+  "com": {
+   "youtube": "2026-12-07"
+  }
  },
  {
   "fichier": "videos/v2-32.mp4",
