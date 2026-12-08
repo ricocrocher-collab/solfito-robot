@@ -1,14 +1,13 @@
 {
- "lance": "2026-12-01",
+ "lance": "2026-12-08",
  "ids": [
-  "vivaldi-roux",
-  "clair-de-lune",
-  "pour-elise",
-  "tchaikovski-canons",
-  "flute-40000",
-  "cage-639",
-  "mozart-requiem"
+  "cle-de-sol",
+  "piano-cordes",
+  "quatre-saisons",
+  "eine-kleine",
+  "beethoven-cinq",
+  "hymne-europe",
+  "bach-motif"
  ],
- "recupere": true,
- "ajoutees": 7
+ "recupere": false
 }
