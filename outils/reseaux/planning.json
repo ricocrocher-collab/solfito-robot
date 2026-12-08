@@ -448,7 +448,9 @@
   "titre": "Cette note n'a même pas de ligne… tu sais laquelle c'est ?",
   "legende": "Cette note n'a même pas de ligne… tu sais laquelle c'est ? 🎼 Dis-moi en commentaire 👇 #solfège #piano #do #apprendrelapiano #musique #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-08",
+   "instagram": "2026-12-08"
   },
   "verif": {
    "ok": true,
@@ -459,7 +461,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-08"
   }
  },
  {
@@ -1099,8 +1102,14 @@
   "titre": "Gymnopédie n°2 de Satie 🎹 Tu la connais ?",
   "legende": "Gymnopédie n°2 (Satie). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Gymnopédie n°2 — Satie (domaine public)"
+  "fait": {
+   "youtube": "2026-12-08"
+  },
+  "source": "Gymnopédie n°2 — Satie (domaine public)",
+  "yt_trad": "2026-12-08",
+  "com": {
+   "youtube": "2026-12-08"
+  }
  },
  {
   "fichier": "videos/v2-33.mp4",
