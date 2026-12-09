@@ -9,5 +9,6 @@
   "hymne-europe",
   "bach-motif"
  ],
- "recupere": false
+ "recupere": true,
+ "ajoutees": 6
 }
