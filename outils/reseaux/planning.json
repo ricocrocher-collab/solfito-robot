@@ -3082,8 +3082,11 @@
   "titre": "Satie a écrit un morceau à répéter 840 fois",
   "legende": "Un morceau à jouer 840 fois ?\n« Vexations » de Satie se répète 840 fois ; la 1re exécution complète (1963) a duré plus de 18 h.\n#musique #anecdote #solfito #satie #musiquebizarre",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Vexations » (John Cage, New York, 1963)"
+  "fait": {
+   "youtube": "2026-12-09"
+  },
+  "source": "Wikipédia « Vexations » (John Cage, New York, 1963)",
+  "yt_trad": "2026-12-09"
  },
  {
   "fichier": "videos/anecdote-015.mp4",
