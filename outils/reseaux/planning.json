@@ -472,12 +472,15 @@
   "legende": "Marche turque (Mozart). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique",
   "type": "tuto",
   "fait": {
-   "youtube": "2026-11-23"
+   "youtube": "2026-11-23",
+   "facebook": "2026-12-09",
+   "instagram": "2026-12-09"
   },
   "source": "Marche turque — Mozart (domaine public)",
   "yt_trad": "2026-11-23",
   "com": {
-   "youtube": "2026-11-23"
+   "youtube": "2026-11-23",
+   "facebook": "2026-12-09"
   }
  },
  {
@@ -1121,7 +1124,9 @@
    "½ temps",
    "3 temps"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-09"
+  },
   "verif": {
    "ok": true,
    "note": 5,
@@ -1131,7 +1136,11 @@
    "modele": "kaggle-qwen2.5-vl-3b + whisper",
    "doute": true
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-09",
+  "com": {
+   "youtube": "2026-12-09"
+  }
  },
  {
   "fichier": "videos/v2-34.mp4",
