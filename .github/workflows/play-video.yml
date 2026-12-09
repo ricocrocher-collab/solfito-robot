@@ -1,0 +1,13 @@
+name: Google Play — enlever la vidéo de toutes les fiches (à la main)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests google-auth
+      - run: python outils/play/video.py
+        env:
+          GOOGLE_PLAY_JSON: ${{ secrets.GOOGLE_PLAY_JSON }}
