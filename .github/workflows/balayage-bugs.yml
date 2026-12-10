@@ -51,7 +51,7 @@ jobs:
           { echo "## Chasse aux bugs, version ${{ steps.v.outputs.version }}"; echo; echo '### Écrans, 6 langues'; echo '```'; cat rapide.txt; echo '```'; echo '### Clics sur les boutons'; echo '```'; cat clics.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           cat rapide.txt clics.txt
           [ $a -eq 0 ] && [ $b -eq 0 ]
-      - name: Noter la version comme testée (même en cas d'erreur : un seul e-mail par version)
+      - name: "Noter la version comme testée (même en cas d erreur, un seul e-mail par version)"
         if: always() && steps.cache.outputs.cache-hit != 'true' && github.event_name != 'workflow_dispatch'
         run: mkdir -p .balayage-fait && touch .balayage-fait/ok
       - uses: actions/cache/save@v4
