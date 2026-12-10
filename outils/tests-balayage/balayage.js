@@ -18,9 +18,11 @@ function noter(m,ctx){m=String(m).slice(0,400);const k=m.split('\n')[0];const e=
   for(const [lang,mobile] of configs){
     const ctx=await b.newContext(mobile?{viewport:{width:390,height:844},isMobile:true,hasTouch:true,locale:lang}:{viewport:{width:1280,height:800},locale:lang});
     await ctx.route(/stripe|umami|plausible|googletagmanager|google-analytics|doubleclick|facebook\.net/,r=>r.abort());
+    await ctx.addInitScript(()=>{document.addEventListener('securitypolicyviolation',e=>{console.error('CSP bloque : '+e.violatedDirective+' ← '+((e.target&&e.target.outerHTML)||'').slice(0,160)+' '+(e.sourceFile||'')+':'+(e.lineNumber||''));},true);});
     const p=await ctx.newPage();let ici='?';
     p.on('pageerror',e=>noter((e.message||e)+'\n'+String(e.stack||'').split('\n').slice(1,3).join('\n'),`${lang}${mobile?'/tel':''} ${ici}`));
-    p.on('console',m=>{if(m.type()==='error'){const t=m.text();if(/GSI_LOGGER|Failed to load resource|net::ERR|status of 40[0-9]|CORS|favicon/i.test(t))return;noter('console: '+t,`${lang}${mobile?'/tel':''} ${ici}`);}});
+    p.on('console',m=>{if(m.type()==='error'){const t=m.text();if(/GSI_LOGGER|Failed to load resource|net::ERR|status of 40[0-9]|CORS|favicon/i.test(t))return;if(/inline event handler violates/.test(t))return;   /* le détail arrive par « CSP bloque » */
+      const l=m.location()||{};noter('console: '+t.slice(0,250)+(l.url?' ['+String(l.url).split('/').pop()+':'+l.lineNumber+']':''),`${lang}${mobile?'/tel':''} ${ici}`);}});
     p.on('dialog',d=>d.dismiss().catch(()=>{}));
     await p.goto(URL0+'?lang='+lang,{waitUntil:'load'});await p.waitForTimeout(2500);
     for(const v of VUES){
