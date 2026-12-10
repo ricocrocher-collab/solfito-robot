@@ -26,7 +26,7 @@ jobs:
       - name: Déjà testée ?
         id: cache
         if: github.event_name != 'workflow_dispatch'
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: .balayage-fait
           key: balayage-${{ steps.v.outputs.version }}
@@ -50,5 +50,12 @@ jobs:
           node outils/tests-balayage/balayage.js https://solfito.com/ > clics.txt 2>&1; b=$?
           { echo "## Chasse aux bugs, version ${{ steps.v.outputs.version }}"; echo; echo '### Écrans, 6 langues'; echo '```'; cat rapide.txt; echo '```'; echo '### Clics sur les boutons'; echo '```'; cat clics.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           cat rapide.txt clics.txt
-          mkdir -p .balayage-fait && touch .balayage-fait/ok
           [ $a -eq 0 ] && [ $b -eq 0 ]
+      - name: Noter la version comme testée (même en cas d'erreur : un seul e-mail par version)
+        if: always() && steps.cache.outputs.cache-hit != 'true' && github.event_name != 'workflow_dispatch'
+        run: mkdir -p .balayage-fait && touch .balayage-fait/ok
+      - uses: actions/cache/save@v4
+        if: always() && steps.cache.outputs.cache-hit != 'true' && github.event_name != 'workflow_dispatch'
+        with:
+          path: .balayage-fait
+          key: balayage-${{ steps.v.outputs.version }}
