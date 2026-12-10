@@ -1,0 +1,54 @@
+# Robot « chasseur de bugs » (v1181) : après chaque mise en ligne de solfito.com, ouvre chaque écran du VRAI site,
+# clique sur les boutons, et note les erreurs JavaScript. Une seule fois par version (cache « balayage-NNNN »).
+# S'il trouve une erreur, le robot échoue (croix rouge + e-mail de GitHub) et la liste est dans le résumé du robot.
+# Les erreurs des vrais joueurs, elles, arrivent dans l'onglet Admin « 🧯 Erreurs » du site.
+name: Chasse aux bugs (après mise en ligne)
+on:
+  workflow_run:
+    workflows: ["Mise en ligne de solfito.com"]
+    types: [completed]
+  workflow_dispatch:
+concurrency:
+  group: balayage-bugs
+  cancel-in-progress: false
+jobs:
+  balayage:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Version en ligne
+        id: v
+        run: |
+          v=$(curl -s https://solfito.com/ | grep -o 'style-[0-9]*\.css' | head -1 | grep -o '[0-9]*')
+          echo "version=${v:-inconnue}" >> "$GITHUB_OUTPUT"
+          echo "Version en ligne : ${v:-inconnue}"
+      - name: Déjà testée ?
+        id: cache
+        if: github.event_name != 'workflow_dispatch'
+        uses: actions/cache@v4
+        with:
+          path: .balayage-fait
+          key: balayage-${{ steps.v.outputs.version }}
+      - uses: actions/checkout@v4
+        if: steps.cache.outputs.cache-hit != 'true'
+      - uses: actions/setup-node@v4
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          node-version: 22
+      - name: Installer le navigateur
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          npm init -y >/dev/null
+          npm i playwright@1 >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Balayage du site
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          set +e
+          node outils/tests-balayage/balayage.js https://solfito.com/ --rapide > rapide.txt 2>&1; a=$?
+          node outils/tests-balayage/balayage.js https://solfito.com/ > clics.txt 2>&1; b=$?
+          { echo "## Chasse aux bugs, version ${{ steps.v.outputs.version }}"; echo; echo '### Écrans, 6 langues'; echo '```'; cat rapide.txt; echo '```'; echo '### Clics sur les boutons'; echo '```'; cat clics.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          cat rapide.txt clics.txt
+          mkdir -p .balayage-fait && touch .balayage-fait/ok
+          [ $a -eq 0 ] && [ $b -eq 0 ]
