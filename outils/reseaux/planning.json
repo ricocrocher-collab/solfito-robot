@@ -1181,8 +1181,14 @@
   "titre": "Gymnopédie n°3 de Satie 🎹 La plus triste ?",
   "legende": "Gymnopédie n°3 (Satie). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique",
   "type": "tuto",
-  "fait": {},
-  "source": "Gymnopédie n°3 — Satie (domaine public)"
+  "fait": {
+   "youtube": "2026-12-10"
+  },
+  "source": "Gymnopédie n°3 — Satie (domaine public)",
+  "yt_trad": "2026-12-10",
+  "com": {
+   "youtube": "2026-12-10"
+  }
  },
  {
   "fichier": "videos/v2-35.mp4",
@@ -2963,12 +2969,15 @@
   "legende": "Un piano, combien de touches ?\n52 touches blanches + 36 noires = 88 touches.\n#musique #anecdote #solfito #piano #apprendrelepiano",
   "type": "anecdote",
   "fait": {
-   "youtube": "2026-11-23"
+   "youtube": "2026-11-23",
+   "facebook": "2026-12-10",
+   "instagram": "2026-12-10"
   },
   "source": "Wikipédia « Piano » (clavier de 88 touches, standard depuis la fin du XIXe siècle)",
   "yt_trad": "2026-11-23",
   "com": {
-   "youtube": "2026-11-23"
+   "youtube": "2026-11-23",
+   "facebook": "2026-12-10"
   }
  },
  {
