@@ -3121,8 +3121,11 @@
   "titre": "« Brille, petite étoile » : le vrai compositeur ?",
   "legende": "« Brille, petite étoile » : de qui ?\nLa mélodie est une chanson française de 1761 d'auteur inconnu ; Mozart en a fait 12 variations.\n#musique #anecdote #solfito #mozart #chansonenfant",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Ah ! vous dirai-je, maman »"
+  "fait": {
+   "youtube": "2026-12-11"
+  },
+  "source": "Wikipédia « Ah ! vous dirai-je, maman »",
+  "yt_trad": "2026-12-11"
  },
  {
   "fichier": "videos/noel-1-avent.mp4",
