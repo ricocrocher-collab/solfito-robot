@@ -489,7 +489,9 @@
   "titre": "Test d'oreille",
   "legende": "Test d'oreille 🎧 Quelle note est la plus aiguë ? Mets le son et réponds en commentaire 👇 #solfège #oreille #piano #apprendrelapiano #musique #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-11",
+   "instagram": "2026-12-11"
   },
   "verif": {
    "ok": true,
@@ -507,7 +509,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-11"
   }
  },
  {
@@ -1200,7 +1203,9 @@
    "↑",
    "↑"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-11"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1215,7 +1220,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-11",
+  "com": {
+   "youtube": "2026-12-11"
+  }
  },
  {
   "fichier": "videos/v2-36.mp4",
