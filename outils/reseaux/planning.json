@@ -519,7 +519,9 @@
   "titre": "Calcul de musicien ? 3 secondes",
   "legende": "Calcul de musicien ? 3 secondes ⏱️ Tu as trouvé à temps ? 👇 #solfège #rythme #piano #apprendrelapiano #musique #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-12",
+   "instagram": "2026-12-12"
   },
   "verif": {
    "ok": true,
@@ -534,7 +536,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-12"
   }
  },
  {
@@ -1265,8 +1268,14 @@
   "titre": "Menuet de Bach 🎹 Un air vieux de 300 ans",
   "legende": "Menuet en sol mineur (Bach). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Menuet en sol mineur — Bach (domaine public)"
+  "fait": {
+   "youtube": "2026-12-12"
+  },
+  "source": "Menuet en sol mineur — Bach (domaine public)",
+  "yt_trad": "2026-12-12",
+  "com": {
+   "youtube": "2026-12-12"
+  }
  },
  {
   "fichier": "videos/v2-37.mp4",
