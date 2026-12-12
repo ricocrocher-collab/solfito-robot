@@ -20,7 +20,13 @@ jobs:
       - name: Version en ligne
         id: v
         run: |
-          v=$(curl -s https://solfito.com/ | grep -o 'style-[0-9]*\.css' | head -1 | grep -o '[0-9]*')
+          # 12 déc. : pendant une mise en ligne la page peut être vide un instant : on réessaie, puis on continue en « inconnue » (sans « || true » l'étape plantait)
+          v=""
+          for i in 1 2 3 4; do
+            v=$(curl -s --max-time 20 https://solfito.com/ | grep -o 'style-[0-9]*\.css' | head -1 | grep -o '[0-9]*' || true)
+            [ -n "$v" ] && break
+            sleep 20
+          done
           echo "version=${v:-inconnue}" >> "$GITHUB_OUTPUT"
           echo "Version en ligne : ${v:-inconnue}"
       - name: Déjà testée ?
