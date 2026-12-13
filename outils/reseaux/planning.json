@@ -547,12 +547,15 @@
   "legende": "The Entertainer (Joplin). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
   "fait": {
-   "youtube": "2026-11-24"
+   "youtube": "2026-11-24",
+   "facebook": "2026-12-13",
+   "instagram": "2026-12-13"
   },
   "source": "The Entertainer — Joplin (domaine public)",
   "yt_trad": "2026-11-24",
   "com": {
-   "youtube": "2026-11-24"
+   "youtube": "2026-11-24",
+   "facebook": "2026-12-13"
   }
  },
  {
@@ -1287,7 +1290,9 @@
    "LA",
    "DO"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-13"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1299,7 +1304,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-13",
+  "com": {
+   "youtube": "2026-12-13"
+  }
  },
  {
   "fichier": "videos/v2-38.mp4",
