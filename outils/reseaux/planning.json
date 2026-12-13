@@ -3217,8 +3217,11 @@
   "titre": "Un morceau de silence ? C'est vrai, il existe",
   "legende": "Un morceau de silence ?\n« 4′33″ » de John Cage (1952) : quatre minutes trente-trois de silence au piano.\n#musique #anecdote #solfito #johncage #musiquebizarre",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « 4′33″ » (création : David Tudor, Woodstock, 29 août 1952)"
+  "fait": {
+   "youtube": "2026-12-13"
+  },
+  "source": "Wikipédia « 4′33″ » (création : David Tudor, Woodstock, 29 août 1952)",
+  "yt_trad": "2026-12-13"
  },
  {
   "fichier": "videos/anecdote-017.mp4",
