@@ -1,14 +1,13 @@
 {
- "lance": "2026-12-08",
+ "lance": "2026-12-14",
  "ids": [
-  "cle-de-sol",
-  "piano-cordes",
-  "quatre-saisons",
   "eine-kleine",
-  "beethoven-cinq",
-  "hymne-europe",
-  "bach-motif"
+  "messie-24",
+  "vivaldi-mort",
+  "lieder-600",
+  "mozart-kochel",
+  "haydn-tete",
+  "chopin-coeur"
  ],
- "recupere": true,
- "ajoutees": 6
+ "recupere": false
 }
