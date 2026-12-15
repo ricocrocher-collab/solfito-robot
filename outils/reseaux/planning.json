@@ -3256,8 +3256,11 @@
   "titre": "La symphonie de Schubert jouée 43 ans plus tard",
   "legende": "La symphonie inachevée : créée quand ?\nL'« Inachevée » de Schubert (1822) n'est créée qu'en 1865, 37 ans après sa mort.\n#musique #anecdote #solfito #schubert #classique",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Symphonie nº 8 (Schubert) » (création Vienne, 17 décembre 1865)"
+  "fait": {
+   "youtube": "2026-12-15"
+  },
+  "source": "Wikipédia « Symphonie nº 8 (Schubert) » (création Vienne, 17 décembre 1865)",
+  "yt_trad": "2026-12-15"
  },
  {
   "fichier": "videos/anecdote-018.mp4",
