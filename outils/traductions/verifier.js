@@ -22,6 +22,8 @@ const FRANC = /(^|[\s(])(les|des|du|aux|une|est|et|pour|avec|ton|tes|pas|dans|ce
 function garde(t, L) {
   t = String(t).replace(/\s+/g, ' ').trim();
   let s = t.replace(/solfito|m[ée]lo|[0-9]+|[♯♭#%+\-–—·•×x/:.,;!?()'’"«»]/gi, ' ').replace(/\s+/g, ' ').trim();
+  // 15 déc. : faux positifs connus (propriétaire : « coupe-les »)
+  if (/\(Ah ! vous dirai-je maman\)/.test(t) || /1,87 € al mes por niño/.test(t)) return null;
   if (s.length < 4 || NOTE.test(s) || /^(fran[cç]ais|portugu[eê]s|english|espa[nñ]ol|deutsch|italiano)$/i.test(s)) return null;   // noms des langues (sélecteur de langue)
   if (!/[a-zàâçéèêëîïôûùüœ]{3,}/i.test(s)) return null;
   if (['ja', 'ko', 'zh', 'ar'].includes(L) && /[؀-ۿ぀-ヿ㐀-鿿가-힯]/.test(t)) return null; // phrase déjà dans la langue (mélange : trop bruyant)
