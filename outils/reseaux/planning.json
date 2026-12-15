@@ -564,7 +564,9 @@
   "titre": "Même place sur la portée… mais pas la même note",
   "legende": "Même place sur la portée… mais pas la même note 🤯 L’astuce pour ne plus jamais te tromper en clé de fa 👇 #solfito #solfege #piano #astucemusique",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-15",
+   "instagram": "2026-12-15"
   },
   "verif": {
    "ok": true,
@@ -581,7 +583,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-15"
   }
  },
  {
@@ -1386,7 +1389,10 @@
    "doute": true
   },
   "voix": "benjamin-26s-un-seul-coup",
-  "yt_trad": "2026-12-15"
+  "yt_trad": "2026-12-15",
+  "com": {
+   "youtube": "2026-12-15"
+  }
  },
  {
   "fichier": "videos/v2-40.mp4",
