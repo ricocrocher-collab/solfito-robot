@@ -1404,7 +1404,9 @@
    "LA",
    "RÉ"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-16"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1416,7 +1418,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-16",
+  "com": {
+   "youtube": "2026-12-16"
+  }
  },
  {
   "fichier": "videos/tuto-21.mp4",
