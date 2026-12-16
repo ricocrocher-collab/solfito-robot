@@ -646,5 +646,229 @@
   "musique": "Fam:1-4-5-1:16",
   "grille": "Fam - Si♭m - Dom - Fam, 112.5 BPM, Fa mineur, doux",
   "titre": "Test d'oreille : 3/3 ?"
+ },
+ {
+  "id": "20261215-034516-fr-r147",
+  "langue": "fr",
+  "notes": "rythme:blanche,ronde,blanchep:Do",
+  "musique": "Do:6-4-1-5:18",
+  "grille": "Lam - Fa - Do - Sol, 100.0 BPM, Do majeur, doux",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261215-034516-fr-r713",
+  "langue": "fr",
+  "notes": "rythme:ronde,noire,noirep:La♭",
+  "musique": "La♭:2-5-1-6:18",
+  "grille": "Si♭m - Mi♭ - La♭ - Fam, 100.0 BPM, La♭ majeur, pop",
+  "titre": "Rythme : 3/3 ?"
+ },
+ {
+  "id": "20261215-034516-fr-r123",
+  "langue": "fr",
+  "notes": "rythme:ronde,noire,noirep:Mi",
+  "musique": "Mim:1-4-7-3:15",
+  "grille": "Mim - Lam - Ré - Sol, 120.0 BPM, Mi mineur, pop",
+  "titre": "Combien de temps ?"
+ },
+ {
+  "id": "20261215-034516-fr-r661",
+  "langue": "fr",
+  "notes": "rythme:ronde,blanche,blanchep:La♭",
+  "musique": "La♭:1-5-6-4:17",
+  "grille": "La♭ - Mi♭ - Fam - Ré♭, 105.88 BPM, La♭ majeur, doux",
+  "titre": "Rythme : 3/3 ?"
+ },
+ {
+  "id": "20261215-034516-fr-r445",
+  "langue": "fr",
+  "notes": "rythme:blanche,ronde,blanchep:La♭",
+  "musique": "La♭m:1-7-6-7:15",
+  "grille": "La♭m - Fa# - Mi - Fa#, 120.0 BPM, La♭ mineur, lofi",
+  "titre": "Combien de temps ?"
+ },
+ {
+  "id": "20261215-034516-fr-o163",
+  "langue": "fr",
+  "notes": "oreille:7-2,0-4,0-1",
+  "musique": "Mi:1-5-6-4:17",
+  "grille": "Mi - Si - Ré♭m - La, 105.88 BPM, Mi majeur, lofi",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261215-034516-fr-r612",
+  "langue": "fr",
+  "notes": "rythme:blanche,croche,blanchep:Mi",
+  "musique": "Mim:1-6-3-7:18",
+  "grille": "Mim - Do - Sol - Ré, 100.0 BPM, Mi mineur, pop",
+  "titre": "Rythme : 3/3 ?"
+ },
+ {
+  "id": "20261215-034621-fr-o380",
+  "langue": "fr",
+  "notes": "oreille:3-10,7-10,7-6",
+  "musique": "Ré♭:4-1-5-6:17",
+  "grille": "Fa# - Ré♭ - La♭ - Si♭m, 105.88 BPM, Ré♭ majeur, doux",
+  "titre": "Test d'oreille : 3/3 ?"
+ },
+ {
+  "id": "20261215-034621-fr-r266",
+  "langue": "fr",
+  "notes": "rythme:ronde,croche,noirep:La",
+  "musique": "Lam:1-4-5-1:16",
+  "grille": "Lam - Rém - Mim - Lam, 112.5 BPM, La mineur, pop",
+  "titre": "Rythme : 3/3 ?"
+ },
+ {
+  "id": "20261215-034621-fr-r283",
+  "langue": "fr",
+  "notes": "rythme:ronde,noire,blanchep:Fa",
+  "musique": "Fam:1-7-6-7:15",
+  "grille": "Fam - Mi♭ - Ré♭ - Mi♭, 120.0 BPM, Fa mineur, lofi",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261215-034621-fr-575",
+  "langue": "fr",
+  "notes": "sol:7,1,12",
+  "musique": "Fa:1-6-4-5:17",
+  "grille": "Fa - Rém - Si♭ - Do, 105.88 BPM, Fa majeur, lofi",
+  "titre": "3 notes. Tu tiens ?"
+ },
+ {
+  "id": "20261215-034621-fr-o410",
+  "langue": "fr",
+  "notes": "oreille:1-7,9-6,6-7",
+  "musique": "La:1-3-4-5:16",
+  "grille": "La - Ré♭m - Ré - Mi, 112.5 BPM, La majeur, lofi",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261215-034621-fr-r627",
+  "langue": "fr",
+  "notes": "rythme:ronde,blanche,blanchep:Fa",
+  "musique": "Fa:2-5-1-6:15",
+  "grille": "Solm - Do - Fa - Rém, 120.0 BPM, Fa majeur, doux",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261215-034621-fr-215",
+  "langue": "fr",
+  "notes": "fa:8,7,-2",
+  "musique": "Ré♭:6-4-1-5:18",
+  "grille": "Si♭m - Fa# - Ré♭ - La♭, 100.0 BPM, Ré♭ majeur, doux",
+  "titre": "Clé de FA : 3/3 ?"
+ },
+ {
+  "id": "20261215-034509-fr-445",
+  "langue": "fr",
+  "notes": "sol:8,6,-3",
+  "musique": "Fa#:1-5-6-4:16",
+  "grille": "Fa# - Ré♭ - Mi♭m - Si, 112.5 BPM, Fa# majeur, lofi",
+  "titre": "Personne n'a 3/3"
+ },
+ {
+  "id": "20261215-034509-fr-643",
+  "langue": "fr",
+  "notes": "sol:6,1,-4",
+  "musique": "Fa#:4-5-3-6:16",
+  "grille": "Si - Ré♭ - Si♭m - Mi♭m, 112.5 BPM, Fa# majeur, lofi",
+  "titre": "Tu sais lire ÇA ?"
+ },
+ {
+  "id": "20261215-034509-fr-r258",
+  "langue": "fr",
+  "notes": "rythme:ronde,noire,noirep:Fa#",
+  "musique": "Fa#m:1-4-7-3:18",
+  "grille": "Fa#m - Sim - Mi - La, 100.0 BPM, Fa# mineur, doux",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261215-034509-fr-r552",
+  "langue": "fr",
+  "notes": "rythme:blanche,noire,blanchep:Ré",
+  "musique": "Ré:2-5-1-6:17",
+  "grille": "Mim - La - Ré - Sim, 105.88 BPM, Ré majeur, doux",
+  "titre": "Rythme : 3/3 ?"
+ },
+ {
+  "id": "20261215-034509-fr-o351",
+  "langue": "fr",
+  "notes": "oreille:2-9,7-4,5-4",
+  "musique": "Ré:1-6-4-5:17",
+  "grille": "Ré - Sim - Sol - La, 105.88 BPM, Ré majeur, pop",
+  "titre": "Test d'oreille : 3/3 ?"
+ },
+ {
+  "id": "20261215-034509-fr-o493",
+  "langue": "fr",
+  "notes": "oreille:6-0,6-9,3-2",
+  "musique": "Ré:6-4-1-5:17",
+  "grille": "Sim - Sol - Ré - La, 105.88 BPM, Ré majeur, lofi",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261215-034509-fr-o986",
+  "langue": "fr",
+  "notes": "oreille:3-9,5-2,3-2",
+  "musique": "Si♭m:1-7-6-7:15",
+  "grille": "Si♭m - La♭ - Fa# - La♭, 120.0 BPM, Si♭ mineur, pop",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261215-034546-fr-r614",
+  "langue": "fr",
+  "notes": "rythme:blanche,croche,noirep:Sol",
+  "musique": "Sol:2-5-1-6:16",
+  "grille": "Lam - Ré - Sol - Mim, 112.5 BPM, Sol majeur, pop",
+  "titre": "Combien de temps ?"
+ },
+ {
+  "id": "20261215-034546-fr-o938",
+  "langue": "fr",
+  "notes": "oreille:5-10,7-3,1-0",
+  "musique": "Sim:6-7-1-1:17",
+  "grille": "Sol - La - Sim - Sim, 105.88 BPM, Si mineur, doux",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261215-034546-fr-r756",
+  "langue": "fr",
+  "notes": "rythme:blanche,croche,noirep:Si",
+  "musique": "Sim:1-4-5-1:17",
+  "grille": "Sim - Mim - Fa#m - Sim, 105.88 BPM, Si mineur, pop",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261215-034546-fr-o185",
+  "langue": "fr",
+  "notes": "oreille:8-3,3-6,2-1",
+  "musique": "Mi♭:1-5-6-4:15",
+  "grille": "Mi♭ - Si♭ - Dom - La♭, 120.0 BPM, Mi♭ majeur, lofi",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261215-034546-fr-o383",
+  "langue": "fr",
+  "notes": "oreille:2-8,5-2,1-2",
+  "musique": "Mi♭m:6-7-1-1:15",
+  "grille": "Si - Ré♭ - Mi♭m - Mi♭m, 120.0 BPM, Mi♭ mineur, doux",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261215-034546-fr-o956",
+  "langue": "fr",
+  "notes": "oreille:6-1,4-7,2-1",
+  "musique": "Si:6-4-1-5:18",
+  "grille": "La♭m - Mi - Si - Fa#, 100.0 BPM, Si majeur, lofi",
+  "titre": "Ça monte ou ça descend ?"
+ },
+ {
+  "id": "20261215-034546-fr-o867",
+  "langue": "fr",
+  "notes": "oreille:6-0,1-5,9-8",
+  "musique": "Mi♭m:1-6-3-7:17",
+  "grille": "Mi♭m - Si - Fa# - Ré♭, 105.88 BPM, Mi♭ mineur, pop",
+  "titre": "Ça monte ou ça descend ?"
  }
 ]

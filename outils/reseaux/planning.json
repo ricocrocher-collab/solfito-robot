@@ -3489,5 +3489,369 @@
   "type": "tuto",
   "fait": {},
   "source": "Rumores de la Caleta — Albéniz (domaine public)"
+ },
+ {
+  "fichier": "videos/049.mp4",
+  "date": "2026-12-27",
+  "titre": "Monte ou descend ? Écoute",
+  "legende": "Monte ou descend ? Écoute 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↓",
+   "↑",
+   "↑"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034516-fr-o163"
+ },
+ {
+  "fichier": "videos/050.mp4",
+  "date": "2026-12-27",
+  "titre": "Combien de temps ?",
+  "legende": "Combien de temps ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "4 temps",
+   "1 temps",
+   "1 temps ½"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034516-fr-r123"
+ },
+ {
+  "fichier": "videos/051.mp4",
+  "date": "2026-12-28",
+  "titre": "Ça dure combien ?",
+  "legende": "Ça dure combien ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "2 temps",
+   "4 temps",
+   "3 temps"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034516-fr-r147"
+ },
+ {
+  "fichier": "videos/052.mp4",
+  "date": "2026-12-28",
+  "titre": "Combien de temps ?",
+  "legende": "Combien de temps ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "2 temps",
+   "4 temps",
+   "3 temps"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034516-fr-r445"
+ },
+ {
+  "fichier": "videos/053.mp4",
+  "date": "2026-12-29",
+  "titre": "Rythme : 3/3 ?",
+  "legende": "Rythme : 3/3 ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "2 temps",
+   "½ temps",
+   "3 temps"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034516-fr-r612"
+ },
+ {
+  "fichier": "videos/054.mp4",
+  "date": "2026-12-29",
+  "titre": "Rythme : 3/3 ?",
+  "legende": "Rythme : 3/3 ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "4 temps",
+   "2 temps",
+   "3 temps"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034516-fr-r661"
+ },
+ {
+  "fichier": "videos/055.mp4",
+  "date": "2026-12-30",
+  "titre": "Rythme : 3/3 ?",
+  "legende": "Rythme : 3/3 ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "4 temps",
+   "1 temps",
+   "1 temps ½"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034516-fr-r713"
+ },
+ {
+  "fichier": "videos/056.mp4",
+  "date": "2026-12-30",
+  "titre": "Clé de FA : 3/3 ?",
+  "legende": "Clé de FA : 3/3 ? 🎼 Ton score sur 3 en commentaire 👇 #solfège #piano #apprendrelapiano #clédefa #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "LA",
+   "SOL",
+   "MI"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034621-fr-215"
+ },
+ {
+  "fichier": "videos/057.mp4",
+  "date": "2026-12-31",
+  "titre": "3 notes. Tu tiens ?",
+  "legende": "3 notes. Tu tiens ? 🎼 Ton score sur 3 en commentaire 👇 #solfège #piano #apprendrelapiano #clédesol #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "MI",
+   "FA",
+   "DO"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034621-fr-575"
+ },
+ {
+  "fichier": "videos/058.mp4",
+  "date": "2026-12-31",
+  "titre": "Test d'oreille : 3/3 ?",
+  "legende": "Test d'oreille : 3/3 ? 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↑",
+   "↑",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034621-fr-o380"
+ },
+ {
+  "fichier": "videos/059.mp4",
+  "date": "2027-01-01",
+  "titre": "Monte ou descend ? Écoute",
+  "legende": "Monte ou descend ? Écoute 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↑",
+   "↓",
+   "↑"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034621-fr-o410"
+ },
+ {
+  "fichier": "videos/060.mp4",
+  "date": "2027-01-01",
+  "titre": "Rythme : 3/3 ?",
+  "legende": "Rythme : 3/3 ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "4 temps",
+   "½ temps",
+   "1 temps ½"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034621-fr-r266"
+ },
+ {
+  "fichier": "videos/061.mp4",
+  "date": "2027-01-02",
+  "titre": "Ça dure combien ?",
+  "legende": "Ça dure combien ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "4 temps",
+   "1 temps",
+   "3 temps"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034621-fr-r283"
+ },
+ {
+  "fichier": "videos/062.mp4",
+  "date": "2027-01-02",
+  "titre": "Ça dure combien ?",
+  "legende": "Ça dure combien ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "4 temps",
+   "2 temps",
+   "3 temps"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034621-fr-r627"
+ },
+ {
+  "fichier": "videos/063.mp4",
+  "date": "2027-01-03",
+  "titre": "Personne n'a 3/3",
+  "legende": "Personne n'a 3/3 🎼 Ton score sur 3 en commentaire 👇 #solfège #piano #apprendrelapiano #clédesol #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "FA",
+   "RÉ",
+   "SI"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034509-fr-445"
+ },
+ {
+  "fichier": "videos/064.mp4",
+  "date": "2027-01-03",
+  "titre": "Tu sais lire ÇA ?",
+  "legende": "Tu sais lire ÇA ? 🎼 Ton score sur 3 en commentaire 👇 #solfège #piano #apprendrelapiano #clédesol #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "RÉ",
+   "FA",
+   "LA"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034509-fr-643"
+ },
+ {
+  "fichier": "videos/065.mp4",
+  "date": "2027-01-04",
+  "titre": "Test d'oreille : 3/3 ?",
+  "legende": "Test d'oreille : 3/3 ? 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↑",
+   "↓",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034509-fr-o351"
+ },
+ {
+  "fichier": "videos/066.mp4",
+  "date": "2027-01-04",
+  "titre": "Monte ou descend ? Écoute",
+  "legende": "Monte ou descend ? Écoute 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↓",
+   "↑",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034509-fr-o493"
+ },
+ {
+  "fichier": "videos/067.mp4",
+  "date": "2027-01-05",
+  "titre": "Monte ou descend ? Écoute",
+  "legende": "Monte ou descend ? Écoute 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↑",
+   "↓",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034509-fr-o986"
+ },
+ {
+  "fichier": "videos/068.mp4",
+  "date": "2027-01-05",
+  "titre": "Ça dure combien ?",
+  "legende": "Ça dure combien ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "4 temps",
+   "1 temps",
+   "1 temps ½"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034509-fr-r258"
+ },
+ {
+  "fichier": "videos/069.mp4",
+  "date": "2027-01-06",
+  "titre": "Rythme : 3/3 ?",
+  "legende": "Rythme : 3/3 ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "2 temps",
+   "1 temps",
+   "3 temps"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034509-fr-r552"
+ },
+ {
+  "fichier": "videos/070.mp4",
+  "date": "2027-01-06",
+  "titre": "Monte ou descend ? Écoute",
+  "legende": "Monte ou descend ? Écoute 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↓",
+   "↑",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034546-fr-o185"
+ },
+ {
+  "fichier": "videos/071.mp4",
+  "date": "2027-01-07",
+  "titre": "Monte ou descend ? Écoute",
+  "legende": "Monte ou descend ? Écoute 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↑",
+   "↓",
+   "↑"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034546-fr-o383"
+ },
+ {
+  "fichier": "videos/072.mp4",
+  "date": "2027-01-07",
+  "titre": "Ça monte ou ça descend ?",
+  "legende": "Ça monte ou ça descend ? 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↓",
+   "↑",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034546-fr-o867"
+ },
+ {
+  "fichier": "videos/073.mp4",
+  "date": "2027-01-08",
+  "titre": "Monte ou descend ? Écoute",
+  "legende": "Monte ou descend ? Écoute 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↑",
+   "↓",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034546-fr-o938"
+ },
+ {
+  "fichier": "videos/074.mp4",
+  "date": "2027-01-08",
+  "titre": "Ça monte ou ça descend ?",
+  "legende": "Ça monte ou ça descend ? 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "↓",
+   "↑",
+   "↓"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034546-fr-o956"
+ },
+ {
+  "fichier": "videos/075.mp4",
+  "date": "2027-01-09",
+  "titre": "Combien de temps ?",
+  "legende": "Combien de temps ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "2 temps",
+   "½ temps",
+   "1 temps ½"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034546-fr-r614"
+ },
+ {
+  "fichier": "videos/076.mp4",
+  "date": "2027-01-09",
+  "titre": "Ça dure combien ?",
+  "legende": "Ça dure combien ? 🎼 Ton score sur 3 en commentaire 👇 #rythme #solfège #piano #apprendrelapiano #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
+  "attendu": [
+   "2 temps",
+   "½ temps",
+   "1 temps ½"
+  ],
+  "fait": {},
+  "source": "usine-auto 20261215-034546-fr-r756"
  }
 ]
