@@ -593,7 +593,9 @@
   "titre": "Fa♯, Si♭… et la 3e est un vrai piège",
   "legende": "Fa♯, Si♭… et la 3e est un vrai piège 😈 (oui, ça existe vraiment) Combien sur 3 ? #solfege #dieses #solfito #theoriemusicale",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-16",
+   "instagram": "2026-12-16"
   },
   "verif": {
    "ok": true,
@@ -611,7 +613,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-16"
   }
  },
  {
@@ -1430,8 +1433,14 @@
   "titre": "Ave Maria de Schubert 🎹 Tu connais cet air ?",
   "legende": "Ave Maria (Schubert). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Ave Maria — Schubert (domaine public)"
+  "fait": {
+   "youtube": "2026-12-16"
+  },
+  "source": "Ave Maria — Schubert (domaine public)",
+  "yt_trad": "2026-12-16",
+  "com": {
+   "youtube": "2026-12-16"
+  }
  },
  {
   "fichier": "videos/v2-41.mp4",
