@@ -3295,8 +3295,11 @@
   "titre": "Le métronome existe depuis quand ? Beethoven l'a adopté",
   "legende": "Le métronome, c'est de quand ?\nLe métronome est breveté par Mälzel en 1815 ; Beethoven l'utilise dès 1817.\n#musique #anecdote #solfito #metronome #tempo",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Métronome » (brevet de Mälzel, 1815 ; Beethoven, 1817)"
+  "fait": {
+   "youtube": "2026-12-17"
+  },
+  "source": "Wikipédia « Métronome » (brevet de Mälzel, 1815 ; Beethoven, 1817)",
+  "yt_trad": "2026-12-17"
  },
  {
   "fichier": "videos/anecdote-019.mp4",
