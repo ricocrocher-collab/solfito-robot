@@ -27,7 +27,9 @@ function noter(m,ctx){m=String(m).slice(0,400);const k=m.split('\n')[0];const e=
     await p.goto(URL0+'?lang='+lang,{waitUntil:'load'});await p.waitForTimeout(2500);
     for(const v of VUES){
       ici=v;
-      try{await p.evaluate(v=>{if(typeof showView==='function')showView(v);},v);await p.waitForTimeout(700);}catch(e){noter('showView '+v+' : '+e.message,`${lang} ${v}`);continue;}
+      /* 17 déc. 2026 : « Execution context was destroyed » = la page s'est rechargée (nouvelle version qui arrive pendant le test) : on réessaie une fois au lieu de crier au bug (faux échecs + e-mails) */
+      let okv=false;for(let essai=0;essai<2&&!okv;essai++){try{await p.evaluate(v=>{if(typeof showView==='function')showView(v);},v);await p.waitForTimeout(700);okv=true;}catch(e){if(essai===0&&/context was destroyed|navigation/i.test(e.message)){await p.waitForLoadState('load').catch(()=>{});await p.waitForTimeout(2500);continue;}noter('showView '+v+' : '+e.message,`${lang} ${v}`);break;}}
+      if(!okv)continue;
       if(RAPIDE)continue;
       for(let i=0;i<14;i++){
         const n=await p.evaluate(({i,EV})=>{
