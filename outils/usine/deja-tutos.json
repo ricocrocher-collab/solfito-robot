@@ -150,20 +150,48 @@
   "898": {
    "jusqu_a": 25.992,
    "nb": 1
+  },
+  "471": {
+   "jusqu_a": 25.699,
+   "nb": 1
+  },
+  "743": {
+   "jusqu_a": 25.634,
+   "nb": 1
+  },
+  "1622": {
+   "jusqu_a": 25.888,
+   "nb": 1
+  },
+  "489": {
+   "jusqu_a": 18.462,
+   "nb": 1
+  },
+  "1014": {
+   "jusqu_a": 25.888,
+   "nb": 1
+  },
+  "352": {
+   "jusqu_a": 25.888,
+   "nb": 1
+  },
+  "1899": {
+   "jusqu_a": 23.3,
+   "nb": 1
   }
  },
  "defis": [
-  "Tu oses essayer ça ?",
-  "Joue ça en 20 secondes",
-  "Le plus beau morceau ?",
-  "Facile ou difficile ?",
-  "Tu sais lire ça ? 🎹",
-  "Tu sais lire ça ?",
-  "Ça te donne des frissons ?",
   "Tu connais cet air ?",
   "Tu l'as déjà joué ?",
   "Tu connais ce morceau ?",
   "Tu oses essayer ça ?",
-  "Prêt pour un moment doux ?"
+  "Prêt pour un moment doux ?",
+  "Tu y arriverais ?",
+  "Tu sais lire ça ? 🎹",
+  "Quel morceau est-ce ?",
+  "Ça t'apaise aussi ?",
+  "Tu connais cet air ?",
+  "Tu sais jouer ça ?",
+  "Tu connais ce morceau ?"
  ]
 }
