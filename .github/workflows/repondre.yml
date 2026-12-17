@@ -17,10 +17,12 @@ jobs:
       - uses: actions/cache@v4
         with: {path: ~/.ollama/models, key: ollama-qwen2.5-7b}
       - name: IA gratuite de secours (Ollama + Qwen 2.5 7B, seulement sans GEMINI_API_KEY)
+        continue-on-error: true   # 17 déc. : panne passagère d'ollama.com = ne plus faire planter tout le robot (repondre.py gère l'IA absente)
         run: |
-          curl -fsSL https://ollama.com/install.sh | sh >/dev/null 2>&1
+          for i in 1 2 3; do curl -fsSL https://ollama.com/install.sh | sh >/dev/null 2>&1 && break; sleep $((i*10)); done
           (ollama serve >/dev/null 2>&1 &) ; sleep 5
-          ollama pull qwen2.5:7b >/dev/null 2>&1 && echo "IA prête"
+          for i in 1 2 3; do ollama pull qwen2.5:7b >/dev/null 2>&1 && echo "IA prête" && break; sleep $((i*10)); done
+          true
       - run: python outils/reseaux/repondre.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
