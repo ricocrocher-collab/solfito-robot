@@ -1517,8 +1517,14 @@
   "titre": "Berceuse de Schubert 🎹 Pour s'endormir",
   "legende": "Berceuse (Schubert). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique",
   "type": "tuto",
-  "fait": {},
-  "source": "Berceuse — Schubert (domaine public)"
+  "fait": {
+   "youtube": "2026-12-18"
+  },
+  "source": "Berceuse — Schubert (domaine public)",
+  "yt_trad": "2026-12-18",
+  "com": {
+   "youtube": "2026-12-18"
+  }
  },
  {
   "fichier": "videos/v2-43.mp4",
@@ -3089,12 +3095,15 @@
   "legende": "Beethoven sourd, il compose ?\nLa 9e symphonie (1824) a été créée alors que Beethoven était presque totalement sourd.\n#musique #anecdote #solfito #beethoven #classique",
   "type": "anecdote",
   "fait": {
-   "youtube": "2026-11-25"
+   "youtube": "2026-11-25",
+   "facebook": "2026-12-18",
+   "instagram": "2026-12-18"
   },
   "source": "Wikipédia « Symphonie nº 9 (Beethoven) », « Ludwig van Beethoven »",
   "yt_trad": "2026-11-25",
   "com": {
-   "youtube": "2026-11-25"
+   "youtube": "2026-11-25",
+   "facebook": "2026-12-18"
   }
  },
  {
