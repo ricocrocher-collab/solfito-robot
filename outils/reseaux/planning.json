@@ -641,7 +641,9 @@
   "titre": "Toi aussi tu bloques toujours au même endroit ?",
   "legende": "Toi aussi tu bloques toujours au même endroit ? 😅🎹Dis-moi en commentaire la chanson qui te fait ça 👇 #piano #apprendrelepiano #solfège #pianodebutant #musique #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-19",
+   "instagram": "2026-12-19"
   },
   "verif": {
    "ok": true,
@@ -656,7 +658,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-19"
   }
  },
  {
@@ -1536,7 +1539,9 @@
    "MI",
    "DO"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-19"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1551,7 +1556,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-19",
+  "com": {
+   "youtube": "2026-12-19"
+  }
  },
  {
   "fichier": "videos/v2-44.mp4",
