@@ -3334,8 +3334,11 @@
   "titre": "Qui donne le LA à tout l'orchestre ? Pas le violon",
   "legende": "Qui donne le LA à l'orchestre ?\nDans un orchestre, c'est le hautbois qui donne le la pour l'accordage.\n#musique #anecdote #solfito #orchestre #hautbois",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Accord (musique) », « Hautbois » (usage d'orchestre)"
+  "fait": {
+   "youtube": "2026-12-19"
+  },
+  "source": "Wikipédia « Accord (musique) », « Hautbois » (usage d'orchestre)",
+  "yt_trad": "2026-12-19"
  },
  {
   "fichier": "videos/anecdote-020.mp4",
