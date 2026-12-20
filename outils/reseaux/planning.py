@@ -32,7 +32,12 @@ import traductions_videos as TV
 def fichier_local(x):
     if not os.path.exists(x["fichier"]):   # dépôt solfito-robot : la vidéo est prise sur solfito.com
         import urllib.request; os.makedirs(os.path.dirname(x["fichier"]), exist_ok=True)
-        urllib.request.urlretrieve("https://solfito.com/" + x["fichier"][5:], x["fichier"])
+        # 20 déc. : solfito.com (Hostinger) est parfois injoignable une minute → 4 essais espacés (10 s, 30 s, 60 s) avant d'abandonner
+        for essai, pause in enumerate([10, 30, 60, None]):
+            try: urllib.request.urlretrieve("https://solfito.com/" + x["fichier"][5:], x["fichier"]); break
+            except Exception as ex:
+                if pause is None: raise
+                print(f"   téléchargement raté ({ex}), nouvel essai dans {pause} s"); import time; time.sleep(pause)
 ok, rien = True, True
 for res in RESEAUX:
     deja = sum(1 for v in plan if v.get("fait", {}).get(res) == auj)
