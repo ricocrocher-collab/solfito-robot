@@ -1601,8 +1601,11 @@
   "titre": "Valse de Brahms 🎹 Tu la reconnais ?",
   "legende": "Valse op. 39 n°15 (Brahms). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Valse op. 39 n°15 — Brahms (domaine public)"
+  "fait": {
+   "youtube": "2026-12-20"
+  },
+  "source": "Valse op. 39 n°15 — Brahms (domaine public)",
+  "yt_trad": "2026-12-20"
  },
  {
   "fichier": "videos/v2-45.mp4",
