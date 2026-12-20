@@ -29,6 +29,10 @@ def arrondi(v, cur):
     if v >= 1000: return float(round(v, -1 if v < 10000 else -2))
     if v >= 100 or cur in ("JPY", "KRW", "IDR", "VND", "CLP", "COP", "PYG", "HUF", "UGX", "TZS", "KZT", "MNT", "LAK", "KHR", "MMK", "UZS", "NGN", "PKR", "LKR", "INR"): return float(max(1, round(v)))
     return max(0.99, math.floor(v) + 0.99 if v - math.floor(v) > 0.5 else math.floor(v) - 0.01) if v > 1 else round(v, 2)
+# 20 déc. : la conversion de Google est « gonflée » (Pologne, Portugal… ~93 % du prix France après x0,75) :
+# on part du plus bas entre la conversion Google et le vrai taux de change (open.er-api.com, taux du jour).
+try: TAUX = requests.get("https://open.er-api.com/v6/latest/EUR", timeout=30).json()["rates"]
+except Exception as ex: TAUX = {}; print("taux de change indisponibles, conversion Google seule :", ex)
 subs = ok(requests.get(f"{B}/subscriptions", headers=H, timeout=60), "liste").get("subscriptions", [])
 print(f"{len(subs)} abonnement(s)")
 if MODE == "liste":   # tous les prix actuels, en JSON (pour recopier les mêmes prix sur le site / Stripe)
@@ -49,7 +53,9 @@ for s in subs:
             cur = r["price"]["currencyCode"]; avant = money(r["price"].get("units"), r["price"].get("nanos"))
             cp = conv[cc]["price"]
             if cp["currencyCode"] != cur: print(f"   {cc} : monnaie différente ({cur} / {cp['currencyCode']}), ignoré"); continue
-            cible = arrondi(money(cp.get("units"), cp.get("nanos")) * COEF[cc], cur)
+            base = money(cp.get("units"), cp.get("nanos"))
+            if cur in TAUX: base = min(base, e * TAUX[cur])
+            cible = arrondi(base * COEF[cc], cur)
             if cible >= avant * 0.97: continue   # jamais de hausse, pas de micro-changement
             print(f"   {cc} : {avant:g} -> {cible:g} {cur} (x{COEF[cc]})")
             r["price"] = mk(cur, cible); chg = True
