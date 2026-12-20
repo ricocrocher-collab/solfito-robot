@@ -1572,7 +1572,9 @@
    "↑",
    "↓"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-20"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1587,7 +1589,8 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-20"
  },
  {
   "fichier": "videos/tuto-23.mp4",
