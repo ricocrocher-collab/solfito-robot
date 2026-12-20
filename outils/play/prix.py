@@ -15,8 +15,8 @@ cr = service_account.Credentials.from_service_account_info(json.loads(os.environ
 H = {"Authorization": "Bearer " + cr.token}
 B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
 # Coefficients (1 = prix de la France converti). 0,4 : pays à faible revenu ; 0,55 : revenu intermédiaire ; 0,75 : Europe de l'Est / sud.
-C40 = "IN ID PK BD EG NG KE GH VN PH LK NP MA DZ TN UA ET TZ UG CM CI SN BO PY NI HN GT SV MM KH LA UZ KZ KG TJ GE AM AZ MN JO IQ".split()
-C55 = "BR MX CO AR PE CL EC TR ZA TH MY RS BA MK AL ME MD BY DO CR PA JM UY VE SA OM".split()
+C40 = "IN ID PK BD EG NG KE GH VN PH LK NP MA DZ TN UA ET TZ UG CM CI SN BO PY NI HN GT SV MM KH LA UZ KZ KG TJ GE AM AZ MN JO IQ AO BF BJ CD CF CG CV DJ ER GM GN GW HT KM LR ML MZ NE RW SL SO TD TG YE ZM ZW SB VU PG LB TM FM MG SD".split()
+C55 = "BR MX CO AR PE CL EC TR ZA TH MY RS BA MK AL ME MD BY DO CR PA JM UY VE SA OM GA BW NA MU FJ BZ SR LY MV DM GD LC TO WS".split()
 C75 = "PL HU RO BG HR CZ SK SI LT LV EE PT GR CY MT TW KR".split()
 COEF = {**{c: .4 for c in C40}, **{c: .55 for c in C55}, **{c: .75 for c in C75}}
 def ok(r, quoi):
