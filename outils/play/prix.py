@@ -1,5 +1,6 @@
 """Prix Premium Google Play adaptés au niveau de vie de chaque pays (abonnements Solfito).
   python outils/play/prix.py voir        -> affiche les prix actuels (ne change rien)
+  python outils/play/prix.py liste       -> tous les prix actuels en JSON (ligne LISTE_JSON)
   python outils/play/prix.py appliquer   -> baisse les prix des pays moins riches (seulement les NOUVEAUX abonnés ;
                                             les abonnés actuels gardent leur prix, règle Google)
 Méthode : prix de la France converti par Google dans chaque monnaie (convertRegionPrices), puis multiplié par
@@ -30,6 +31,10 @@ def arrondi(v, cur):
     return max(0.99, math.floor(v) + 0.99 if v - math.floor(v) > 0.5 else math.floor(v) - 0.01) if v > 1 else round(v, 2)
 subs = ok(requests.get(f"{B}/subscriptions", headers=H, timeout=60), "liste").get("subscriptions", [])
 print(f"{len(subs)} abonnement(s)")
+if MODE == "liste":   # tous les prix actuels, en JSON (pour recopier les mêmes prix sur le site / Stripe)
+    out = {s["productId"]: {r["regionCode"]: [r["price"]["currencyCode"], money(r["price"].get("units"), r["price"].get("nanos"))]
+           for bp in s.get("basePlans", []) for r in bp.get("regionalConfigs", [])} for s in subs}
+    print("LISTE_JSON " + json.dumps(out, separators=(",", ":"))); sys.exit(0)
 for s in subs:
     pid = s["productId"]; chg = False
     for bp in s.get("basePlans", []):
