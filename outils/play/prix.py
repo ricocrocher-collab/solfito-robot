@@ -1,6 +1,7 @@
 """Prix Premium Google Play adaptés au niveau de vie de chaque pays (abonnements Solfito).
   python outils/play/prix.py voir        -> affiche les prix actuels (ne change rien)
   python outils/play/prix.py liste       -> tous les prix actuels en JSON (ligne LISTE_JSON)
+  python outils/play/prix.py "fixer CH,LI 9.90 59.90 14.90 89.90" -> prix imposés pour ces pays
   python outils/play/prix.py appliquer   -> baisse les prix des pays moins riches (seulement les NOUVEAUX abonnés ;
                                             les abonnés actuels gardent leur prix, règle Google)
 Méthode : prix de la France converti par Google dans chaque monnaie (convertRegionPrices), puis multiplié par
@@ -39,6 +40,25 @@ if MODE == "liste":   # tous les prix actuels, en JSON (pour recopier les mêmes
     out = {s["productId"]: {r["regionCode"]: [r["price"]["currencyCode"], money(r["price"].get("units"), r["price"].get("nanos"))]
            for bp in s.get("basePlans", []) for r in bp.get("regionalConfigs", [])} for s in subs}
     print("LISTE_JSON " + json.dumps(out, separators=(",", ":"))); sys.exit(0)
+if MODE.startswith("fixer"):
+    # prix imposés à la main : mode « fixer CH,LI 9.90 59.90 14.90 89.90 » (mensuel, annuel, famille mensuel, famille annuel ;
+    # monnaie du pays inchangée ; abonnés actuels gardent leur prix, règle Google)
+    _, pays, *v = MODE.split(); pays = pays.split(","); v = [float(x) for x in v]
+    VOULU = dict(zip(["solfito_mensuel", "solfito_annuel", "solfito_famille_mensuel", "solfito_famille_annuel"], v))
+    for s in subs:
+        pid = s["productId"]
+        if pid not in VOULU: continue
+        for bp in s.get("basePlans", []):
+            for r in bp.get("regionalConfigs", []):
+                if r["regionCode"] in pays:
+                    cur = r["price"]["currencyCode"]; print(f"   {pid} {r['regionCode']} : {money(r['price'].get('units'), r['price'].get('nanos')):g} -> {VOULU[pid]:g} {cur}")
+                    r["price"] = mk(cur, VOULU[pid])
+        for ver in ["2026/01", "2025/07", "2025/03", "2025/01"]:
+            r = requests.patch(f"{B}/subscriptions/{pid}", headers=H, params={"updateMask": "basePlans", "regionsVersion.version": ver, "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}, json=s, timeout=120)
+            if r.status_code < 300: print(f"  -> {pid} mis à jour"); break
+            if "version" in r.text.lower(): continue
+            ok(r, f"mise à jour {pid}")
+    sys.exit(0)
 for s in subs:
     pid = s["productId"]; chg = False
     for bp in s.get("basePlans", []):
