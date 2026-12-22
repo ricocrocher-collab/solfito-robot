@@ -1682,8 +1682,14 @@
   "titre": "Fantaisie-Impromptu de Chopin 🎹 Impossible à jouer ?",
   "legende": "Fantaisie-Impromptu (Chopin). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique",
   "type": "tuto",
-  "fait": {},
-  "source": "Fantaisie-Impromptu — Chopin (domaine public)"
+  "fait": {
+   "youtube": "2026-12-22"
+  },
+  "source": "Fantaisie-Impromptu — Chopin (domaine public)",
+  "yt_trad": "2026-12-22",
+  "com": {
+   "youtube": "2026-12-22"
+  }
  },
  {
   "fichier": "videos/v2-47.mp4",
@@ -3152,12 +3158,15 @@
   "legende": "Un Stradivarius, ça vaut combien ?\nEn 2011, le Stradivarius « Lady Blunt » est parti à près de 10 millions de livres.\n#musique #anecdote #solfito #violon #stradivarius",
   "type": "anecdote",
   "fait": {
-   "youtube": "2026-11-26"
+   "youtube": "2026-11-26",
+   "facebook": "2026-12-22",
+   "instagram": "2026-12-22"
   },
   "source": "Tarisio, vente du 20 juin 2011 (Lady Blunt, 1721, 9,8 M£) ; Wikipédia « Antonio Stradivari »",
   "yt_trad": "2026-11-26",
   "com": {
-   "youtube": "2026-11-26"
+   "youtube": "2026-11-26",
+   "facebook": "2026-12-22"
   }
  },
  {
