@@ -3412,8 +3412,11 @@
   "titre": "Haendel a fait jouer un orchestre sur la Tamise",
   "legende": "Haendel joue sur un bateau ?\nEn 1717, Haendel a présenté sa « Water Music » depuis une barge sur la Tamise, pour le roi George Ier.\n#musique #anecdote #solfito #haendel #baroque",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Water Music » (Londres, 17 juillet 1717)"
+  "fait": {
+   "youtube": "2026-12-23"
+  },
+  "source": "Wikipédia « Water Music » (Londres, 17 juillet 1717)",
+  "yt_trad": "2026-12-23"
  },
  {
   "fichier": "videos/anecdote-012.mp4",
