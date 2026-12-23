@@ -715,7 +715,9 @@
   "titre": "Il a dit Si… et toi ?",
   "legende": "Il a dit Si… et toi ? 😅 Regarde bien la clé ! Ta réponse en commentaire 👇 #solfège #cledefa #piano #apprendrelapiano #musique #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-23",
+   "instagram": "2026-12-23"
   },
   "verif": {
    "ok": true,
@@ -730,7 +732,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-23"
   }
  },
  {
@@ -1701,7 +1704,9 @@
    "↓",
    "↓"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-23"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1716,7 +1721,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-23",
+  "com": {
+   "youtube": "2026-12-23"
+  }
  },
  {
   "fichier": "videos/v2-49.mp4",
