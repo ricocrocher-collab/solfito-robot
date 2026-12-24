@@ -1,0 +1,29 @@
+# Copie les vidéos de videos/ dans la Release « videos », puis vérifie que tout y est. N'efface rien dans le dépôt. Relançable sans risque.
+# Voir outils/videos/LISEZ-MOI.md.
+name: Copier les vidéos dans la Release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: videos-release, cancel-in-progress: false}
+jobs:
+  copier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: {GITHUB_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: pip install -q requests
+      - run: python outils/videos/stockage.py envoyer
+      - run: python outils/videos/stockage.py verifier
+      - name: Essai de téléchargement public (comme le fera le robot de publication)
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, "outils/videos"); import stockage
+          f = [x["fichier"] for x in json.load(open("outils/reseaux/planning.json")) if x["fichier"].startswith("videos/")][-1]
+          stockage.telecharger(f, "/tmp/essai.mp4")
+          assert stockage.sha("/tmp/essai.mp4") == stockage.sha(f), "copie différente"
+          print("OK :", f, "|", stockage.url_directe(f).split("?")[0])
+          PY

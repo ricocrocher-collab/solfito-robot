@@ -10,6 +10,14 @@ G = f"https://graph.facebook.com/{V}"
 def stop(msg, r=None):
     sys.exit(msg + (f" ({r.status_code}) : {r.text[:600]}" if r is not None else ""))
 
+def url_robot(fichier):
+    """videos/… : adresse du dépôt tant que la vidéo y est, sinon celle de la Release « videos » (outils/videos/stockage.py)."""
+    u = "https://raw.githubusercontent.com/ricocrocher-collab/solfito-robot/main/" + fichier
+    if requests.head(u, timeout=30).status_code == 200: return u
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "videos"))
+    import stockage
+    return stockage.url_directe(fichier)
+
 def main():
     tok = os.environ.get("META_PAGE_TOKEN", "").strip()
     if not tok: stop("Secret META_PAGE_TOKEN absent : le ranger dans GitHub (Settings › Secrets and variables › Actions).")
@@ -51,7 +59,7 @@ def main():
             if not ig.get("id"): raise RuntimeError("aucun compte Instagram relié à la page")
             # vidéo du site (site/…) : Instagram va la chercher lui-même sur solfito.com (l'envoi direct « resumable » échouait)
             url = os.environ.get("VIDEO_URL", "").strip() or ("https://solfito.com/" + fichier[5:] if fichier.startswith("site/")
-                  else "https://raw.githubusercontent.com/ricocrocher-collab/solfito-robot/main/" + fichier)   # vidéos de l'usine automatique
+                  else url_robot(fichier))   # vidéos de l'usine automatique
             if url:
                 r = requests.post(f"{G}/{ig['id']}/media", data={"media_type": "REELS", "video_url": url, "caption": legende,
                                                                 "share_to_feed": "true", "access_token": tok}, timeout=60)

@@ -26,6 +26,11 @@ jobs:
         run: |
           python outils/usine/anecdotes.py recuperer
           python outils/usine/anecdotes.py lancer
+      - name: Copier les nouvelles vidéos dans la Release « videos »
+        if: always()
+        continue-on-error: true
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: pip install -q requests && python outils/videos/stockage.py envoyer
       - if: always()
         run: |
           git config user.name "solfito-robot" && git config user.email "actions@users.noreply.github.com"

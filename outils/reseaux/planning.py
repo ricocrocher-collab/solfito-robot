@@ -29,12 +29,17 @@ def prete(v):
     return v["date"] <= auj and (v.get("verif") or {}).get("ok", True) is not False
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import traductions_videos as TV
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "videos"))
+import stockage
 def fichier_local(x):
-    if not os.path.exists(x["fichier"]):   # dépôt solfito-robot : la vidéo est prise sur solfito.com
+    if not os.path.exists(x["fichier"]):   # site/… : prise sur solfito.com ; videos/… : prise dans la Release « videos »
         import urllib.request; os.makedirs(os.path.dirname(x["fichier"]), exist_ok=True)
         # 20 déc. : solfito.com (Hostinger) est parfois injoignable une minute → 4 essais espacés (10 s, 30 s, 60 s) avant d'abandonner
         for essai, pause in enumerate([10, 30, 60, None]):
-            try: urllib.request.urlretrieve("https://solfito.com/" + x["fichier"][5:], x["fichier"]); break
+            try:
+                if x["fichier"].startswith("videos/"): stockage.telecharger(x["fichier"])
+                else: urllib.request.urlretrieve("https://solfito.com/" + x["fichier"][5:], x["fichier"])
+                break
             except Exception as ex:
                 if pause is None: raise
                 print(f"   téléchargement raté ({ex}), nouvel essai dans {pause} s"); import time; time.sleep(pause)

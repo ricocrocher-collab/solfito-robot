@@ -27,7 +27,7 @@ else: infos = []
 shutil.copy(deja_src, DEJA)       # même si le calcul s'arrête en route, ce qui est fait est noté
 
 os.makedirs(os.path.join(R, "videos"), exist_ok=True)
-num = max([int(m.group(1)) for f in os.listdir(os.path.join(R, "videos")) if (m := re.fullmatch(r"tuto-(\d+)\.mp4", f))] + [0])
+num = max([int(m.group(1)) for f in os.listdir(os.path.join(R, "videos")) + [os.path.basename(x["fichier"]) for x in plan] if (m := re.fullmatch(r"tuto-(\d+)\.mp4", f))] + [0])
 jour = max([datetime.date.fromisoformat(x["date"]) for x in plan if tuto(x)] + [auj - datetime.timedelta(days=1)]) + datetime.timedelta(days=1)
 jour = max(jour, auj)
 for i in infos:
