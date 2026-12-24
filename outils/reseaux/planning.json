@@ -742,7 +742,9 @@
   "titre": "Cette note fait peur à tous les débutants",
   "legende": "Cette note fait peur à tous les débutants 👻 Tu l'avais trouvée ? Dis-le en commentaire 👇 #solfège #piano #lirelesnotes #musique #solfito",
   "fait": {
-   "youtube": "non (déjà sur la chaîne)"
+   "youtube": "non (déjà sur la chaîne)",
+   "facebook": "2026-12-24",
+   "instagram": "2026-12-24"
   },
   "verif": {
    "ok": true,
@@ -757,7 +759,8 @@
   },
   "yt_trad": "non",
   "com": {
-   "youtube": "non"
+   "youtube": "non",
+   "facebook": "2026-12-24"
   }
  },
  {
@@ -1764,8 +1767,14 @@
   "titre": "Marche des soldats de bois 🎹 Tu marches au pas ?",
   "legende": "Marche des soldats de bois (Tchaïkovski). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique",
   "type": "tuto",
-  "fait": {},
-  "source": "Marche des soldats de bois — Tchaïkovski (domaine public)"
+  "fait": {
+   "youtube": "2026-12-24"
+  },
+  "source": "Marche des soldats de bois — Tchaïkovski (domaine public)",
+  "yt_trad": "2026-12-24",
+  "com": {
+   "youtube": "2026-12-24"
+  }
  },
  {
   "fichier": "videos/v2-50.mp4",
