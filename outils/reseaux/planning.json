@@ -3451,8 +3451,11 @@
   "titre": "Pourquoi Vivaldi s'appelait « le prêtre roux » ?",
   "legende": "Vivaldi, pourquoi le « prêtre roux » ?\nVivaldi, prêtre aux cheveux roux, était surnommé « il prete rosso ».\n#musique #anecdote #solfito #vivaldi #classique",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Antonio Vivaldi »"
+  "fait": {
+   "youtube": "2026-12-25"
+  },
+  "source": "Wikipédia « Antonio Vivaldi »",
+  "yt_trad": "2026-12-25"
  },
  {
   "fichier": "videos/anecdote-022.mp4",
