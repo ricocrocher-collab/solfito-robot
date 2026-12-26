@@ -1843,8 +1843,14 @@
   "titre": "Lettre à Élise, la suite 🎹 Tu la connais ?",
   "legende": "Lettre à Élise (suite) (Beethoven). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique",
   "type": "tuto",
-  "fait": {},
-  "source": "Lettre à Élise (suite) — Beethoven (domaine public)"
+  "fait": {
+   "youtube": "2026-12-26"
+  },
+  "source": "Lettre à Élise (suite) — Beethoven (domaine public)",
+  "yt_trad": "2026-12-26",
+  "com": {
+   "youtube": "2026-12-26"
+  }
  },
  {
   "fichier": "videos/v2-52.mp4",
@@ -3215,12 +3221,15 @@
   "legende": "Bach, combien d'enfants ?\nBach a eu 20 enfants (7 + 13) ; plusieurs sont devenus compositeurs.\n#musique #anecdote #solfito #bach #classique",
   "type": "anecdote",
   "fait": {
-   "youtube": "2026-11-27"
+   "youtube": "2026-11-27",
+   "facebook": "2026-12-26",
+   "instagram": "2026-12-26"
   },
   "source": "Wikipédia « Jean-Sébastien Bach » (famille : Maria Barbara, Anna Magdalena)",
   "yt_trad": "2026-11-27",
   "com": {
-   "youtube": "2026-11-27"
+   "youtube": "2026-11-27",
+   "facebook": "2026-12-26"
   }
  },
  {
