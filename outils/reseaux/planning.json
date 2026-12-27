@@ -3490,8 +3490,11 @@
   "titre": "Clair de lune de Debussy : d'où vient le titre ?",
   "legende": "Qui a inspiré Clair de lune ?\nLe titre « Clair de lune » vient d'un poème de Paul Verlaine.\n#musique #anecdote #solfito #debussy #piano",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Clair de lune (Debussy) » (Suite bergamasque ; poème des Fêtes galantes)"
+  "fait": {
+   "youtube": "2026-12-27"
+  },
+  "source": "Wikipédia « Clair de lune (Debussy) » (Suite bergamasque ; poème des Fêtes galantes)",
+  "yt_trad": "2026-12-27"
  },
  {
   "fichier": "videos/anecdote-023.mp4",
