@@ -787,7 +787,9 @@
   "titre": "Et en clé de FA ?",
   "legende": "Et en clé de FA ? 🎼 Ton score sur 3 en commentaire 👇 #solfège #piano #apprendrelapiano #clédefa #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
   "fait": {
-   "youtube": "2026-11-28"
+   "youtube": "2026-11-28",
+   "facebook": "2026-12-27",
+   "instagram": "2026-12-27"
   },
   "verif": {
    "ok": true,
@@ -803,7 +805,8 @@
   "voix": "benjamin-26s-un-seul-coup",
   "yt_trad": "2026-11-28",
   "com": {
-   "youtube": "2026-11-28"
+   "youtube": "2026-11-28",
+   "facebook": "2026-12-27"
   }
  },
  {
@@ -1862,7 +1865,9 @@
    "↑",
    "↑"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-27"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1876,7 +1881,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-27",
+  "com": {
+   "youtube": "2026-12-27"
+  }
  },
  {
   "fichier": "videos/v2-53.mp4",
