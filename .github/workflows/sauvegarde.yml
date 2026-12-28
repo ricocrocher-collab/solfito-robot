@@ -1,0 +1,49 @@
+name: Sauvegarde de la base Solfito
+# Lancé chaque nuit par Supabase (pg_cron « robot-sauvegarde »). Aucun secret GitHub : accès lecture seule de 20 min donné par la
+# fonction Edge « sauvegarde-acces », copie CHIFFRÉE (age) puis déposée dans Cloudflare KV. Mode d'emploi : solfito/docs/SAUVEGARDES.md
+# Dépôt public : ne JAMAIS afficher de données ni ajouter d'upload-artifact ici.
+on: workflow_dispatch
+permissions: {id-token: write}
+concurrency: {group: sauvegarde}
+jobs:
+  sauvegarde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLE_PUBLIQUE: age16hqhj8dhwpxnjn6jkxre8x7zscrwzw07p6alnx4pq6uqq0j8yp4qjczhgm
+      REF: lskljjzijrtmakbinecr
+      COFFRE: https://solfito-sauvegardes.ricocrocher.workers.dev/
+    steps:
+      - name: Préparer
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y age >/dev/null && docker pull -q postgres:17
+      - name: Copier, vérifier, chiffrer, déposer
+        run: |
+          set -euo pipefail
+          umask 077
+          jeton() { curl -fsS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$1" | jq -r .value; }
+          PGPASSWORD=$(curl -fsS -X POST -H "Authorization: Bearer $(jeton solfito-sauvegarde-base)" "https://$REF.supabase.co/functions/v1/sauvegarde-acces" | jq -er .mdp)
+          echo "::add-mask::$PGPASSWORD"
+          export PGPASSWORD PGUSER="sauvegarde.$REF" PGDATABASE=postgres PGPORT=5432 PGSSLMODE=require PGCONNECT_TIMEOUT=15
+          pg() { docker run --rm -i -e PGPASSWORD -e PGUSER -e PGDATABASE -e PGPORT -e PGSSLMODE -e PGCONNECT_TIMEOUT -e PGHOST postgres:17 "$@"; }
+          trouve=0
+          for essai in 1 2 3 4; do
+            for h in aws-1 aws-0; do
+              export PGHOST="$h-eu-north-1.pooler.supabase.com"
+              if pg psql -qAtc 'select 1' >/dev/null 2>/tmp/err; then trouve=1; break 2; fi
+              echo "$h : $(tail -1 /tmp/err | cut -c1-200)"
+            done
+            sleep 10
+          done
+          [ $trouve = 1 ] || { echo "::error::Connexion à la base impossible"; exit 1; }
+          mkdir -p /tmp/s && cd /tmp/s
+          pg pg_dump -Fc -n public -n auth -n storage -n supabase_migrations > base.dump
+          pg psql -qc "copy (select jobname, schedule, command, active from cron.job order by jobname) to stdout csv header" > cron.csv
+          # Contrôle : la copie se relit et contient bien les comptes et les progressions.
+          for t in auth.users public.progress public.coin_ledger; do
+            n=$(pg pg_restore --data-only -n "${t%.*}" -t "${t#*.}" -f - < base.dump | awk '/^COPY /{c=1;next} /^\\\.$/{c=0} c{n++} END{print n+0}')
+            [ "$n" -ge 100 ] || { echo "::error::Copie incomplète : $t"; exit 1; }
+          done
+          tar -cf - base.dump cron.csv | age -r "$CLE_PUBLIQUE" -o copie.age
+          curl -fsS --retry 3 -X PUT -H "Authorization: Bearer $(jeton solfito-sauvegarde-coffre)" --data-binary @copie.age "$COFFRE" | jq -e .ok >/dev/null
+          echo "Sauvegarde déposée et vérifiée."
+          rm -rf /tmp/s
