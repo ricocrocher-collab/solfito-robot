@@ -1,5 +1,7 @@
 // Solfito : coffre des sauvegardes (Worker Cloudflare « solfito-sauvegardes » + KV du même nom).
-// Écriture seule : ni lecture ni suppression par le web. Seul sauvegarde.yml (solfito-robot, main) peut y déposer (jeton OIDC GitHub).
+// Par le web, GET /etat donne seulement la date de la dernière copie. 2 fois par jour, le Worker appelle la fonction Edge
+// « sauvegarde-alerte », qui envoie un e-mail si cette date a plus de 26 h.
+// Écriture seule : ni lecture des copies ni suppression par le web. Seul sauvegarde.yml (solfito-robot, main) peut y déposer (jeton OIDC GitHub).
 // Copies du jour gardées 35 jours ; celle du 1er du mois gardée 400 jours.
 const ISS = "https://token.actions.githubusercontent.com";
 const b64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
@@ -17,8 +19,17 @@ async function autorise(tok) {
   const cle = await crypto.subtle.importKey("jwk", { kty: jwk.kty, n: jwk.n, e: jwk.e }, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
   return crypto.subtle.verify("RSASSA-PKCS1-v1_5", cle, b64(sig), new TextEncoder().encode(h + "." + p));
 }
+async function derniere(env) {
+  const l = await Promise.all(["jour/", "mois/"].map((prefix) => env.COFFRE.list({ prefix })));
+  const d = l.flatMap((x) => x.keys.map((k) => k.name.slice(5, 21))).sort().pop();
+  return d ? d.replace("h", ":") + ":00Z" : null;
+}
 export default {
+  async scheduled(_e, _env, ctx) {
+    ctx.waitUntil(fetch("https://lskljjzijrtmakbinecr.supabase.co/functions/v1/sauvegarde-alerte", { method: "POST", body: "{}" }));
+  },
   async fetch(req, env) {
+    if (req.method === "GET" && new URL(req.url).pathname === "/etat") return Response.json({ derniere: await derniere(env) }, { headers: { "Cache-Control": "no-store" } });
     if (req.method !== "PUT") return new Response("Solfito", { status: 404 });
     let ok = false;
     try { ok = await autorise((req.headers.get("authorization") || "").replace(/^Bearer /i, "")); } catch (_) {}
