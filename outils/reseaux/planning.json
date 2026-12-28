@@ -815,7 +815,9 @@
   "titre": "Ça monte ou ça descend ?",
   "legende": "Ça monte ou ça descend ? 🎧 Ton score sur 3 en commentaire 👇 #oreillemusicale #solfège #piano #testauditif #musique #solfito (piano : Salamander Grand Piano, CC BY 3.0)",
   "fait": {
-   "youtube": "2026-11-28"
+   "youtube": "2026-11-28",
+   "facebook": "2026-12-28",
+   "instagram": "2026-12-28"
   },
   "verif": {
    "ok": true,
@@ -834,7 +836,8 @@
   "voix": "benjamin-26s-un-seul-coup",
   "yt_trad": "2026-11-28",
   "com": {
-   "youtube": "2026-11-28"
+   "youtube": "2026-11-28",
+   "facebook": "2026-12-28"
   }
  },
  {
@@ -1926,8 +1929,14 @@
   "titre": "Les Saisons : janvier de Tchaïkovski 🎹 Tu oses essayer ?",
   "legende": "Les Saisons : janvier (Tchaïkovski). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Les Saisons : janvier — Tchaïkovski (domaine public)"
+  "fait": {
+   "youtube": "2026-12-28"
+  },
+  "source": "Les Saisons : janvier — Tchaïkovski (domaine public)",
+  "yt_trad": "2026-12-28",
+  "com": {
+   "youtube": "2026-12-28"
+  }
  },
  {
   "fichier": "videos/v2-54.mp4",
