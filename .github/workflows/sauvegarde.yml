@@ -27,7 +27,7 @@ jobs:
           pg() { docker run --rm -i -e PGPASSWORD -e PGUSER -e PGDATABASE -e PGPORT -e PGSSLMODE -e PGCONNECT_TIMEOUT -e PGHOST postgres:17 "$@"; }
           trouve=0
           for essai in 1 2 3 4; do
-            for h in aws-1 aws-0; do
+            for h in aws-0 aws-1; do
               export PGHOST="$h-eu-north-1.pooler.supabase.com"
               if pg psql -qAtc 'select 1' >/dev/null 2>/tmp/err; then trouve=1; break 2; fi
               echo "$h : $(tail -1 /tmp/err | cut -c1-200)"
