@@ -3529,8 +3529,11 @@
   "titre": "Qui est « Élise » dans Pour Élise ? Personne ne sait",
   "legende": "Qui est Élise ?\nPour Élise est publiée en 1867, 40 ans après la mort de Beethoven ; l'identité d'Élise reste un mystère.\n#musique #anecdote #solfito #beethoven #piano",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Pour Élise »"
+  "fait": {
+   "youtube": "2026-12-29"
+  },
+  "source": "Wikipédia « Pour Élise »",
+  "yt_trad": "2026-12-29"
  },
  {
   "fichier": "videos/anecdote-024.mp4",
