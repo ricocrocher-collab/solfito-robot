@@ -85,6 +85,7 @@ jobs:
       # et le cache de Hostinger gardait l'ANCIEN fichier 30 jours sous le nouveau numéro (v1262). Maintenant :
       #   temps 1 = tout (css, js, images, pages…) SAUF index.html et sw.js, en gardant l'ancienne feuille de style (la page en ligne s'en sert encore) ;
       #   temps 2 = index.html et sw.js, puis suppression de l'ancienne feuille.
+      # « index.html » seul viserait AUSSI les pages des sous-dossiers (150 pages renvoyées pour rien, v1264) : les lignes « !*/**/… » les remettent dans le temps 1.
       # Un fichier exclu n'est JAMAIS supprimé du serveur par cet outil : il est seulement ignoré. Si le temps 1 échoue 2 fois, tout s'arrête : l'ancienne page reste en ligne.
       - name: "Temps 1 : garder l'ancienne feuille de style"
         if: steps.chg.outputs.faire == '1'
@@ -112,6 +113,8 @@ jobs:
           exclude: |
             index.html
             sw.js
+            !*/**/index.html
+            !*/**/sw.js
             **/.git*
             **/.git*/**
             **/.DS_Store
@@ -139,6 +142,8 @@ jobs:
           exclude: |
             index.html
             sw.js
+            !*/**/index.html
+            !*/**/sw.js
             **/.git*
             **/.git*/**
             **/.DS_Store
