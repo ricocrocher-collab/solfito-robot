@@ -870,5 +870,229 @@
   "musique": "Mi♭m:1-6-3-7:17",
   "grille": "Mi♭m - Si - Fa# - Ré♭, 105.88 BPM, Mi♭ mineur, pop",
   "titre": "Ça monte ou ça descend ?"
+ },
+ {
+  "id": "20261229-034609-fr-r949",
+  "langue": "fr",
+  "notes": "rythme:ronde,noire,blanchep:Mi",
+  "musique": "Mi:6-4-1-5:16",
+  "grille": "Ré♭m - La - Mi - Si, 112.5 BPM, Mi majeur, lofi",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261229-034609-fr-o122",
+  "langue": "fr",
+  "notes": "oreille:9-2,2-6,0-1",
+  "musique": "Mim:1-4-5-1:15",
+  "grille": "Mim - Lam - Sim - Mim, 120.0 BPM, Mi mineur, pop",
+  "titre": "Ça monte ou ça descend ?"
+ },
+ {
+  "id": "20261229-034609-fr-o796",
+  "langue": "fr",
+  "notes": "oreille:0-5,10-6,6-7",
+  "musique": "Do:6-4-1-5:17",
+  "grille": "Lam - Fa - Do - Sol, 105.88 BPM, Do majeur, doux",
+  "titre": "Ça monte ou ça descend ?"
+ },
+ {
+  "id": "20261229-034609-fr-920",
+  "langue": "fr",
+  "notes": "fa:3,6,11",
+  "musique": "Mi:1-4-6-5:17",
+  "grille": "Mi - La - Ré♭m - Si, 105.88 BPM, Mi majeur, lofi",
+  "titre": "Clé de FA : 3/3 ?"
+ },
+ {
+  "id": "20261229-034609-fr-125",
+  "langue": "fr",
+  "notes": "sol:8,3,-3",
+  "musique": "La♭:1-3-4-5:18",
+  "grille": "La♭ - Dom - Ré♭ - Mi♭, 100.0 BPM, La♭ majeur, doux",
+  "titre": "3 notes. Tu tiens ?"
+ },
+ {
+  "id": "20261229-034609-fr-o723",
+  "langue": "fr",
+  "notes": "oreille:7-0,6-10,7-8",
+  "musique": "Dom:6-7-1-1:15",
+  "grille": "La♭ - Si♭ - Dom - Dom, 120.0 BPM, Do mineur, lofi",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261229-034609-fr-112",
+  "langue": "fr",
+  "notes": "sol:2,6,-2",
+  "musique": "Mim:1-6-3-7:16",
+  "grille": "Mim - Do - Sol - Ré, 112.5 BPM, Mi mineur, pop",
+  "titre": "Personne n'a 3/3"
+ },
+ {
+  "id": "20261229-034525-fr-969",
+  "langue": "fr",
+  "notes": "sol:6,0,-2",
+  "musique": "Ré♭m:1-6-3-7:18",
+  "grille": "Ré♭m - La - Mi - Si, 100.0 BPM, Ré♭ mineur, lofi",
+  "titre": "Lis ces 3 notes !"
+ },
+ {
+  "id": "20261229-034525-fr-740",
+  "langue": "fr",
+  "notes": "sol:0,6,-2",
+  "musique": "Ré♭m:1-7-6-7:16",
+  "grille": "Ré♭m - Si - La - Si, 112.5 BPM, Ré♭ mineur, doux",
+  "titre": "Tu sais lire ÇA ?"
+ },
+ {
+  "id": "20261229-034525-fr-204",
+  "langue": "fr",
+  "notes": "sol:6,8,-4",
+  "musique": "Fa:1-4-6-5:17",
+  "grille": "Fa - Si♭ - Rém - Do, 105.88 BPM, Fa majeur, pop",
+  "titre": "3 notes. Tu tiens ?"
+ },
+ {
+  "id": "20261229-034525-fr-o893",
+  "langue": "fr",
+  "notes": "oreille:6-0,7-4,8-9",
+  "musique": "Fa:1-6-4-5:15",
+  "grille": "Fa - Rém - Si♭ - Do, 120.0 BPM, Fa majeur, pop",
+  "titre": "Test d'oreille : 3/3 ?"
+ },
+ {
+  "id": "20261229-034525-fr-o333",
+  "langue": "fr",
+  "notes": "oreille:10-5,9-5,4-5",
+  "musique": "Fam:1-6-3-7:15",
+  "grille": "Fam - Ré♭ - La♭ - Mi♭, 120.0 BPM, Fa mineur, lofi",
+  "titre": "Monte ou descend ? Écoute"
+ },
+ {
+  "id": "20261229-034525-fr-921",
+  "langue": "fr",
+  "notes": "fa:5,8,10",
+  "musique": "Lam:1-4-5-1:17",
+  "grille": "Lam - Rém - Mim - Lam, 105.88 BPM, La mineur, lofi",
+  "titre": "Et en clé de FA ?"
+ },
+ {
+  "id": "20261229-034525-fr-554",
+  "langue": "fr",
+  "notes": "sol:2,0,-2",
+  "musique": "Ré♭:4-5-3-6:18",
+  "grille": "Fa# - La♭ - Fam - Si♭m, 100.0 BPM, Ré♭ majeur, doux",
+  "titre": "Personne n'a 3/3"
+ },
+ {
+  "id": "20261229-034521-fr-r725",
+  "langue": "fr",
+  "notes": "rythme:ronde,blanche,noirep:Fa#",
+  "musique": "Fa#m:1-4-5-1:15",
+  "grille": "Fa#m - Sim - Ré♭m - Fa#m, 120.0 BPM, Fa# mineur, doux",
+  "titre": "Combien de temps ?"
+ },
+ {
+  "id": "20261229-034521-fr-812",
+  "langue": "fr",
+  "notes": "sol:3,5,11",
+  "musique": "Ré:4-1-5-6:15",
+  "grille": "Sol - Ré - La - Sim, 120.0 BPM, Ré majeur, doux",
+  "titre": "3 notes. Tu tiens ?"
+ },
+ {
+  "id": "20261229-034521-fr-982",
+  "langue": "fr",
+  "notes": "fa:1,7,9",
+  "musique": "Ré:4-5-3-6:16",
+  "grille": "Sol - La - Fa#m - Sim, 112.5 BPM, Ré majeur, pop",
+  "titre": "Et en clé de FA ?"
+ },
+ {
+  "id": "20261229-034521-fr-r190",
+  "langue": "fr",
+  "notes": "rythme:ronde,noire,blanchep:Si♭",
+  "musique": "Si♭m:1-6-3-7:16",
+  "grille": "Si♭m - Fa# - Ré♭ - La♭, 112.5 BPM, Si♭ mineur, doux",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261229-034521-fr-o982",
+  "langue": "fr",
+  "notes": "oreille:1-8,9-5,0-1",
+  "musique": "Ré:6-4-1-5:18",
+  "grille": "Sim - Sol - Ré - La, 100.0 BPM, Ré majeur, doux",
+  "titre": "Ça monte ou ça descend ?"
+ },
+ {
+  "id": "20261229-034521-fr-993",
+  "langue": "fr",
+  "notes": "fa:1,6,-3",
+  "musique": "Ré:2-5-1-6:15",
+  "grille": "Mim - La - Ré - Sim, 120.0 BPM, Ré majeur, pop",
+  "titre": "Et en clé de FA ?"
+ },
+ {
+  "id": "20261229-034522-fr-o170",
+  "langue": "fr",
+  "notes": "oreille:9-3,1-5,9-10",
+  "musique": "Rém:1-6-3-7:17",
+  "grille": "Rém - Si♭ - Fa - Do, 105.88 BPM, Ré mineur, lofi",
+  "titre": "Test d'oreille : 3/3 ?"
+ },
+ {
+  "id": "20261229-034556-fr-r172",
+  "langue": "fr",
+  "notes": "rythme:ronde,croche,blanchep:Sol",
+  "musique": "Sol:6-4-1-5:17",
+  "grille": "Mim - Do - Sol - Ré, 105.88 BPM, Sol majeur, doux",
+  "titre": "Rythme : 3/3 ?"
+ },
+ {
+  "id": "20261229-034556-fr-365",
+  "langue": "fr",
+  "notes": "fa:5,7,-3",
+  "musique": "Mi♭m:1-7-6-7:16",
+  "grille": "Mi♭m - Ré♭ - Si - Ré♭, 112.5 BPM, Mi♭ mineur, pop",
+  "titre": "Et en clé de FA ?"
+ },
+ {
+  "id": "20261229-034556-fr-125",
+  "langue": "fr",
+  "notes": "fa:6,0,-2",
+  "musique": "Si:4-5-3-6:17",
+  "grille": "Mi - Fa# - Mi♭m - La♭m, 105.88 BPM, Si majeur, pop",
+  "titre": "Clé de FA : 3/3 ?"
+ },
+ {
+  "id": "20261229-034556-fr-r907",
+  "langue": "fr",
+  "notes": "rythme:ronde,croche,blanchep:Mi♭",
+  "musique": "Mi♭m:1-6-3-7:16",
+  "grille": "Mi♭m - Si - Fa# - Ré♭, 112.5 BPM, Mi♭ mineur, pop",
+  "titre": "Ça dure combien ?"
+ },
+ {
+  "id": "20261229-034556-fr-r831",
+  "langue": "fr",
+  "notes": "rythme:ronde,noire,noirep:Si",
+  "musique": "Si:1-6-4-5:15",
+  "grille": "Si - La♭m - Mi - Fa#, 120.0 BPM, Si majeur, doux",
+  "titre": "Combien de temps ?"
+ },
+ {
+  "id": "20261229-034556-fr-r133",
+  "langue": "fr",
+  "notes": "rythme:blanche,noire,noirep:Sol",
+  "musique": "Sol:6-4-1-5:18",
+  "grille": "Mim - Do - Sol - Ré, 100.0 BPM, Sol majeur, doux",
+  "titre": "Combien de temps ?"
+ },
+ {
+  "id": "20261229-034556-fr-r528",
+  "langue": "fr",
+  "notes": "rythme:blanche,ronde,blanchep:Sol",
+  "musique": "Sol:1-3-4-5:18",
+  "grille": "Sol - Sim - Do - Ré, 100.0 BPM, Sol majeur, doux",
+  "titre": "Ça dure combien ?"
  }
 ]
