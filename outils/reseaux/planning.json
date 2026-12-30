@@ -1984,7 +1984,9 @@
    "1 temps",
    "1 temps ½"
   ],
-  "fait": {},
+  "fait": {
+   "youtube": "2026-12-30"
+  },
   "verif": {
    "ok": true,
    "doute": true,
@@ -1996,7 +1998,11 @@
    "le": "2026-11-17",
    "modele": "kaggle-qwen2.5-vl-3b + whisper"
   },
-  "voix": "benjamin-26s-un-seul-coup"
+  "voix": "benjamin-26s-un-seul-coup",
+  "yt_trad": "2026-12-30",
+  "com": {
+   "youtube": "2026-12-30"
+  }
  },
  {
   "fichier": "videos/tuto-032.mp4",
