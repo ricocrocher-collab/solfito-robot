@@ -2010,8 +2010,14 @@
   "titre": "Sonate Pathétique (rondo) de Beethoven 🎶 Trop rapide pour toi ?",
   "legende": "Sonate Pathétique (rondo) (Beethoven). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Sonate Pathétique (rondo) — Beethoven (domaine public)"
+  "fait": {
+   "youtube": "2026-12-30"
+  },
+  "source": "Sonate Pathétique (rondo) — Beethoven (domaine public)",
+  "yt_trad": "2026-12-30",
+  "com": {
+   "youtube": "2026-12-30"
+  }
  },
  {
   "fichier": "videos/v2-56.mp4",
@@ -3278,12 +3284,15 @@
   "legende": "Le violon de Paganini : où ?\nLe violon « Il Cannone » de Paganini est légué à Gênes, où il est conservé (et parfois joué).\n#musique #anecdote #solfito #violon #paganini",
   "type": "anecdote",
   "fait": {
-   "youtube": "2026-11-29"
+   "youtube": "2026-11-29",
+   "facebook": "2026-12-30",
+   "instagram": "2026-12-30"
   },
   "source": "Wikipédia « Il Cannone Guarnerius » ; Comune di Genova, Palazzo Tursi",
   "yt_trad": "2026-11-29",
   "com": {
-   "youtube": "2026-11-29"
+   "youtube": "2026-11-29",
+   "facebook": "2026-12-30"
   }
  },
  {
