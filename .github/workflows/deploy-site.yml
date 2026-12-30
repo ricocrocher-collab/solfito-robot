@@ -81,7 +81,79 @@ jobs:
           cat site/app-bundle/version.json
           # jamais de cache sur ces fichiers
           printf 'Header set Cache-Control "no-store"\n' > site/app-bundle/.htaccess
-      - name: Envoyer les fichiers modifiés
+      # 30 déc. : ENVOI EN 2 TEMPS. Avant, index.html (qui annonce ?v=N) partait AVANT js/ : un visiteur pouvait demander « 00-theme.js?v=N » trop tôt,
+      # et le cache de Hostinger gardait l'ANCIEN fichier 30 jours sous le nouveau numéro (v1262). Maintenant :
+      #   temps 1 = tout (css, js, images, pages…) SAUF index.html et sw.js, en gardant l'ancienne feuille de style (la page en ligne s'en sert encore) ;
+      #   temps 2 = index.html et sw.js, puis suppression de l'ancienne feuille.
+      # Un fichier exclu n'est JAMAIS supprimé du serveur par cet outil : il est seulement ignoré. Si le temps 1 échoue 2 fois, tout s'arrête : l'ancienne page reste en ligne.
+      - name: "Temps 1 : garder l'ancienne feuille de style"
+        if: steps.chg.outputs.faire == '1'
+        run: |
+          avant="${{ steps.chg.outputs.avant }}"
+          vieux=$(git show "$avant:site/index.html" 2>/dev/null | grep -o 'css/style-[0-9]*\.css' | head -1 || true)
+          if [ -n "$vieux" ] && [ ! -f "site/$vieux" ] && git show "$avant:site/$vieux" > ../vieux.css 2>/dev/null; then
+            # même compression que compresser-css.js : fichier identique à celui en ligne, donc pas renvoyé
+            outils/bundle/node_modules/.bin/esbuild --loader=css --minify --legal-comments=none --charset=utf8 < ../vieux.css > "site/$vieux"
+            echo "$vieux" > ../vieux-css.txt; echo "Gardée pendant le temps 1 : $vieux"
+          else echo "Rien à garder."; fi
+      - name: "Temps 1 : envoyer tout sauf index.html et sw.js"
+        id: ftpa
+        if: steps.chg.outputs.faire == '1'
+        continue-on-error: true
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./src/site/
+          server-dir: ${{ secrets.FTP_DIR || './' }}
+          state-name: .ftp-deploy-sync-state.json
+          exclude: |
+            index.html
+            sw.js
+            **/.git*
+            **/.git*/**
+            **/.DS_Store
+            app-bundle/**
+            js/ordre.json
+            js/00-[!t]*.js
+            js/0[1-9]-*.js
+            js/[1-9][0-9]-*.js
+            js/[1-9][0-9][0-9]-*.js
+      - name: "Temps 1 : pause avant le 2e essai"
+        if: steps.chg.outputs.faire == '1' && steps.ftpa.outcome == 'failure'
+        run: rm -f site/.ftp-deploy-sync-state.json; sleep 90
+      - name: "Temps 1 : 2e essai"
+        id: ftpa2
+        if: steps.chg.outputs.faire == '1' && steps.ftpa.outcome == 'failure'
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./src/site/
+          server-dir: ${{ secrets.FTP_DIR || './' }}
+          state-name: .ftp-deploy-sync-state.json
+          exclude: |
+            index.html
+            sw.js
+            **/.git*
+            **/.git*/**
+            **/.DS_Store
+            app-bundle/**
+            js/ordre.json
+            js/00-[!t]*.js
+            js/0[1-9]-*.js
+            js/[1-9][0-9]-*.js
+            js/[1-9][0-9][0-9]-*.js
+      - name: "Temps 2 : préparer (retirer l'ancienne feuille de style)"
+        if: steps.chg.outputs.faire == '1'
+        run: |
+          if [ -f ../vieux-css.txt ]; then rm -f "site/$(cat ../vieux-css.txt)"; fi
+          rm -f site/.ftp-deploy-sync-state.json   # liste écrite par le temps 1 : ce n'est pas un fichier du site
+      - name: "Temps 2 : envoyer index.html et sw.js"
         if: steps.chg.outputs.faire == '1'
         id: ftp1
         continue-on-error: true   # v397 : le FTP de Hostinger coupe parfois la connexion (« Timeout control socket ») : on réessaie une fois
@@ -107,10 +179,10 @@ jobs:
             js/0[1-9]-*.js
             js/[1-9][0-9]-*.js
             js/[1-9][0-9][0-9]-*.js
-      - name: Pause avant le 2e essai (Hostinger ne répond parfois plus pendant ~1 min, 20 déc.)
+      - name: Temps 2, pause avant le 2e essai (Hostinger ne répond parfois plus pendant ~1 min, 20 déc.)
         if: steps.chg.outputs.faire == '1' && steps.ftp1.outcome == 'failure'
-        run: sleep 90
-      - name: Envoyer les fichiers modifiés (2e essai)
+        run: rm -f site/.ftp-deploy-sync-state.json; sleep 90
+      - name: "Temps 2 : envoyer index.html et sw.js (2e essai)"
         id: ftp2
         if: steps.chg.outputs.faire == '1' && steps.ftp1.outcome == 'failure'
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
