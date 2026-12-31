@@ -3568,8 +3568,11 @@
   "titre": "De vrais canons dans une œuvre de Tchaïkovski !",
   "legende": "De vrais canons dans l'orchestre ?\nL'Ouverture 1812 de Tchaïkovski (1880) demande des coups de canon dans la partition.\n#musique #anecdote #solfito #tchaikovski #classique",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Ouverture 1812 »"
+  "fait": {
+   "youtube": "2026-12-31"
+  },
+  "source": "Wikipédia « Ouverture 1812 »",
+  "yt_trad": "2026-12-31"
  },
  {
   "fichier": "videos/anecdote-025.mp4",
