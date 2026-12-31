@@ -206,20 +206,48 @@
   "2034": {
    "jusqu_a": 24.75,
    "nb": 1
+  },
+  "422": {
+   "jusqu_a": 25.888,
+   "nb": 1
+  },
+  "926": {
+   "jusqu_a": 16.829,
+   "nb": 1
+  },
+  "1888": {
+   "jusqu_a": 24.0,
+   "nb": 1
+  },
+  "467": {
+   "jusqu_a": 24.0,
+   "nb": 1
+  },
+  "803": {
+   "jusqu_a": 26.667,
+   "nb": 1
+  },
+  "1540": {
+   "jusqu_a": 24.0,
+   "nb": 1
+  },
+  "221": {
+   "jusqu_a": 21.699,
+   "nb": 1
   }
  },
  "defis": [
-  "Quel morceau est-ce ?",
-  "Ça t'apaise aussi ?",
-  "Tu connais cet air ?",
-  "Tu sais jouer ça ?",
-  "Tu connais ce morceau ?",
-  "Tu reconnais cet air ?",
-  "Tu l'as déjà joué ?",
   "Ça va trop vite ?",
   "Tu tiens le tempo ?",
   "Trop rapide pour toi ?",
   "Joue ça en 20 secondes",
-  "Prêt pour un moment doux ?"
+  "Prêt pour un moment doux ?",
+  "Tu y arriverais ?",
+  "Tu sais lire ça ?",
+  "Tu suis le rythme ?",
+  "Tu reconnais cet air ?",
+  "Facile ou difficile ?",
+  "Quel morceau est-ce ?",
+  "Ça va trop vite ?"
  ]
 }
