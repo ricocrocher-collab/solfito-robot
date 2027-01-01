@@ -899,7 +899,9 @@
    "↑"
   ],
   "fait": {
-   "youtube": "2026-11-30"
+   "youtube": "2026-11-30",
+   "facebook": "2027-01-01",
+   "instagram": "2027-01-01"
   },
   "verif": {
    "ok": true,
@@ -913,7 +915,8 @@
   "voix": "benjamin-26s-un-seul-coup",
   "yt_trad": "2026-11-30",
   "com": {
-   "youtube": "2026-11-30"
+   "youtube": "2026-11-30",
+   "facebook": "2027-01-01"
   }
  },
  {
@@ -2092,8 +2095,14 @@
   "titre": "Sonate La Tempête de Beethoven 🎹 Facile ou difficile ?",
   "legende": "Sonate La Tempête (Beethoven). Tu veux apprendre à lire la musique et à jouer ? C'est sur solfito.com\n#piano #tutopiano #solfito #musiqueclassique #apprendrelepiano",
   "type": "tuto",
-  "fait": {},
-  "source": "Sonate La Tempête — Beethoven (domaine public)"
+  "fait": {
+   "youtube": "2027-01-01"
+  },
+  "source": "Sonate La Tempête — Beethoven (domaine public)",
+  "yt_trad": "2027-01-01",
+  "com": {
+   "youtube": "2027-01-01"
+  }
  },
  {
   "fichier": "videos/v2-58.mp4",
