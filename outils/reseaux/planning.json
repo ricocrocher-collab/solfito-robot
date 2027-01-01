@@ -2081,7 +2081,10 @@
    "doute": true
   },
   "voix": "benjamin-26s-un-seul-coup",
-  "yt_trad": "2027-01-01"
+  "yt_trad": "2027-01-01",
+  "com": {
+   "youtube": "2027-01-01"
+  }
  },
  {
   "fichier": "videos/tuto-033.mp4",
