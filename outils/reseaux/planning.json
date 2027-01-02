@@ -3607,8 +3607,11 @@
   "titre": "La plus vieille flûte du monde a 40 000 ans",
   "legende": "La plus vieille flûte du monde ?\nUne flûte en os de vautour, trouvée à Hohle Fels (Allemagne), a environ 40 000 ans.\n#musique #anecdote #solfito #prehistoire #flute",
   "type": "anecdote",
-  "fait": {},
-  "source": "Wikipédia « Flûte de Hohle Fels » (Conard et al., Nature, 2009)"
+  "fait": {
+   "youtube": "2027-01-02"
+  },
+  "source": "Wikipédia « Flûte de Hohle Fels » (Conard et al., Nature, 2009)",
+  "yt_trad": "2027-01-02"
  },
  {
   "fichier": "videos/anecdote-026.mp4",
